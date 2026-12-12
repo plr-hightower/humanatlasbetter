@@ -1,0 +1,1054 @@
+{
+ "FJ1446": {
+  "name": "Abdominal part of right pectoralis major",
+  "fma": "FMA45874",
+  "origin": [],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Rectus sheath of upper abdominal wall (soft tissue)",
+  "insertionText": "Crest of the greater tubercle of the humerus",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Pectoralis_major"
+  ]
+ },
+ "FJ1447": {
+  "name": "Clavicular part of right pectoralis major",
+  "fma": "FMA34690",
+  "origin": [
+   "FJ3362"
+  ],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Medial half of the clavicle",
+  "insertionText": "Crest of the greater tubercle of the humerus",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Pectoralis_major"
+  ]
+ },
+ "FJ1456": {
+  "name": "Right pectoralis minor",
+  "fma": "FMA13375",
+  "origin": [
+   "FJ3338",
+   "FJ3340",
+   "FJ3342"
+  ],
+  "insertion": [
+   "FJ3384"
+  ],
+  "originText": "Ribs 3-5",
+  "insertionText": "Coracoid process of the scapula",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1459": {
+  "name": "Right serratus anterior",
+  "fma": "FMA13398",
+  "origin": [
+   "FJ3334",
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348"
+  ],
+  "insertion": [
+   "FJ3384"
+  ],
+  "originText": "Ribs 1-8 or 9",
+  "insertionText": "Costal surface of the medial border of the scapula",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1460": {
+  "name": "Right subclavius",
+  "fma": "FMA13412",
+  "origin": [
+   "FJ3334",
+   "FJ3333"
+  ],
+  "insertion": [
+   "FJ3362"
+  ],
+  "originText": "First rib and its cartilage",
+  "insertionText": "Inferior surface of the clavicle",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1464": {
+  "name": "Sternocostal part of right pectoralis major",
+  "fma": "FMA79979",
+  "origin": [
+   "FJ3290",
+   "FJ3178",
+   "FJ3335",
+   "FJ3337",
+   "FJ3339",
+   "FJ3341",
+   "FJ3343"
+  ],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Manubrium and body of sternum, costal cartilages of ribs 2-6",
+  "insertionText": "Crest of the greater tubercle of the humerus",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Pectoralis_major"
+  ]
+ },
+ "FJ1466": {
+  "name": "Abductor digiti minimi of right hand",
+  "fma": "FMA37396",
+  "origin": [
+   "FJ3382"
+  ],
+  "insertion": [
+   "FJ3323"
+  ],
+  "originText": "Pisiform",
+  "insertionText": "Ulnar side of the base of the proximal phalanx of the 5th digit",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1467": {
+  "name": "Acromial part of right deltoid",
+  "fma": "FMA34682",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Acromion",
+  "insertionText": "Deltoid tuberosity of the humerus",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Deltoid_muscle"
+  ]
+ },
+ "FJ1468": {
+  "name": "Clavicular part of right deltoid",
+  "fma": "FMA34680",
+  "origin": [
+   "FJ3362"
+  ],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Lateral one-third of the clavicle",
+  "insertionText": "Deltoid tuberosity of the humerus",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Deltoid_muscle"
+  ]
+ },
+ "FJ1469M": {
+  "name": "Right flexor pollicis brevis",
+  "fma": "FMA37388",
+  "origin": [
+   "FJ3388"
+  ],
+  "insertion": [
+   "FJ3327"
+  ],
+  "originText": "Flexor retinaculum, trapezium",
+  "insertionText": "Proximal phalanx of the thumb",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Flexor_pollicis_brevis_muscle"
+  ]
+ },
+ "FJ1470": {
+  "name": "Flexor digiti minimi brevis of right hand",
+  "fma": "FMA37398",
+  "origin": [
+   "FJ3367"
+  ],
+  "insertion": [
+   "FJ3323"
+  ],
+  "originText": "Hook of hamate and flexor retinaculum",
+  "insertionText": "Proximal phalanx of the 5th digit",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1472": {
+  "name": "Right extensor carpi ulnaris",
+  "fma": null,
+  "origin": [
+   "FJ3368",
+   "FJ3391"
+  ],
+  "insertion": [
+   "FJ3358"
+  ],
+  "originText": "Common extensor tendon (lateral epicondyle of humerus) and middle half of posterior border of ulna",
+  "insertionText": "Medial side of the base of the 5th metacarpal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Extensor_carpi_ulnaris_muscle"
+  ]
+ },
+ "FJ1473": {
+  "name": "Humeral head of right flexor carpi ulnaris",
+  "fma": "FMA38617",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [
+   "FJ3382",
+   "FJ3367",
+   "FJ3358"
+  ],
+  "originText": "Common flexor tendon (medial epicondyle of humerus)",
+  "insertionText": "Pisiform, hook of hamate, base of 5th metacarpal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Flexor_carpi_ulnaris_muscle"
+  ]
+ },
+ "FJ1474": {
+  "name": "Humeral head of right pronator teres",
+  "fma": "FMA38560",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [
+   "FJ3349"
+  ],
+  "originText": "Common flexor tendon (medial epicondyle and supracondylar ridge of humerus)",
+  "insertionText": "Midpoint of lateral side of shaft of radius",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Pronator_teres_muscle"
+  ]
+ },
+ "FJ1475": {
+  "name": "Right flexor digitorum superficialis",
+  "fma": null,
+  "origin": [
+   "FJ3368",
+   "FJ3391",
+   "FJ3349"
+  ],
+  "insertion": [
+   "FJ3303",
+   "FJ3306",
+   "FJ3292",
+   "FJ3304"
+  ],
+  "originText": "Humeroulnar head: common flexor tendon (medial epicondyle) and ulna; radial head: middle third of radius",
+  "insertionText": "Shafts of the middle phalanges of digits 2-5",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Flexor_digitorum_superficialis_muscle"
+  ]
+ },
+ "FJ1477": {
+  "name": "Lateral head of right triceps brachii",
+  "fma": "FMA37697",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [
+   "FJ3391"
+  ],
+  "originText": "Posterior humerus above the radial groove",
+  "insertionText": "Olecranon process of ulna",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Triceps"
+  ]
+ },
+ "FJ1478": {
+  "name": "Long head of right biceps brachii",
+  "fma": "FMA37686",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ3349"
+  ],
+  "originText": "Supraglenoid tubercle of the scapula",
+  "insertionText": "Tuberosity of the radius (and bicipital aponeurosis)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1479": {
+  "name": "Long head of right triceps brachii",
+  "fma": "FMA37699",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ3391"
+  ],
+  "originText": "Infraglenoid tubercle of scapula",
+  "insertionText": "Olecranon process of ulna",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Triceps"
+  ]
+ },
+ "FJ1480": {
+  "name": "Medial head of right triceps brachii",
+  "fma": "FMA37695",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [
+   "FJ3391"
+  ],
+  "originText": "Posterior humerus below the radial groove",
+  "insertionText": "Olecranon process of ulna",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Triceps"
+  ]
+ },
+ "FJ1481": {
+  "name": "Oblique head of right adductor pollicis",
+  "fma": "FMA46121",
+  "origin": [
+   "FJ3361",
+   "FJ3352",
+   "FJ3354"
+  ],
+  "insertion": [
+   "FJ3327"
+  ],
+  "originText": "Capitate and bases of the 2nd and 3rd metacarpals",
+  "insertionText": "Base of the proximal phalanx of the thumb",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Adductor_pollicis_muscle"
+  ]
+ },
+ "FJ1482": {
+  "name": "Opponens digiti minimi of right hand",
+  "fma": "FMA37400",
+  "origin": [
+   "FJ3367"
+  ],
+  "insertion": [
+   "FJ3358"
+  ],
+  "originText": "Hook of hamate and flexor retinaculum",
+  "insertionText": "Shaft of 5th metacarpal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1483": {
+  "name": "Right abductor pollicis brevis",
+  "fma": "FMA37386",
+  "origin": [
+   "FJ3383",
+   "FJ3388"
+  ],
+  "insertion": [
+   "FJ3327"
+  ],
+  "originText": "Flexor retinaculum, scaphoid, trapezium",
+  "insertionText": "Base of the proximal phalanx of the thumb",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1484": {
+  "name": "Right abductor pollicis longus",
+  "fma": "FMA38516",
+  "origin": [
+   "FJ3349",
+   "FJ3391"
+  ],
+  "insertion": [
+   "FJ3350"
+  ],
+  "originText": "Middle third of posterior radius, interosseous membrane, mid-portion of posterolateral ulna",
+  "insertionText": "Radial side of the base of the first metacarpal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1485": {
+  "name": "Right anconeus",
+  "fma": "FMA37705",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [
+   "FJ3391"
+  ],
+  "originText": "Lateral epicondyle of the humerus",
+  "insertionText": "Lateral side of the olecranon and upper one-fourth of the ulna",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1486": {
+  "name": "Right brachialis",
+  "fma": "FMA37668",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [
+   "FJ3391"
+  ],
+  "originText": "Anterior surface of lower half of humerus and intermuscular septa",
+  "insertionText": "Coronoid process of the ulna",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1487": {
+  "name": "Right brachioradialis",
+  "fma": "FMA38486",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [
+   "FJ3349"
+  ],
+  "originText": "Upper two-thirds of lateral supracondylar ridge of humerus",
+  "insertionText": "Lateral side of the base of the styloid process of the radius",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1488": {
+  "name": "Right coracobrachialis",
+  "fma": "FMA37665",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Coracoid process of the scapula",
+  "insertionText": "Medial side of the humerus at mid-shaft",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1489": {
+  "name": "Right extensor carpi radialis brevis",
+  "fma": "FMA38498",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [
+   "FJ3354"
+  ],
+  "originText": "Common extensor tendon (lateral epicondyle of humerus)",
+  "insertionText": "Dorsum of the base of the 3rd metacarpal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1490": {
+  "name": "Right extensor carpi radialis longus",
+  "fma": "FMA38495",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [
+   "FJ3352"
+  ],
+  "originText": "Lower third of lateral supracondylar ridge of humerus",
+  "insertionText": "Dorsum of the base of the 2nd metacarpal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1491": {
+  "name": "Right extensor digiti minimi",
+  "fma": "FMA38504",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [
+   "FJ3304",
+   "FJ3194"
+  ],
+  "originText": "Common extensor tendon (lateral epicondyle of humerus)",
+  "insertionText": "Extensor expansion of the 5th digit (middle and distal phalanges)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Extensor_digiti_minimi_muscle"
+  ]
+ },
+ "FJ1492": {
+  "name": "Right extensor digitorum",
+  "fma": "FMA38501",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [
+   "FJ3303",
+   "FJ3306",
+   "FJ3292",
+   "FJ3304",
+   "FJ3193",
+   "FJ3196",
+   "FJ3197",
+   "FJ3194"
+  ],
+  "originText": "Common extensor tendon (lateral epicondyle of humerus)",
+  "insertionText": "Extensor expansion of digits 2-5 (middle and distal phalanges)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Extensor_digitorum_muscle"
+  ]
+ },
+ "FJ1493": {
+  "name": "Right extensor indicis",
+  "fma": "FMA38525",
+  "origin": [
+   "FJ3391"
+  ],
+  "insertion": [
+   "FJ3303",
+   "FJ3193"
+  ],
+  "originText": "Interosseous membrane and posterolateral surface of distal ulna",
+  "insertionText": "Extensor expansion of the 2nd digit (middle and distal phalanges)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Extensor_indicis_muscle"
+  ]
+ },
+ "FJ1494": {
+  "name": "Right extensor pollicis brevis",
+  "fma": "FMA38519",
+  "origin": [
+   "FJ3349"
+  ],
+  "insertion": [
+   "FJ3327"
+  ],
+  "originText": "Interosseous membrane and posterior surface of distal radius",
+  "insertionText": "Base of the proximal phalanx of the thumb",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1495": {
+  "name": "Right extensor pollicis longus",
+  "fma": "FMA38522",
+  "origin": [
+   "FJ3391"
+  ],
+  "insertion": [
+   "FJ3198"
+  ],
+  "originText": "Interosseous membrane and middle posterolateral surface of ulna",
+  "insertionText": "Base of the distal phalanx of the thumb",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1496": {
+  "name": "Right flexor carpi radialis",
+  "fma": "FMA38460",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [
+   "FJ3352",
+   "FJ3354"
+  ],
+  "originText": "Common flexor tendon (medial epicondyle of humerus)",
+  "insertionText": "Base of the 2nd and 3rd metacarpals",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1497": {
+  "name": "Right flexor digitorum profundus",
+  "fma": "FMA38479",
+  "origin": [
+   "FJ3391"
+  ],
+  "insertion": [
+   "FJ3193",
+   "FJ3196",
+   "FJ3197",
+   "FJ3194"
+  ],
+  "originText": "Posterior and proximal two-thirds of medial border of ulna, interosseous membrane",
+  "insertionText": "Base of the distal phalanx of digits 2-5",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1498": {
+  "name": "Right flexor pollicis longus",
+  "fma": "FMA38482",
+  "origin": [
+   "FJ3349"
+  ],
+  "insertion": [
+   "FJ3198"
+  ],
+  "originText": "Anterior surface of radius and interosseous membrane",
+  "insertionText": "Base of the distal phalanx of the thumb",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1499": {
+  "name": "Right flexor digitorum superficialis",
+  "fma": null,
+  "origin": [
+   "FJ3368",
+   "FJ3391",
+   "FJ3349"
+  ],
+  "insertion": [
+   "FJ3303",
+   "FJ3306",
+   "FJ3292",
+   "FJ3304"
+  ],
+  "originText": "Humeroulnar head: common flexor tendon (medial epicondyle) and ulna; radial head: middle third of radius",
+  "insertionText": "Shafts of the middle phalanges of digits 2-5",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Flexor_digitorum_superficialis_muscle"
+  ]
+ },
+ "FJ1500": {
+  "name": "Right infraspinatus muscle",
+  "fma": "FMA32547",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Infraspinous fossa",
+  "insertionText": "Greater tubercle of the humerus (middle facet)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1501": {
+  "name": "Right opponens pollicis",
+  "fma": "FMA37390",
+  "origin": [
+   "FJ3388"
+  ],
+  "insertion": [
+   "FJ3350"
+  ],
+  "originText": "Flexor retinaculum, trapezium",
+  "insertionText": "Shaft of 1st metacarpal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1502": {
+  "name": "Right palmaris longus",
+  "fma": "FMA38463",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [],
+  "originText": "Common flexor tendon (medial epicondyle of humerus)",
+  "insertionText": "Palmar aponeurosis (soft tissue)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1503": {
+  "name": "Right pronator quadratus",
+  "fma": "FMA38454",
+  "origin": [
+   "FJ3391"
+  ],
+  "insertion": [
+   "FJ3349"
+  ],
+  "originText": "Anterior surface of distal fourth of ulna (medial side)",
+  "insertionText": "Anterior surface of distal fourth of radius",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1504": {
+  "name": "Right subscapularis",
+  "fma": "FMA13414",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Subscapular fossa (medial two-thirds of costal surface of scapula)",
+  "insertionText": "Lesser tubercle of the humerus",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1505": {
+  "name": "Right supinator",
+  "fma": "FMA38513",
+  "origin": [
+   "FJ3368",
+   "FJ3391"
+  ],
+  "insertion": [
+   "FJ3349"
+  ],
+  "originText": "Lateral epicondyle of humerus, supinator crest and fossa of ulna, radial collateral and annular ligaments",
+  "insertionText": "Lateral side of proximal third of radius",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1506": {
+  "name": "Right supraspinatus",
+  "fma": "FMA32544",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Supraspinous fossa",
+  "insertionText": "Greater tubercle of the humerus (highest facet)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1507": {
+  "name": "Right teres major",
+  "fma": "FMA32551",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Dorsal surface of the inferior angle of the scapula",
+  "insertionText": "Crest of the lesser tubercle of the humerus",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1508": {
+  "name": "Right teres minor",
+  "fma": "FMA32553",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Upper 2/3 of lateral border of scapula",
+  "insertionText": "Greater tubercle of the humerus (lowest facet)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1509": {
+  "name": "Set of dorsal interossei of right hand",
+  "fma": "FMA42404",
+  "origin": [
+   "FJ3350",
+   "FJ3352",
+   "FJ3354",
+   "FJ3356",
+   "FJ3358"
+  ],
+  "insertion": [
+   "FJ3322",
+   "FJ3325",
+   "FJ3326"
+  ],
+  "originText": "Four muscles, each from two adjacent metacarpal shafts (1-5)",
+  "insertionText": "Base of proximal phalanx and extensor expansion: lateral 2nd, lateral and medial 3rd, medial 4th digit",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Dorsal_interossei_of_the_hand"
+  ]
+ },
+ "FJ1510": {
+  "name": "Set of lumbricals of right hand",
+  "fma": "FMA42398",
+  "origin": [],
+  "insertion": [
+   "FJ3322",
+   "FJ3325",
+   "FJ3326",
+   "FJ3323"
+  ],
+  "originText": "Flexor digitorum profundus tendons of digits 2-5 (soft tissue)",
+  "insertionText": "Extensor expansion on radial side of proximal phalanx of digits 2-5",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Lumbricals_of_the_hand"
+  ]
+ },
+ "FJ1511": {
+  "name": "Set of palmar interossei of right hand",
+  "fma": "FMA42402",
+  "origin": [
+   "FJ3350",
+   "FJ3352",
+   "FJ3356",
+   "FJ3358"
+  ],
+  "insertion": [
+   "FJ3327",
+   "FJ3322",
+   "FJ3326",
+   "FJ3323"
+  ],
+  "originText": "Palmar surface of shafts of metacarpals 1, 2, 4, 5",
+  "insertionText": "Base of proximal phalanx and extensor expansion: medial side of digits 1-2, lateral side of digits 4-5",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Palmar_interossei_muscles"
+  ]
+ },
+ "FJ1512": {
+  "name": "Short head of right biceps brachii",
+  "fma": "FMA37684",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ3349"
+  ],
+  "originText": "Tip of the coracoid process of the scapula",
+  "insertionText": "Tuberosity of the radius (and bicipital aponeurosis)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1513": {
+  "name": "Spinal part of right deltoid",
+  "fma": "FMA34684",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Lower lip of the crest of the spine of the scapula",
+  "insertionText": "Deltoid tuberosity of the humerus",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Deltoid_muscle"
+  ]
+ },
+ "FJ1514": {
+  "name": "Superficial head of right flexor pollicis brevis",
+  "fma": "FMA65198",
+  "origin": [
+   "FJ3388"
+  ],
+  "insertion": [
+   "FJ3327"
+  ],
+  "originText": "Flexor retinaculum, trapezium",
+  "insertionText": "Proximal phalanx of the thumb",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Flexor_pollicis_brevis_muscle"
+  ]
+ },
+ "FJ1515": {
+  "name": "Transverse head of right adductor pollicis",
+  "fma": "FMA46123",
+  "origin": [
+   "FJ3354"
+  ],
+  "insertion": [
+   "FJ3327"
+  ],
+  "originText": "Shaft of the 3rd metacarpal",
+  "insertionText": "Base of the proximal phalanx of the thumb",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Adductor_pollicis_muscle"
+  ]
+ },
+ "FJ1516": {
+  "name": "Ulnar head of right pronator teres",
+  "fma": "FMA38562",
+  "origin": [
+   "FJ3391"
+  ],
+  "insertion": [
+   "FJ3349"
+  ],
+  "originText": "Medial side of coronoid process of ulna",
+  "insertionText": "Midpoint of lateral side of shaft of radius",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Pronator_teres_muscle"
+  ]
+ },
+ "FJ1517": {
+  "name": "Right extensor carpi ulnaris",
+  "fma": null,
+  "origin": [
+   "FJ3368",
+   "FJ3391"
+  ],
+  "insertion": [
+   "FJ3358"
+  ],
+  "originText": "Common extensor tendon (lateral epicondyle of humerus) and middle half of posterior border of ulna",
+  "insertionText": "Medial side of the base of the 5th metacarpal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Extensor_carpi_ulnaris_muscle"
+  ]
+ },
+ "FJ1518": {
+  "name": "Ulnar head of right flexor carpi ulnaris",
+  "fma": "FMA38619",
+  "origin": [
+   "FJ3391"
+  ],
+  "insertion": [
+   "FJ3382",
+   "FJ3367",
+   "FJ3358"
+  ],
+  "originText": "Medial border of olecranon and upper 2/3 of posterior border of ulna",
+  "insertionText": "Pisiform, hook of hamate, base of 5th metacarpal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Flexor_carpi_ulnaris_muscle"
+  ]
+ },
+ "FJ1520": {
+  "name": "Ascending part of right trapezius",
+  "fma": "FMA33581",
+  "origin": [
+   "FJ3166",
+   "FJ3169",
+   "FJ3171",
+   "FJ3173",
+   "FJ3174",
+   "FJ3175",
+   "FJ3154",
+   "FJ3155",
+   "FJ3156"
+  ],
+  "insertion": [
+   "FJ3384"
+  ],
+  "originText": "Spinous processes of T4-T12",
+  "insertionText": "Tubercle at the medial end of the spine of the scapula",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Trapezius"
+  ]
+ },
+ "FJ1521": {
+  "name": "Descending part of right trapezius",
+  "fma": "FMA33586",
+  "origin": [
+   "FJ3309",
+   "FJ3172"
+  ],
+  "insertion": [
+   "FJ3362"
+  ],
+  "originText": "Medial third of superior nuchal line, external occipital protuberance, ligamentum nuchae, spinous process of C7",
+  "insertionText": "Posterior border of lateral third of the clavicle",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Trapezius"
+  ]
+ },
+ "FJ1532": {
+  "name": "Right levator scapulae",
+  "fma": "FMA32540",
+  "origin": [
+   "FJ3176",
+   "FJ3177",
+   "FJ3161",
+   "FJ3164"
+  ],
+  "insertion": [
+   "FJ3384"
+  ],
+  "originText": "Transverse processes of C1-C4",
+  "insertionText": "Medial border of scapula from superior angle to spine",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Levator_scapulae_muscle"
+  ]
+ },
+ "FJ1536": {
+  "name": "Right rhomboid major",
+  "fma": "FMA13381",
+  "origin": [
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169"
+  ],
+  "insertion": [
+   "FJ3384"
+  ],
+  "originText": "Spines of vertebrae T2-T5",
+  "insertionText": "Medial border of scapula inferior to the spine",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1537": {
+  "name": "Right rhomboid minor",
+  "fma": "FMA13383",
+  "origin": [
+   "FJ3172",
+   "FJ3158"
+  ],
+  "insertion": [
+   "FJ3384"
+  ],
+  "originText": "Inferior end of ligamentum nuchae, spines of C7 and T1",
+  "insertionText": "Medial border of scapula at the root of the spine",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1554": {
+  "name": "Transverse part of right trapezius",
+  "fma": "FMA33584",
+  "origin": [
+   "FJ3172",
+   "FJ3158",
+   "FJ3160",
+   "FJ3163"
+  ],
+  "insertion": [
+   "FJ3384"
+  ],
+  "originText": "Spinous processes of C7-T3",
+  "insertionText": "Medial margin of acromion and superior lip of the spine of the scapula",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Trapezius"
+  ]
+ }
+}

@@ -1,0 +1,539 @@
+{
+ "FJ1592": {
+  "fma": "FMA13392",
+  "origin": [],
+  "insertion": [
+   "FJ3334"
+  ],
+  "originText": "",
+  "insertionText": "Right scalene tubercle",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions)",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1593": {
+  "fma": "FMA13390",
+  "origin": [
+   "FJ3167",
+   "FJ3161",
+   "FJ3170",
+   "FJ3172",
+   "FJ3177",
+   "FJ3164"
+  ],
+  "insertion": [
+   "FJ3334"
+  ],
+  "originText": "Transverse process of fifth cervical vertebra; Transverse process of third cervical vertebra; Transverse process of sixth cervical vertebra; Transverse process of seventh cervical vertebra; Transverse process of axis; Transverse process of fourth cervical vertebra",
+  "insertionText": "Superior surface of first rib",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions) [inherited from FMA13386: Scalenus medius]",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1594": {
+  "fma": "FMA13388",
+  "origin": [
+   "FJ3170",
+   "FJ3164",
+   "FJ3167"
+  ],
+  "insertion": [
+   "FJ3336"
+  ],
+  "originText": "Posterior tubercle of transverse process of sixth cervical vertebra; Posterior tubercle of transverse process of fourth cervical vertebra; Posterior tubercle of transverse process of fifth cervical vertebra",
+  "insertionText": "Second rib",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions) [inherited from FMA13387: Scalenus posterior]",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ2751": {
+  "fma": "FMA46703",
+  "origin": [
+   "FJ2772"
+  ],
+  "insertion": [],
+  "originText": "Greater horn of hyoid bone; Body of hyoid bone",
+  "insertionText": "Lateral part of tongue",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions) [inherited from FMA46691: Hyoglossus]",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1394": {
+  "fma": "FMA45960",
+  "origin": [
+   "FJ3365"
+  ],
+  "insertion": [],
+  "originText": "Area of origin of lateral head of right gastrocnemius",
+  "insertionText": "",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions)",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1395": {
+  "fma": "FMA45888",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [],
+  "originText": "Area of origin of long head of right biceps femoris",
+  "insertionText": "",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions)",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1397": {
+  "fma": "FMA45957",
+  "origin": [
+   "FJ3365"
+  ],
+  "insertion": [],
+  "originText": "Area of origin of medial head of right gastrocnemius",
+  "insertionText": "",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions)",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1421": {
+  "fma": "FMA43883",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3387"
+  ],
+  "originText": "Inferior pubic ramus; Inferior half of body of pubis",
+  "insertionText": "Medial surface of diaphysis of tibia",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions) [inherited from FMA43882: Gracilis]",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1422": {
+  "fma": "FMA22322",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "Anterior inferior iliac spine",
+  "insertionText": "Tendon of psoas major; Lesser trochanter",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions) [inherited from FMA22310: Iliacus]",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1430": {
+  "fma": "FMA22591",
+  "origin": [
+   "FJ3365"
+  ],
+  "insertion": [],
+  "originText": "Area of origin of right popliteus",
+  "insertionText": "",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions) [inherited from regional parts of fma22591: ]",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1433": {
+  "fma": "FMA38928",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3381"
+  ],
+  "originText": "Right anterior inferior iliac spine; Superior posterior zone of right acetabular rim",
+  "insertionText": "Base of right patella; Area of insertion of right rectus femoris",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions) [inherited from regional parts of fma38928: ]",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1434": {
+  "fma": "FMA22354",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3387"
+  ],
+  "originText": "Anterior superior iliac spine",
+  "insertionText": "Medial surface of tibia",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions) [inherited from FMA22353: Sartorius]",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1435": {
+  "fma": "FMA22448",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3365",
+   "FJ3387"
+  ],
+  "originText": "Tuberosity of ischium",
+  "insertionText": "Lateral condyle of femur; Medial condyle of tibia",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions) [inherited from FMA22438: Semimembranosus]",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1436": {
+  "fma": "FMA22358",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3387"
+  ],
+  "originText": "Tuberosity of ischium",
+  "insertionText": "Upper region of medial surface of tibia",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions) [inherited from FMA22357: Semitendinosus]",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1441": {
+  "fma": "FMA38934",
+  "origin": [],
+  "insertion": [
+   "FJ3381"
+  ],
+  "originText": "",
+  "insertionText": "Area of insertion of right vastus intermedius",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions) [inherited from regional parts of fma38934: ]",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1442": {
+  "fma": "FMA38930",
+  "origin": [
+   "FJ3365"
+  ],
+  "insertion": [
+   "FJ3381"
+  ],
+  "originText": "Area of origin of right vastus lateralis",
+  "insertionText": "Area of insertion of right vastus lateralis",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions) [inherited from regional parts of fma38930: ]",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1443": {
+  "fma": "FMA38932",
+  "origin": [],
+  "insertion": [
+   "FJ3381"
+  ],
+  "originText": "",
+  "insertionText": "Area of insertion of right vastus medialis",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions) [inherited from regional parts of fma38932: ]",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1444": {
+  "fma": "FMA45891",
+  "origin": [
+   "FJ3365"
+  ],
+  "insertion": [],
+  "originText": "Area of origin of short head of right biceps femoris",
+  "insertionText": "",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions)",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1526": {
+  "fma": "FMA22744",
+  "origin": [],
+  "insertion": [
+   "FJ3167",
+   "FJ3164",
+   "FJ3170"
+  ],
+  "originText": "",
+  "insertionText": "Transverse process of fifth cervical vertebra; Transverse process of fourth cervical vertebra; Transverse process of sixth cervical vertebra",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions) [inherited from FMA22704: Iliocostalis cervicis]",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1541": {
+  "fma": "FMA13405",
+  "origin": [
+   "FJ3162",
+   "FJ3157",
+   "FJ3155",
+   "FJ3156",
+   "FJ3159"
+  ],
+  "insertion": [
+   "FJ3332",
+   "FJ3331",
+   "FJ3330",
+   "FJ3348"
+  ],
+  "originText": "Spinous process of third lumbar vertebra; Spinous process of first lumbar vertebra; Spinous process of eleventh thoracic vertebra; Spinous process of twelfth thoracic vertebra; Spinous process of second lumbar vertebra",
+  "insertionText": "Inferior margin of twelfth rib; Inferior margin of eleventh rib; Inferior margin of tenth rib; Inferior margin of ninth rib",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions) [inherited from FMA13402: Serratus posterior inferior]",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1542": {
+  "fma": "FMA13403",
+  "origin": [
+   "FJ3160",
+   "FJ3172",
+   "FJ3158",
+   "FJ3163"
+  ],
+  "insertion": [
+   "FJ3336",
+   "FJ3342",
+   "FJ3340",
+   "FJ3338"
+  ],
+  "originText": "Spinous process of second thoracic vertebra; Spinous process of seventh cervical vertebra; Ligamentum nuchae; Spinous process of first thoracic vertebra; Spinous process of third thoracic vertebra",
+  "insertionText": "Second rib; Fifth rib; Fourth rib; Third rib",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions) [inherited from FMA13401: Serratus posterior superior]",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1456": {
+  "fma": "FMA13375",
+  "origin": [],
+  "insertion": [
+   "FJ3384"
+  ],
+  "originText": "",
+  "insertionText": "Right coracoid process",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions)",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1459": {
+  "fma": "FMA13398",
+  "origin": [
+   "FJ3334",
+   "FJ3346",
+   "FJ3342",
+   "FJ3340",
+   "FJ3344",
+   "FJ3347",
+   "FJ3338",
+   "FJ3336"
+  ],
+  "insertion": [
+   "FJ3384"
+  ],
+  "originText": "First rib; Seventh rib; Fifth rib; Fourth rib; Sixth rib; Eighth rib; Third rib; Second rib",
+  "insertionText": "Medial zone of scapula",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions) [inherited from FMA13397: Serratus anterior]",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1467": {
+  "fma": "FMA34682",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [],
+  "originText": "Superior part of acromion; Lateral part of acromion",
+  "insertionText": "",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions) [inherited from regional parts of fma34682: ]",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1468": {
+  "fma": "FMA34680",
+  "origin": [
+   "FJ3362"
+  ],
+  "insertion": [],
+  "originText": "Lateral region of diaphysis of clavicle",
+  "insertionText": "",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions) [inherited from regional parts of fma34680: ]",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1473": {
+  "fma": "FMA38617",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [],
+  "originText": "Medial epicondyle of humerus",
+  "insertionText": "",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions) [inherited from FMA38615: Humeral head of flexor carpi ulnaris]",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1478": {
+  "fma": "FMA37686",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [],
+  "originText": "Right supraglenoid tubercle",
+  "insertionText": "",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions)",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1486": {
+  "fma": "FMA37668",
+  "origin": [],
+  "insertion": [
+   "FJ3391"
+  ],
+  "originText": "",
+  "insertionText": "Right coronoid process",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions)",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1488": {
+  "fma": "FMA37665",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Right coracoid process",
+  "insertionText": "Area of insertion of right coracobrachialis",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions)",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1496": {
+  "fma": "FMA38460",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [
+   "FJ3354",
+   "FJ3352"
+  ],
+  "originText": "Medial epicondyle of humerus",
+  "insertionText": "Proximal epiphysis of third metacarpal bone; Proximal epiphysis of second metacarpal bone",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions) [inherited from FMA38459: Flexor carpi radialis]",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1497": {
+  "fma": "FMA38479",
+  "origin": [],
+  "insertion": [
+   "FJ3193",
+   "FJ3194",
+   "FJ3197",
+   "FJ3196"
+  ],
+  "originText": "",
+  "insertionText": "Proximal epiphysis of distal phalanx of index finger; Proximal epiphysis of distal phalanx of little finger; Proximal epiphysis of distal phalanx of ring finger; Proximal epiphysis of distal phalanx of middle finger",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions) [inherited from FMA38478: Flexor digitorum profundus]",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1498": {
+  "fma": "FMA38482",
+  "origin": [],
+  "insertion": [
+   "FJ3198"
+  ],
+  "originText": "",
+  "insertionText": "Proximal epiphysis of distal phalanx of thumb",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions) [inherited from FMA38481: Flexor pollicis longus]",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1500": {
+  "fma": "FMA32547",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Area of origin of right infraspinatus",
+  "insertionText": "Middle facet of greater tubercle of right humerus",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions)",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1502": {
+  "fma": "FMA38463",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [],
+  "originText": "Medial epicondyle of humerus",
+  "insertionText": "Superficial transverse metacarpal ligament; Palmar aponeurosis",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions) [inherited from FMA38462: Palmaris longus]",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1504": {
+  "fma": "FMA13414",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Right subscapular fossa",
+  "insertionText": "Lesser tubercle of right humerus",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions)",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1506": {
+  "fma": "FMA32544",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Right supraspinous fossa",
+  "insertionText": "Superior facet of greater tubercle of right humerus",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions)",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1507": {
+  "fma": "FMA32551",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Area of origin of right teres major",
+  "insertionText": "Area of insertion of right teres major",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions)",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1508": {
+  "fma": "FMA32553",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Area of origin of right teres minor",
+  "insertionText": "Inferior facet of greater tubercle of right humerus",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions)",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1512": {
+  "fma": "FMA37684",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [],
+  "originText": "Apical part of right coracoid process",
+  "insertionText": "",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions)",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1513": {
+  "fma": "FMA34684",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [],
+  "originText": "Lower edge of crest of spine of scapula",
+  "insertionText": "",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions) [inherited from regional parts of fma34684: ]",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1518": {
+  "fma": "FMA38619",
+  "origin": [
+   "FJ3391"
+  ],
+  "insertion": [],
+  "originText": "Olecranon; Common ulnar aponeurosis",
+  "insertionText": "",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions) [inherited from FMA38616: Ulnar head of flexor carpi ulnaris]",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ },
+ "FJ1532": {
+  "fma": "FMA32540",
+  "origin": [
+   "FJ3177",
+   "FJ3164",
+   "FJ3176",
+   "FJ3161"
+  ],
+  "insertion": [],
+  "originText": "Right transverse process of axis; Right transverse process of fourth cervical vertebra; Right transverse process of atlas; Right transverse process of third cervical vertebra",
+  "insertionText": "",
+  "relation": "http://purl.org/sig/ont/fma/has_origin, http://purl.org/sig/ont/fma/has_insertion (owl:someValuesFrom restrictions)",
+  "source": "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl (FMA 5.0 OWL, via http://purl.obolibrary.org/obo/fma.owl)"
+ }
+}

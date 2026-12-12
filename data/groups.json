@@ -1,0 +1,26 @@
+[
+  { "name": "right biceps brachii", "elements": ["FJ1478", "FJ1512"] },
+  { "name": "right triceps brachii", "elements": ["FJ1477", "FJ1479", "FJ1480"] },
+  { "name": "right deltoid", "elements": ["FJ1467", "FJ1468", "FJ1513"] },
+  { "name": "right pectoralis major, all parts", "elements": ["FJ1446", "FJ1447", "FJ1464"] },
+  { "name": "right trapezius", "elements": ["FJ1520", "FJ1521", "FJ1554"] },
+  { "name": "right rhomboids", "elements": ["FJ1536", "FJ1537"] },
+  { "name": "right rotator cuff", "elements": ["FJ1506", "FJ1500", "FJ1508", "FJ1504"] },
+  { "name": "right flexor carpi ulnaris", "elements": ["FJ1473", "FJ1518"] },
+  { "name": "right pronator teres", "elements": ["FJ1474", "FJ1516"] },
+  { "name": "right adductor pollicis", "elements": ["FJ1481", "FJ1515"] },
+  { "name": "right gastrocnemius", "elements": ["FJ1394", "FJ1397"] },
+  { "name": "right triceps surae", "elements": ["FJ1394", "FJ1397", "FJ1437"] },
+  { "name": "right biceps femoris", "elements": ["FJ1395", "FJ1444"] },
+  { "name": "right hamstrings", "elements": ["FJ1395", "FJ1444", "FJ1435", "FJ1436"] },
+  { "name": "right quadriceps femoris", "elements": ["FJ1433", "FJ1441", "FJ1442", "FJ1443"] },
+  { "name": "right gluteal muscles", "elements": ["FJ1418", "FJ1419", "FJ1420"] },
+  { "name": "right adductor hallucis", "elements": ["FJ1398", "FJ1445"] },
+  { "name": "right flexor hallucis brevis", "elements": ["FJ1393", "FJ1396"] },
+  { "name": "right scalene muscles", "elements": ["FJ1592", "FJ1593", "FJ1594"] },
+  { "name": "right cricothyroid", "elements": ["FJ2799", "FJ2801"] },
+  {
+    "name": "right erector spinae",
+    "elements": ["FJ1526", "FJ1527", "FJ1528", "FJ1533", "FJ1534", "FJ1535", "FJ1544"]
+  }
+]

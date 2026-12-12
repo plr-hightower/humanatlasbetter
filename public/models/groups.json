@@ -1,0 +1,374 @@
+[
+ {
+  "id": "FMA37686 + FMA37684",
+  "name": "right biceps brachii",
+  "elements": [
+   "FJ1478",
+   "FJ1512"
+  ]
+ },
+ {
+  "id": "FMA37687 + FMA37685",
+  "name": "left biceps brachii",
+  "elements": [
+   "FJ1478M",
+   "FJ1512M"
+  ]
+ },
+ {
+  "id": "FMA37697 + FMA37699 + FMA37695",
+  "name": "right triceps brachii",
+  "elements": [
+   "FJ1477",
+   "FJ1479",
+   "FJ1480"
+  ]
+ },
+ {
+  "id": "FMA37698 + FMA37700 + FMA37696",
+  "name": "left triceps brachii",
+  "elements": [
+   "FJ1477M",
+   "FJ1479M",
+   "FJ1480M"
+  ]
+ },
+ {
+  "id": "FMA34682 + FMA34680 + FMA34684",
+  "name": "right deltoid",
+  "elements": [
+   "FJ1467",
+   "FJ1468",
+   "FJ1513"
+  ]
+ },
+ {
+  "id": "FMA34683 + FMA34681 + FMA34685",
+  "name": "left deltoid",
+  "elements": [
+   "FJ1467M",
+   "FJ1468M",
+   "FJ1513M"
+  ]
+ },
+ {
+  "id": "FMA45874 + FMA34690 + FMA79979",
+  "name": "right pectoralis major, all parts",
+  "elements": [
+   "FJ1446",
+   "FJ1447",
+   "FJ1464"
+  ]
+ },
+ {
+  "id": "FMA45875 + FMA34691 + FMA79980",
+  "name": "left pectoralis major, all parts",
+  "elements": [
+   "FJ1446M",
+   "FJ1447M",
+   "FJ1464M"
+  ]
+ },
+ {
+  "id": "FMA33581 + FMA33586 + FMA33584",
+  "name": "right trapezius",
+  "elements": [
+   "FJ1520",
+   "FJ1521",
+   "FJ1554"
+  ]
+ },
+ {
+  "id": "FMA33583 + FMA33587 + FMA33585",
+  "name": "left trapezius",
+  "elements": [
+   "FJ1520M",
+   "FJ1521M",
+   "FJ1554M"
+  ]
+ },
+ {
+  "id": "FMA13381 + FMA13383",
+  "name": "right rhomboids",
+  "elements": [
+   "FJ1536",
+   "FJ1537"
+  ]
+ },
+ {
+  "id": "FMA13382 + FMA13384",
+  "name": "left rhomboids",
+  "elements": [
+   "FJ1536M",
+   "FJ1537M"
+  ]
+ },
+ {
+  "id": "FMA32544 + FMA32547 + FMA32553 + FMA13414",
+  "name": "right rotator cuff",
+  "elements": [
+   "FJ1506",
+   "FJ1500",
+   "FJ1508",
+   "FJ1504"
+  ]
+ },
+ {
+  "id": "FMA32545 + FMA32548 + FMA32554 + FMA13415",
+  "name": "left rotator cuff",
+  "elements": [
+   "FJ1506M",
+   "FJ1500M",
+   "FJ1508M",
+   "FJ1504M"
+  ]
+ },
+ {
+  "id": "FMA38617 + FMA38619",
+  "name": "right flexor carpi ulnaris",
+  "elements": [
+   "FJ1473",
+   "FJ1518"
+  ]
+ },
+ {
+  "id": "FMA38618 + FMA38620",
+  "name": "left flexor carpi ulnaris",
+  "elements": [
+   "FJ1473M",
+   "FJ1518M"
+  ]
+ },
+ {
+  "id": "FMA38560 + FMA38562",
+  "name": "right pronator teres",
+  "elements": [
+   "FJ1474",
+   "FJ1516"
+  ]
+ },
+ {
+  "id": "FMA38561 + FMA38563",
+  "name": "left pronator teres",
+  "elements": [
+   "FJ1474M",
+   "FJ1516M"
+  ]
+ },
+ {
+  "id": "FMA46121 + FMA46123",
+  "name": "right adductor pollicis",
+  "elements": [
+   "FJ1481",
+   "FJ1515"
+  ]
+ },
+ {
+  "id": "FMA46122 + FMA46124",
+  "name": "left adductor pollicis",
+  "elements": [
+   "FJ1481M",
+   "FJ1515M"
+  ]
+ },
+ {
+  "id": "FMA45960 + FMA45957",
+  "name": "right gastrocnemius",
+  "elements": [
+   "FJ1394",
+   "FJ1397"
+  ]
+ },
+ {
+  "id": "FMA45961 + FMA45958",
+  "name": "left gastrocnemius",
+  "elements": [
+   "FJ1394M",
+   "FJ1397M"
+  ]
+ },
+ {
+  "id": "FMA45960 + FMA45957 + FMA22558",
+  "name": "right triceps surae",
+  "elements": [
+   "FJ1394",
+   "FJ1397",
+   "FJ1437"
+  ]
+ },
+ {
+  "id": "FMA45961 + FMA45958 + FMA22559",
+  "name": "left triceps surae",
+  "elements": [
+   "FJ1394M",
+   "FJ1397M",
+   "FJ1437M"
+  ]
+ },
+ {
+  "id": "FMA45888 + FMA45891",
+  "name": "right biceps femoris",
+  "elements": [
+   "FJ1395",
+   "FJ1444"
+  ]
+ },
+ {
+  "id": "FMA45889 + FMA45892",
+  "name": "left biceps femoris",
+  "elements": [
+   "FJ1395M",
+   "FJ1444M"
+  ]
+ },
+ {
+  "id": "FMA45888 + FMA45891 + FMA22448 + FMA22358",
+  "name": "right hamstrings",
+  "elements": [
+   "FJ1395",
+   "FJ1444",
+   "FJ1435",
+   "FJ1436"
+  ]
+ },
+ {
+  "id": "FMA45889 + FMA45892 + FMA22449 + FMA22359",
+  "name": "left hamstrings",
+  "elements": [
+   "FJ1395M",
+   "FJ1444M",
+   "FJ1435M",
+   "FJ1436M"
+  ]
+ },
+ {
+  "id": "FMA38928 + FMA38934 + FMA38930 + FMA38932",
+  "name": "right quadriceps femoris",
+  "elements": [
+   "FJ1433",
+   "FJ1441",
+   "FJ1442",
+   "FJ1443"
+  ]
+ },
+ {
+  "id": "FMA38929 + FMA38935 + FMA38931 + FMA38933",
+  "name": "left quadriceps femoris",
+  "elements": [
+   "FJ1433M",
+   "FJ1441M",
+   "FJ1442M",
+   "FJ1443M"
+  ]
+ },
+ {
+  "id": "FMA22328 + FMA22330 + FMA22332",
+  "name": "right gluteal muscles",
+  "elements": [
+   "FJ1418",
+   "FJ1419",
+   "FJ1420"
+  ]
+ },
+ {
+  "id": "FMA22329 + FMA22331 + FMA22333",
+  "name": "left gluteal muscles",
+  "elements": [
+   "FJ1418M",
+   "FJ1419M",
+   "FJ1420M"
+  ]
+ },
+ {
+  "id": "FMA46018 + FMA46020",
+  "name": "right adductor hallucis",
+  "elements": [
+   "FJ1398",
+   "FJ1445"
+  ]
+ },
+ {
+  "id": "FMA46019 + FMA46021",
+  "name": "left adductor hallucis",
+  "elements": [
+   "FJ1398M",
+   "FJ1445M"
+  ]
+ },
+ {
+  "id": "FMA45973 + FMA45971",
+  "name": "right flexor hallucis brevis",
+  "elements": [
+   "FJ1393",
+   "FJ1396"
+  ]
+ },
+ {
+  "id": "FMA45974 + FMA45972",
+  "name": "left flexor hallucis brevis",
+  "elements": [
+   "FJ1393M",
+   "FJ1396M"
+  ]
+ },
+ {
+  "id": "FMA13392 + FMA13390 + FMA13388",
+  "name": "right scalene muscles",
+  "elements": [
+   "FJ1592",
+   "FJ1593",
+   "FJ1594"
+  ]
+ },
+ {
+  "id": "FMA13393 + FMA13391 + FMA13389",
+  "name": "left scalene muscles",
+  "elements": [
+   "FJ1570",
+   "FJ1571",
+   "FJ1572"
+  ]
+ },
+ {
+  "id": "FMA46613 + FMA46611",
+  "name": "right cricothyroid",
+  "elements": [
+   "FJ2799",
+   "FJ2801"
+  ]
+ },
+ {
+  "id": "FMA46614 + FMA46612",
+  "name": "left cricothyroid",
+  "elements": [
+   "FJ2781",
+   "FJ2783"
+  ]
+ },
+ {
+  "id": "FMA22744 + FMA22740 + FMA22742 + FMA22754 + FMA22757 + FMA22751 + FMA22779",
+  "name": "right erector spinae",
+  "elements": [
+   "FJ1526",
+   "FJ1527",
+   "FJ1528",
+   "FJ1533",
+   "FJ1534",
+   "FJ1535",
+   "FJ1544"
+  ]
+ },
+ {
+  "id": "FMA22745 + FMA22741 + FMA22743 + FMA22756 + FMA22758 + FMA22753 + FMA22780",
+  "name": "left erector spinae",
+  "elements": [
+   "FJ1526M",
+   "FJ1527M",
+   "FJ1528M",
+   "FJ1533M",
+   "FJ1534M",
+   "FJ1535M",
+   "FJ1544M"
+  ]
+ }
+]

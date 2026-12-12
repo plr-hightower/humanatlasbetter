@@ -1,0 +1,1434 @@
+{
+ "FJ1450": {
+  "name": "superficial perineal muscle",
+  "fma": null,
+  "origin": [
+   "FJ3152",
+   "FJ3288"
+  ],
+  "insertion": [],
+  "originText": "Medial surface of the ischial ramus",
+  "insertionText": "Contralateral muscle and perineal body",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_pelvis_perineum.html"
+  ]
+ },
+ "FJ1450M": {
+  "name": "External anal sphincter",
+  "fma": null,
+  "origin": [],
+  "insertion": [],
+  "originText": "Perineal body (central tendinous point of the perineum)",
+  "insertionText": "Encircles the anal canal; superficial fibers attach to the coccyx (anococcygeal body)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_pelvis_perineum.html"
+  ]
+ },
+ "FJ1451": {
+  "name": "external intercostal muscle",
+  "fma": null,
+  "origin": [
+   "FJ3334",
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3228",
+   "FJ3229",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226"
+  ],
+  "insertion": [
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3332",
+   "FJ3229",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226",
+   "FJ3227"
+  ],
+  "originText": "Lower border of a rib (ribs 1-11)",
+  "insertionText": "Upper border of the rib below, fibers coursing downward and medially",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_thorax.html"
+  ]
+ },
+ "FJ1451M": {
+  "name": "External intercostal muscle",
+  "fma": null,
+  "origin": [
+   "FJ3334",
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3228",
+   "FJ3229",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226"
+  ],
+  "insertion": [
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3332",
+   "FJ3229",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226",
+   "FJ3227"
+  ],
+  "originText": "Lower border of a rib (ribs 1-11)",
+  "insertionText": "Upper border of the rib below, fibers coursing downward and medially",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_thorax.html"
+  ]
+ },
+ "FJ1452": {
+  "name": "Right external oblique",
+  "fma": "FMA13336",
+  "origin": [
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3332"
+  ],
+  "insertion": [
+   "FJ3152"
+  ],
+  "originText": "External surfaces of lower 8 ribs (5-12)",
+  "insertionText": "Linea alba, pubic crest and tubercle, ASIS and anterior half of iliac crest",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_abdomen.html",
+   "https://en.wikipedia.org/wiki/Abdominal_external_oblique_muscle"
+  ]
+ },
+ "FJ1454": {
+  "name": "innermost intercostal muscle",
+  "fma": null,
+  "origin": [
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3332",
+   "FJ3229",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226",
+   "FJ3227"
+  ],
+  "insertion": [
+   "FJ3334",
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3228",
+   "FJ3229",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226"
+  ],
+  "originText": "Upper border of a rib (ribs 2-12)",
+  "insertionText": "Inferior margin of the rib above, fibers coursing upward and medially",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_thorax.html"
+  ]
+ },
+ "FJ1454M": {
+  "name": "Innermost intercostal muscle",
+  "fma": null,
+  "origin": [
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3332",
+   "FJ3229",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226",
+   "FJ3227"
+  ],
+  "insertion": [
+   "FJ3334",
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3228",
+   "FJ3229",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226"
+  ],
+  "originText": "Upper border of a rib (ribs 2-12)",
+  "insertionText": "Inferior margin of the rib above, fibers coursing upward and medially",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_thorax.html"
+  ]
+ },
+ "FJ1455": {
+  "name": "internal intercostal muscle",
+  "fma": null,
+  "origin": [
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3332",
+   "FJ3229",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226",
+   "FJ3227"
+  ],
+  "insertion": [
+   "FJ3334",
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3228",
+   "FJ3229",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226"
+  ],
+  "originText": "Upper border of a rib (ribs 2-12)",
+  "insertionText": "Lower border of the rib above, fibers coursing upward and medially",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_thorax.html"
+  ]
+ },
+ "FJ1455M": {
+  "name": "Internal intercostal muscle",
+  "fma": null,
+  "origin": [
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3332",
+   "FJ3229",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226",
+   "FJ3227"
+  ],
+  "insertion": [
+   "FJ3334",
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3228",
+   "FJ3229",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226"
+  ],
+  "originText": "Upper border of a rib (ribs 2-12)",
+  "insertionText": "Lower border of the rib above, fibers coursing upward and medially",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_thorax.html"
+  ]
+ },
+ "FJ1461": {
+  "name": "Right transversus thoracis",
+  "fma": "FMA9761",
+  "origin": [
+   "FJ3178",
+   "FJ3153"
+  ],
+  "insertion": [
+   "FJ3335",
+   "FJ3337",
+   "FJ3339",
+   "FJ3341",
+   "FJ3343"
+  ],
+  "originText": "Posterior surface of the sternum (body and xiphoid)",
+  "insertionText": "Inner surfaces of costal cartilages 2-6",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_thorax.html",
+   "https://en.wikipedia.org/wiki/Transversus_thoracis_muscle"
+  ]
+ },
+ "FJ1462": {
+  "name": "Set of right levatores costarum breves",
+  "fma": "FMA74077",
+  "origin": [
+   "FJ3172",
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171",
+   "FJ3173",
+   "FJ3174",
+   "FJ3175",
+   "FJ3154",
+   "FJ3155"
+  ],
+  "insertion": [
+   "FJ3334",
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3332"
+  ],
+  "originText": "Tips of transverse processes of C7-T11",
+  "insertionText": "Outer surface of the rib immediately below, between tubercle and angle",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_thorax.html",
+   "https://en.wikipedia.org/wiki/Levatores_costarum_muscles"
+  ]
+ },
+ "FJ1463": {
+  "name": "Set of right levatores costarum longi",
+  "fma": "FMA74075",
+  "origin": [
+   "FJ3173",
+   "FJ3174",
+   "FJ3175",
+   "FJ3154"
+  ],
+  "insertion": [
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3332"
+  ],
+  "originText": "Transverse processes of the four lower levels (T7-T10)",
+  "insertionText": "Second rib below the origin (ribs 9-12)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_thorax.html",
+   "https://en.wikipedia.org/wiki/Levatores_costarum_muscles"
+  ]
+ },
+ "FJ1522": {
+  "name": "Right lumbar rotator",
+  "fma": "FMA23089",
+  "origin": [
+   "FJ3157",
+   "FJ3159",
+   "FJ3162",
+   "FJ3165",
+   "FJ3168"
+  ],
+  "insertion": [
+   "FJ3155",
+   "FJ3156",
+   "FJ3157",
+   "FJ3159",
+   "FJ3162",
+   "FJ3165"
+  ],
+  "originText": "Transverse (mammillary) processes of lumbar vertebrae",
+  "insertionText": "Lamina/spinous process 1 (brevis) or 2 (longus) vertebrae above",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Rotatores_muscles"
+  ]
+ },
+ "FJ1524": {
+  "name": "Right cervical rotator",
+  "fma": "FMA81752",
+  "origin": [
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172"
+  ],
+  "insertion": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170"
+  ],
+  "originText": "Transverse processes of cervical vertebrae",
+  "insertionText": "Lamina/spinous process 1 (brevis) or 2 (longus) vertebrae above",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Rotatores_muscles"
+  ]
+ },
+ "FJ1525": {
+  "name": "thoracic rotator",
+  "fma": null,
+  "origin": [
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171",
+   "FJ3173",
+   "FJ3174",
+   "FJ3175",
+   "FJ3154",
+   "FJ3155",
+   "FJ3156"
+  ],
+  "insertion": [
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171",
+   "FJ3173",
+   "FJ3174",
+   "FJ3175",
+   "FJ3154",
+   "FJ3155"
+  ],
+  "originText": "Transverse processes of T2-T12",
+  "insertionText": "Lamina/spinous process root of the 1-2 vertebrae above (T1-T11)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Rotatores_muscles"
+  ]
+ },
+ "FJ1525M": {
+  "name": "Thoracic rotator",
+  "fma": null,
+  "origin": [
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171",
+   "FJ3173",
+   "FJ3174",
+   "FJ3175",
+   "FJ3154",
+   "FJ3155",
+   "FJ3156"
+  ],
+  "insertion": [
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171",
+   "FJ3173",
+   "FJ3174",
+   "FJ3175",
+   "FJ3154",
+   "FJ3155"
+  ],
+  "originText": "Transverse processes of T2-T12",
+  "insertionText": "Lamina/spinous process root of the 1-2 vertebrae above (T1-T11)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Rotatores_muscles"
+  ]
+ },
+ "FJ1526": {
+  "name": "Right iliocostalis cervicis",
+  "fma": "FMA22744",
+  "origin": [
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344"
+  ],
+  "insertion": [
+   "FJ3164",
+   "FJ3167",
+   "FJ3170"
+  ],
+  "originText": "Angles of ribs 3-6",
+  "insertionText": "Posterior tubercles of transverse processes of C4-C6",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Iliocostalis"
+  ]
+ },
+ "FJ1527": {
+  "name": "Right iliocostalis lumborum",
+  "fma": "FMA22740",
+  "origin": [
+   "FJ3152",
+   "FJ3393",
+   "FJ3155",
+   "FJ3156",
+   "FJ3157",
+   "FJ3159",
+   "FJ3162",
+   "FJ3165",
+   "FJ3168"
+  ],
+  "insertion": [
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3332"
+  ],
+  "originText": "Iliac crest, sacrum, thoracolumbar fascia, spinous processes T11-L5 (common erector spinae origin)",
+  "insertionText": "Inferior borders of angles of lower 6-9 ribs",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Iliocostalis"
+  ]
+ },
+ "FJ1528": {
+  "name": "Right iliocostalis thoracis",
+  "fma": "FMA22742",
+  "origin": [
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3332"
+  ],
+  "insertion": [
+   "FJ3334",
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3172"
+  ],
+  "originText": "Upper borders of angles of lower six ribs (7-12)",
+  "insertionText": "Angles of upper six ribs and transverse process of C7",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Iliocostalis"
+  ]
+ },
+ "FJ1533": {
+  "name": "Right longissimus capitis",
+  "fma": "FMA22754",
+  "origin": [
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172",
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169"
+  ],
+  "insertion": [
+   "FJ3386"
+  ],
+  "originText": "Transverse processes of T1-T5 and articular processes of C4-C7",
+  "insertionText": "Posterior margin of the mastoid process",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Longissimus"
+  ]
+ },
+ "FJ1534": {
+  "name": "Right longissimus cervicis",
+  "fma": "FMA22757",
+  "origin": [
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169"
+  ],
+  "insertion": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170"
+  ],
+  "originText": "Transverse processes of T1-T5",
+  "insertionText": "Posterior tubercles of transverse processes of C2-C6",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Longissimus"
+  ]
+ },
+ "FJ1535": {
+  "name": "Right longissimus thoracis",
+  "fma": "FMA22751",
+  "origin": [
+   "FJ3393",
+   "FJ3152",
+   "FJ3157",
+   "FJ3159",
+   "FJ3162",
+   "FJ3165",
+   "FJ3168"
+  ],
+  "insertion": [
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171",
+   "FJ3173",
+   "FJ3174",
+   "FJ3175",
+   "FJ3154",
+   "FJ3155",
+   "FJ3156",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3332"
+  ],
+  "originText": "Common erector spinae origin (sacrum, iliac crest); transverse and accessory processes of lumbar vertebrae",
+  "insertionText": "Tips of transverse processes of all thoracic vertebrae; lower 9-10 ribs between tubercle and angle",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Longissimus"
+  ]
+ },
+ "FJ1538": {
+  "name": "Right semispinalis capitis",
+  "fma": "FMA22876",
+  "origin": [
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172",
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171"
+  ],
+  "insertion": [
+   "FJ3309"
+  ],
+  "originText": "Transverse processes of T1-T6 (TTUHSC: C7-T12) and articular processes of C4-C7",
+  "insertionText": "Occipital bone between superior and inferior nuchal lines",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Semispinalis_muscles"
+  ]
+ },
+ "FJ1539": {
+  "name": "Right semispinalis cervicis",
+  "fma": "FMA22874",
+  "origin": [
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171"
+  ],
+  "insertion": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167"
+  ],
+  "originText": "Transverse processes of T1-T6",
+  "insertionText": "Spinous processes of C2-C5",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Semispinalis_muscles"
+  ]
+ },
+ "FJ1540": {
+  "name": "Right semispinalis thoracis",
+  "fma": "FMA22872",
+  "origin": [
+   "FJ3171",
+   "FJ3173",
+   "FJ3174",
+   "FJ3175",
+   "FJ3154"
+  ],
+  "insertion": [
+   "FJ3170",
+   "FJ3172",
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166"
+  ],
+  "originText": "Transverse processes of T6-T10",
+  "insertionText": "Spinous processes of C6-T4",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Semispinalis_muscles"
+  ]
+ },
+ "FJ1541": {
+  "name": "Right serratus posterior inferior",
+  "fma": "FMA13405",
+  "origin": [
+   "FJ3155",
+   "FJ3156",
+   "FJ3157",
+   "FJ3159"
+  ],
+  "insertion": [
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3332"
+  ],
+  "originText": "Thoracolumbar fascia, spines of T11-L2",
+  "insertionText": "Ribs 9-12, lateral to the angles",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://anatomy.ttuhscep.edu/schemes/back_tables.html"
+  ]
+ },
+ "FJ1542": {
+  "name": "Right serratus posterior superior",
+  "fma": "FMA13403",
+  "origin": [
+   "FJ3172",
+   "FJ3158",
+   "FJ3160",
+   "FJ3163"
+  ],
+  "insertion": [
+   "FJ3334",
+   "FJ3336",
+   "FJ3338",
+   "FJ3340"
+  ],
+  "originText": "Ligamentum nuchae, spines of C7-T3",
+  "insertionText": "Ribs 1-4, lateral to the angles",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://anatomy.ttuhscep.edu/schemes/back_tables.html"
+  ]
+ },
+ "FJ1543": {
+  "name": "spinalis",
+  "fma": null,
+  "origin": [
+   "FJ3172",
+   "FJ3158",
+   "FJ3160",
+   "FJ3155",
+   "FJ3156",
+   "FJ3157",
+   "FJ3159"
+  ],
+  "insertion": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171",
+   "FJ3173",
+   "FJ3174",
+   "FJ3309"
+  ],
+  "originText": "Spinous processes of T11-L2 (thoracis); nuchal ligament and spine of C7, sometimes T1-T2 (cervicis)",
+  "insertionText": "Spinous processes of upper thoracic vertebrae (T1-T8); spine of axis (C2-C4); base of skull (capitis)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Spinalis"
+  ]
+ },
+ "FJ1543M": {
+  "name": "Spinalis",
+  "fma": null,
+  "origin": [
+   "FJ3172",
+   "FJ3158",
+   "FJ3160",
+   "FJ3155",
+   "FJ3156",
+   "FJ3157",
+   "FJ3159"
+  ],
+  "insertion": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171",
+   "FJ3173",
+   "FJ3174",
+   "FJ3309"
+  ],
+  "originText": "Spinous processes of T11-L2 (thoracis); nuchal ligament and spine of C7, sometimes T1-T2 (cervicis)",
+  "insertionText": "Spinous processes of upper thoracic vertebrae (T1-T8); spine of axis (C2-C4); base of skull (capitis)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Spinalis"
+  ]
+ },
+ "FJ1544": {
+  "name": "Right spinalis thoracis",
+  "fma": "FMA22779",
+  "origin": [
+   "FJ3155",
+   "FJ3156",
+   "FJ3157",
+   "FJ3159"
+  ],
+  "insertion": [
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171",
+   "FJ3173",
+   "FJ3174"
+  ],
+  "originText": "Spinous processes of T11-L2",
+  "insertionText": "Spinous processes of upper thoracic vertebrae (4 to 8)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Spinalis"
+  ]
+ },
+ "FJ1545": {
+  "name": "Right splenius capitis",
+  "fma": "FMA22728",
+  "origin": [
+   "FJ3172",
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171"
+  ],
+  "insertion": [
+   "FJ3386",
+   "FJ3309"
+  ],
+  "originText": "Ligamentum nuchae and spines of C7-T6 (Wikipedia: C7-T3)",
+  "insertionText": "Mastoid process and lateral end of the superior nuchal line",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Splenius_capitis_muscle"
+  ]
+ },
+ "FJ1546": {
+  "name": "Right splenius cervicis",
+  "fma": "FMA22726",
+  "origin": [
+   "FJ3172",
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171"
+  ],
+  "insertion": [
+   "FJ3176",
+   "FJ3177",
+   "FJ3161"
+  ],
+  "originText": "Ligamentum nuchae and spines of C7-T6 (Wikipedia: T3-T6)",
+  "insertionText": "Posterior tubercles of transverse processes of C1-C3",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Splenius_cervicis_muscle"
+  ]
+ },
+ "FJ1547": {
+  "name": "lateral lumbar intertransversarius",
+  "fma": null,
+  "origin": [
+   "FJ3159",
+   "FJ3162",
+   "FJ3165",
+   "FJ3168"
+  ],
+  "insertion": [
+   "FJ3157",
+   "FJ3159",
+   "FJ3162",
+   "FJ3165"
+  ],
+  "originText": "Transverse process of lumbar vertebra (L2-L5)",
+  "insertionText": "Transverse process of the vertebra above (L1-L4)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Intertransversarii"
+  ]
+ },
+ "FJ1547M": {
+  "name": "Lateral lumbar intertransversarius",
+  "fma": null,
+  "origin": [
+   "FJ3159",
+   "FJ3162",
+   "FJ3165",
+   "FJ3168"
+  ],
+  "insertion": [
+   "FJ3157",
+   "FJ3159",
+   "FJ3162",
+   "FJ3165"
+  ],
+  "originText": "Transverse process of lumbar vertebra (L2-L5)",
+  "insertionText": "Transverse process of the vertebra above (L1-L4)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Intertransversarii"
+  ]
+ },
+ "FJ1548": {
+  "name": "medial lumbar intertransversarius",
+  "fma": null,
+  "origin": [
+   "FJ3159",
+   "FJ3162",
+   "FJ3165",
+   "FJ3168"
+  ],
+  "insertion": [
+   "FJ3157",
+   "FJ3159",
+   "FJ3162",
+   "FJ3165"
+  ],
+  "originText": "Mammillary process of lumbar vertebra (L2-L5)",
+  "insertionText": "Accessory process of the vertebra above (L1-L4)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Intertransversarii"
+  ]
+ },
+ "FJ1548M": {
+  "name": "Medial lumbar intertransversarius",
+  "fma": null,
+  "origin": [
+   "FJ3159",
+   "FJ3162",
+   "FJ3165",
+   "FJ3168"
+  ],
+  "insertion": [
+   "FJ3157",
+   "FJ3159",
+   "FJ3162",
+   "FJ3165"
+  ],
+  "originText": "Mammillary process of lumbar vertebra (L2-L5)",
+  "insertionText": "Accessory process of the vertebra above (L1-L4)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Intertransversarii"
+  ]
+ },
+ "FJ1549": {
+  "name": "set of anterior cervical intertransversarii",
+  "fma": null,
+  "origin": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172",
+   "FJ3158"
+  ],
+  "insertion": [
+   "FJ3176",
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172"
+  ],
+  "originText": "Anterior tubercle of transverse process (C2-T1)",
+  "insertionText": "Anterior tubercle of transverse process of the vertebra above (C1-C7)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Intertransversarii"
+  ]
+ },
+ "FJ1549M": {
+  "name": "Set of anterior cervical intertransversarii",
+  "fma": null,
+  "origin": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172",
+   "FJ3158"
+  ],
+  "insertion": [
+   "FJ3176",
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172"
+  ],
+  "originText": "Anterior tubercle of transverse process (C2-T1)",
+  "insertionText": "Anterior tubercle of transverse process of the vertebra above (C1-C7)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Intertransversarii"
+  ]
+ },
+ "FJ1550": {
+  "name": "set of interspinales lumborum",
+  "fma": null,
+  "origin": [
+   "FJ3159",
+   "FJ3162",
+   "FJ3165",
+   "FJ3168"
+  ],
+  "insertion": [
+   "FJ3157",
+   "FJ3159",
+   "FJ3162",
+   "FJ3165"
+  ],
+  "originText": "Spinous process of lumbar vertebra (L2-L5)",
+  "insertionText": "Spinous process of the vertebra above (L1-L4); four pairs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Interspinales_muscles"
+  ]
+ },
+ "FJ1550M": {
+  "name": "Set of interspinales lumborum",
+  "fma": null,
+  "origin": [
+   "FJ3159",
+   "FJ3162",
+   "FJ3165",
+   "FJ3168"
+  ],
+  "insertion": [
+   "FJ3157",
+   "FJ3159",
+   "FJ3162",
+   "FJ3165"
+  ],
+  "originText": "Spinous process of lumbar vertebra (L2-L5)",
+  "insertionText": "Spinous process of the vertebra above (L1-L4); four pairs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Interspinales_muscles"
+  ]
+ },
+ "FJ1551": {
+  "name": "Right interspinalis thoracis",
+  "fma": "FMA22890",
+  "origin": [
+   "FJ3160",
+   "FJ3163",
+   "FJ3156"
+  ],
+  "insertion": [
+   "FJ3158",
+   "FJ3160",
+   "FJ3155"
+  ],
+  "originText": "Spinous processes T2 (sometimes T3) and T12",
+  "insertionText": "Spinous process of vertebra above (T1-T2, T11)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Interspinales_muscles"
+  ]
+ },
+ "FJ1552": {
+  "name": "set of interspinales cervicis",
+  "fma": null,
+  "origin": [
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172",
+   "FJ3158"
+  ],
+  "insertion": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172"
+  ],
+  "originText": "Spinous process apex (C3-T1)",
+  "insertionText": "Spinous process apex of the vertebra above (C2-C7); six pairs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Interspinales_muscles"
+  ]
+ },
+ "FJ1552M": {
+  "name": "Set of interspinales cervicis",
+  "fma": null,
+  "origin": [
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172",
+   "FJ3158"
+  ],
+  "insertion": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172"
+  ],
+  "originText": "Spinous process apex (C3-T1)",
+  "insertionText": "Spinous process apex of the vertebra above (C2-C7); six pairs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Interspinales_muscles"
+  ]
+ },
+ "FJ1553": {
+  "name": "set of posterior cervical intertransversarii",
+  "fma": null,
+  "origin": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172",
+   "FJ3158"
+  ],
+  "insertion": [
+   "FJ3176",
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172"
+  ],
+  "originText": "Posterior tubercle of transverse process (C2-T1)",
+  "insertionText": "Posterior tubercle of transverse process of the vertebra above (C1-C7)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Intertransversarii"
+  ]
+ },
+ "FJ1553M": {
+  "name": "Set of posterior cervical intertransversarii",
+  "fma": null,
+  "origin": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172",
+   "FJ3158"
+  ],
+  "insertion": [
+   "FJ3176",
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172"
+  ],
+  "originText": "Posterior tubercle of transverse process (C2-T1)",
+  "insertionText": "Posterior tubercle of transverse process of the vertebra above (C1-C7)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Intertransversarii"
+  ]
+ },
+ "FJ2543": {
+  "name": "External anal sphincter",
+  "fma": null,
+  "origin": [],
+  "insertion": [],
+  "originText": "Perineal body (central tendinous point of the perineum)",
+  "insertionText": "Encircles the anal canal; superficial fibers attach to the coccyx (anococcygeal body)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_pelvis_perineum.html"
+  ]
+ },
+ "FJ2547": {
+  "name": "Right coccygeus",
+  "fma": "FMA46443",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3393"
+  ],
+  "originText": "Ischial spine",
+  "insertionText": "Side of the coccyx and lower sacrum",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_pelvis_perineum.html",
+   "https://en.wikipedia.org/wiki/Coccygeus_muscle"
+  ]
+ },
+ "FJ2548": {
+  "name": "External anal sphincter",
+  "fma": null,
+  "origin": [],
+  "insertion": [],
+  "originText": "Perineal body (central tendinous point of the perineum)",
+  "insertionText": "Encircles the anal canal; superficial fibers attach to the coccyx (anococcygeal body)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_pelvis_perineum.html"
+  ]
+ },
+ "FJ2549": {
+  "name": "Right iliococcygeus",
+  "fma": "FMA45858",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [],
+  "originText": "Arcus tendineus levator ani and the ischial spine",
+  "insertionText": "Anococcygeal raphe and the coccyx",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_pelvis_perineum.html"
+  ]
+ },
+ "FJ2550": {
+  "name": "Right pubococcygeus",
+  "fma": "FMA45854",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [],
+  "originText": "Posterior aspect of the superior pubic ramus",
+  "insertionText": "Coccyx",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_pelvis_perineum.html"
+  ]
+ },
+ "FJ2551": {
+  "name": "Right puborectalis",
+  "fma": "FMA45856",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [],
+  "originText": "Posterior aspect of the body of the pubis",
+  "insertionText": "Unites with contralateral puborectalis posterior to the rectum",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_pelvis_perineum.html"
+  ]
+ },
+ "FJ3131": {
+  "name": "Diaphragm",
+  "fma": "FMA13295",
+  "origin": [
+   "FJ3153",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3332",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226",
+   "FJ3227",
+   "FJ3345",
+   "FJ3255",
+   "FJ3157",
+   "FJ3159",
+   "FJ3162"
+  ],
+  "insertion": [],
+  "originText": "Xiphoid process, costal margin (ribs/cartilages 7-12), arcuate ligaments, bodies of L1-L3",
+  "insertionText": "Central tendon of the diaphragm",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_thorax.html",
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_abdomen.html",
+   "https://en.wikipedia.org/wiki/Thoracic_diaphragm"
+  ]
+ }
+}

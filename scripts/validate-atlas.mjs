@@ -34,3 +34,31 @@ assert.equal(tris, atlas.triangles);
 console.log(
   `Verified ${ids.size} individually indexed meshes, ${atlas.concepts.length} complete concept mappings, ${tris.toLocaleString()} triangles, and every binary buffer.`,
 );
+const overrides = JSON.parse(fs.readFileSync(new URL("overrides.json", base))),
+  attachments = JSON.parse(fs.readFileSync(new URL("attachments.json", base))),
+  groups = JSON.parse(fs.readFileSync(new URL("groups.json", base)));
+const systemOf = new Map(atlas.parts.map((p) => [p.id, overrides[p.id] ?? p.system]));
+for (const id of Object.keys(overrides)) assert.ok(ids.has(id), `Unknown override ${id}`);
+for (const [id, entry] of Object.entries(attachments)) {
+  assert.equal(systemOf.get(id), "muscular", `Attachment key ${id} is not a muscle`);
+  for (const bone of [...entry.origin, ...entry.insertion])
+    assert.equal(systemOf.get(bone), "skeletal", `${id} attaches to non-skeletal ${bone}`);
+  assert.ok(entry.originText && entry.insertionText, `${id} lacks attachment text`);
+  assert.ok(
+    entry.sources.length && entry.sources.every((url) => new URL(url)),
+    `${id} lacks sources`,
+  );
+}
+const uncovered = atlas.parts.filter(
+  (p) => systemOf.get(p.id) === "muscular" && !/papillary/i.test(p.name) && !attachments[p.id],
+);
+assert.deepEqual(
+  uncovered.map((p) => p.id),
+  [],
+  "Muscles without attachments",
+);
+for (const group of groups)
+  for (const id of group.elements) assert.ok(ids.has(id), `${group.name} has unknown ${id}`);
+console.log(
+  `Verified ${Object.keys(attachments).length} sourced muscle attachments, ${groups.length} muscle groups and ${Object.keys(overrides).length} system overrides.`,
+);

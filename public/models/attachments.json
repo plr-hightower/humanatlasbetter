@@ -1,0 +1,7489 @@
+{
+ "FJ1294": {
+  "name": "Left inferior oblique",
+  "fma": "FMA49051",
+  "origin": [
+   "FJ3269"
+  ],
+  "insertion": [],
+  "originText": "floor of the orbit lateral to the lacrimal groove (orbital surface of maxilla)",
+  "insertionText": "sclera on the inferior surface of the eyeball",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1295": {
+  "name": "Left inferior rectus",
+  "fma": "FMA49047",
+  "origin": [
+   "FJ3394"
+  ],
+  "insertion": [],
+  "originText": "common tendinous ring at the apex of the orbit (tendinous ring attached to sphenoid around optic canal)",
+  "insertionText": "sclera on the inferior surface of the eyeball",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1304": {
+  "name": "Left lateral rectus",
+  "fma": "FMA49055",
+  "origin": [
+   "FJ3394"
+  ],
+  "insertion": [],
+  "originText": "common tendinous ring at the apex of the orbit (tendinous ring attached to sphenoid around optic canal)",
+  "insertionText": "sclera on the lateral surface of the eyeball",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1306": {
+  "name": "Left levator palpebrae superioris",
+  "fma": "FMA49049",
+  "origin": [
+   "FJ3394"
+  ],
+  "insertion": [],
+  "originText": "apex of the orbit above the optic canal (lesser wing of sphenoid)",
+  "insertionText": "skin and fascia of upper eyelid and the superior tarsal plate",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1308": {
+  "name": "Left medial rectus",
+  "fma": "FMA49057",
+  "origin": [
+   "FJ3394"
+  ],
+  "insertion": [],
+  "originText": "common tendinous ring at the apex of the orbit (tendinous ring attached to sphenoid around optic canal)",
+  "insertionText": "sclera on the medial surface of the eyeball",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1322": {
+  "name": "Left superior oblique",
+  "fma": "FMA49053",
+  "origin": [
+   "FJ3394"
+  ],
+  "insertion": [],
+  "originText": "apex of the orbit above the optic canal (body of sphenoid)",
+  "insertionText": "sclera on the posterior superior surface of the eyeball",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1323": {
+  "name": "Left superior rectus",
+  "fma": "FMA49045",
+  "origin": [
+   "FJ3394"
+  ],
+  "insertion": [],
+  "originText": "common tendinous ring at the apex of the orbit (tendinous ring attached to sphenoid around optic canal)",
+  "insertionText": "sclera on the superior surface of the eyeball",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1345": {
+  "name": "Right inferior oblique",
+  "fma": "FMA49050",
+  "origin": [
+   "FJ3375"
+  ],
+  "insertion": [],
+  "originText": "floor of the orbit lateral to the lacrimal groove (orbital surface of maxilla)",
+  "insertionText": "sclera on the inferior surface of the eyeball",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1346": {
+  "name": "Right inferior rectus",
+  "fma": "FMA49046",
+  "origin": [
+   "FJ3394"
+  ],
+  "insertion": [],
+  "originText": "common tendinous ring at the apex of the orbit (tendinous ring attached to sphenoid around optic canal)",
+  "insertionText": "sclera on the inferior surface of the eyeball",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1355": {
+  "name": "Right lateral rectus",
+  "fma": "FMA49054",
+  "origin": [
+   "FJ3394"
+  ],
+  "insertion": [],
+  "originText": "common tendinous ring at the apex of the orbit (tendinous ring attached to sphenoid around optic canal)",
+  "insertionText": "sclera on the lateral surface of the eyeball",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1357": {
+  "name": "Right levator palpebrae superioris",
+  "fma": "FMA49048",
+  "origin": [
+   "FJ3394"
+  ],
+  "insertion": [],
+  "originText": "apex of the orbit above the optic canal (lesser wing of sphenoid)",
+  "insertionText": "skin and fascia of upper eyelid and the superior tarsal plate",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1359": {
+  "name": "Right medial rectus",
+  "fma": "FMA49056",
+  "origin": [
+   "FJ3394"
+  ],
+  "insertion": [],
+  "originText": "common tendinous ring at the apex of the orbit (tendinous ring attached to sphenoid around optic canal)",
+  "insertionText": "sclera on the medial surface of the eyeball",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1373": {
+  "name": "Right superior oblique",
+  "fma": "FMA49052",
+  "origin": [
+   "FJ3394"
+  ],
+  "insertion": [],
+  "originText": "apex of the orbit above the optic canal (body of sphenoid)",
+  "insertionText": "sclera on the posterior superior surface of the eyeball",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1374": {
+  "name": "Right superior rectus",
+  "fma": "FMA49044",
+  "origin": [
+   "FJ3394"
+  ],
+  "insertion": [],
+  "originText": "common tendinous ring at the apex of the orbit (tendinous ring attached to sphenoid around optic canal)",
+  "insertionText": "sclera on the superior surface of the eyeball",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1383": {
+  "name": "First lumbrical of right foot",
+  "fma": "FMA37717",
+  "origin": [],
+  "insertion": [
+   "FJ3319"
+  ],
+  "originText": "Medial side of flexor digitorum longus tendon(s) (soft tissue only)",
+  "insertionText": "Medial side of extensor expansion / proximal phalanx of toe 2",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Lumbricals_of_the_foot"
+  ]
+ },
+ "FJ1383M": {
+  "name": "First lumbrical of left foot",
+  "fma": "FMA37718",
+  "origin": [],
+  "insertion": [
+   "FJ3328"
+  ],
+  "originText": "Medial side of flexor digitorum longus tendon(s) (soft tissue only)",
+  "insertionText": "Medial side of extensor expansion / proximal phalanx of toe 2",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Lumbricals_of_the_foot"
+  ]
+ },
+ "FJ1384": {
+  "name": "First plantar interosseous of right foot",
+  "fma": "FMA37745",
+  "origin": [
+   "FJ3355"
+  ],
+  "insertion": [
+   "FJ3320"
+  ],
+  "originText": "Base and medial side of metatarsal 3",
+  "insertionText": "Medial side of base of proximal phalanx of toe 3; extensor expansion",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Plantar_interossei_muscles"
+  ]
+ },
+ "FJ1384M": {
+  "name": "First plantar interosseous of left foot",
+  "fma": "FMA37746",
+  "origin": [
+   "FJ3247"
+  ],
+  "insertion": [
+   "FJ3311"
+  ],
+  "originText": "Base and medial side of metatarsal 3",
+  "insertionText": "Medial side of base of proximal phalanx of toe 3; extensor expansion",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Plantar_interossei_muscles"
+  ]
+ },
+ "FJ1385": {
+  "name": "Second lumbrical of right foot",
+  "fma": "FMA37719",
+  "origin": [],
+  "insertion": [
+   "FJ3320"
+  ],
+  "originText": "Medial side of flexor digitorum longus tendon(s) (soft tissue only)",
+  "insertionText": "Medial side of extensor expansion / proximal phalanx of toe 3",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Lumbricals_of_the_foot"
+  ]
+ },
+ "FJ1385M": {
+  "name": "Second lumbrical of left foot",
+  "fma": "FMA37720",
+  "origin": [],
+  "insertion": [
+   "FJ3311"
+  ],
+  "originText": "Medial side of flexor digitorum longus tendon(s) (soft tissue only)",
+  "insertionText": "Medial side of extensor expansion / proximal phalanx of toe 3",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Lumbricals_of_the_foot"
+  ]
+ },
+ "FJ1386": {
+  "name": "Second plantar interosseous of right foot",
+  "fma": "FMA37743",
+  "origin": [
+   "FJ3357"
+  ],
+  "insertion": [
+   "FJ3321"
+  ],
+  "originText": "Base and medial side of metatarsal 4",
+  "insertionText": "Medial side of base of proximal phalanx of toe 4; extensor expansion",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Plantar_interossei_muscles"
+  ]
+ },
+ "FJ1386M": {
+  "name": "Second plantar interosseous of left foot",
+  "fma": "FMA37744",
+  "origin": [
+   "FJ3250"
+  ],
+  "insertion": [
+   "FJ3312"
+  ],
+  "originText": "Base and medial side of metatarsal 4",
+  "insertionText": "Medial side of base of proximal phalanx of toe 4; extensor expansion",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Plantar_interossei_muscles"
+  ]
+ },
+ "FJ1387": {
+  "name": "Third lumbrical of right foot",
+  "fma": "FMA37485",
+  "origin": [],
+  "insertion": [
+   "FJ3321"
+  ],
+  "originText": "Medial side of flexor digitorum longus tendon(s) (soft tissue only)",
+  "insertionText": "Medial side of extensor expansion / proximal phalanx of toe 4",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Lumbricals_of_the_foot"
+  ]
+ },
+ "FJ1387M": {
+  "name": "Third lumbrical of left foot",
+  "fma": "FMA37486",
+  "origin": [],
+  "insertion": [
+   "FJ3312"
+  ],
+  "originText": "Medial side of flexor digitorum longus tendon(s) (soft tissue only)",
+  "insertionText": "Medial side of extensor expansion / proximal phalanx of toe 4",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Lumbricals_of_the_foot"
+  ]
+ },
+ "FJ1388": {
+  "name": "Third plantar interosseous of right foot",
+  "fma": "FMA37741",
+  "origin": [
+   "FJ3359"
+  ],
+  "insertion": [
+   "FJ3324"
+  ],
+  "originText": "Base and medial side of metatarsal 5",
+  "insertionText": "Medial side of base of proximal phalanx of toe 5; extensor expansion",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Plantar_interossei_muscles"
+  ]
+ },
+ "FJ1388M": {
+  "name": "Third plantar interosseous of left foot",
+  "fma": "FMA37742",
+  "origin": [
+   "FJ3253"
+  ],
+  "insertion": [
+   "FJ3315"
+  ],
+  "originText": "Base and medial side of metatarsal 5",
+  "insertionText": "Medial side of base of proximal phalanx of toe 5; extensor expansion",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Plantar_interossei_muscles"
+  ]
+ },
+ "FJ1389": {
+  "name": "Fourth lumbrical of right foot",
+  "fma": "FMA37483",
+  "origin": [],
+  "insertion": [
+   "FJ3324"
+  ],
+  "originText": "Medial side of flexor digitorum longus tendon(s) (soft tissue only)",
+  "insertionText": "Medial side of extensor expansion / proximal phalanx of toe 5",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Lumbricals_of_the_foot"
+  ]
+ },
+ "FJ1389M": {
+  "name": "Fourth lumbrical of left foot",
+  "fma": "FMA37484",
+  "origin": [],
+  "insertion": [
+   "FJ3315"
+  ],
+  "originText": "Medial side of flexor digitorum longus tendon(s) (soft tissue only)",
+  "insertionText": "Medial side of extensor expansion / proximal phalanx of toe 5",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Lumbricals_of_the_foot"
+  ]
+ },
+ "FJ1390": {
+  "name": "Abductor digiti minimi of right foot",
+  "fma": "FMA37463",
+  "origin": [
+   "FJ3360"
+  ],
+  "insertion": [
+   "FJ3324"
+  ],
+  "originText": "Medial and lateral sides of calcaneal tuberosity",
+  "insertionText": "Lateral side of base of proximal phalanx of 5th toe",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1390M": {
+  "name": "Abductor digiti minimi of left foot",
+  "fma": "FMA37464",
+  "origin": [
+   "FJ3256"
+  ],
+  "insertion": [
+   "FJ3315"
+  ],
+  "originText": "Medial and lateral sides of calcaneal tuberosity",
+  "insertionText": "Lateral side of base of proximal phalanx of 5th toe",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1391": {
+  "name": "Flexor digiti minimi brevis of right foot",
+  "fma": "FMA37471",
+  "origin": [
+   "FJ3359"
+  ],
+  "insertion": [
+   "FJ3324"
+  ],
+  "originText": "Base of 5th metatarsal",
+  "insertionText": "Lateral side of base of proximal phalanx of 5th toe",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1391M": {
+  "name": "Flexor digiti minimi brevis of left foot",
+  "fma": "FMA37472",
+  "origin": [
+   "FJ3253"
+  ],
+  "insertion": [
+   "FJ3315"
+  ],
+  "originText": "Base of 5th metatarsal",
+  "insertionText": "Lateral side of base of proximal phalanx of 5th toe",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1393": {
+  "name": "Lateral head of right flexor hallucis brevis",
+  "fma": "FMA45973",
+  "origin": [
+   "FJ3364",
+   "FJ3373"
+  ],
+  "insertion": [
+   "FJ3310",
+   "FJ3376"
+  ],
+  "originText": "Cuboid and lateral cuneiform (shared origin of both heads; plantar ligaments)",
+  "insertionText": "Lateral side of base of proximal phalanx of great toe, via lateral sesamoid",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Flexor_hallucis_brevis_muscle"
+  ]
+ },
+ "FJ1393M": {
+  "name": "Lateral head of left flexor hallucis brevis",
+  "fma": "FMA45974",
+  "origin": [
+   "FJ3258",
+   "FJ3267"
+  ],
+  "insertion": [
+   "FJ3329",
+   "FJ3270"
+  ],
+  "originText": "Cuboid and lateral cuneiform (shared origin of both heads; plantar ligaments)",
+  "insertionText": "Lateral side of base of proximal phalanx of great toe, via lateral sesamoid",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Flexor_hallucis_brevis_muscle"
+  ]
+ },
+ "FJ1394": {
+  "name": "Lateral head of right gastrocnemius",
+  "fma": "FMA45960",
+  "origin": [
+   "FJ3365"
+  ],
+  "insertion": [
+   "FJ3360"
+  ],
+  "originText": "Femur above the lateral femoral condyle (FMA: Area of origin of lateral head of right gastrocnemius)",
+  "insertionText": "Posterior calcaneus via calcaneal (Achilles) tendon",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1394M": {
+  "name": "Lateral head of left gastrocnemius",
+  "fma": "FMA45961",
+  "origin": [
+   "FJ3259"
+  ],
+  "insertion": [
+   "FJ3256"
+  ],
+  "originText": "Femur above the lateral femoral condyle (FMA: Area of origin of lateral head of left gastrocnemius)",
+  "insertionText": "Posterior calcaneus via calcaneal (Achilles) tendon",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1395": {
+  "name": "Long head of right biceps femoris",
+  "fma": "FMA45888",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3366",
+   "FJ3387"
+  ],
+  "originText": "Ischial tuberosity (FMA: Area of origin of long head of right biceps femoris)",
+  "insertionText": "Head of fibula and lateral condyle of tibia",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1395M": {
+  "name": "Long head of left biceps femoris",
+  "fma": "FMA45889",
+  "origin": [
+   "FJ3288"
+  ],
+  "insertion": [
+   "FJ3260",
+   "FJ3282"
+  ],
+  "originText": "Ischial tuberosity (FMA: Area of origin of long head of left biceps femoris)",
+  "insertionText": "Head of fibula and lateral condyle of tibia",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1396": {
+  "name": "Medial head of right flexor hallucis brevis",
+  "fma": "FMA45971",
+  "origin": [
+   "FJ3364",
+   "FJ3373"
+  ],
+  "insertion": [
+   "FJ3310",
+   "FJ3372"
+  ],
+  "originText": "Cuboid and lateral cuneiform (shared origin of both heads; plantar ligaments)",
+  "insertionText": "Medial side of base of proximal phalanx of great toe, via medial sesamoid",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Flexor_hallucis_brevis_muscle"
+  ]
+ },
+ "FJ1396M": {
+  "name": "Medial head of left flexor hallucis brevis",
+  "fma": "FMA45972",
+  "origin": [
+   "FJ3258",
+   "FJ3267"
+  ],
+  "insertion": [
+   "FJ3329",
+   "FJ3266"
+  ],
+  "originText": "Cuboid and lateral cuneiform (shared origin of both heads; plantar ligaments)",
+  "insertionText": "Medial side of base of proximal phalanx of great toe, via medial sesamoid",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Flexor_hallucis_brevis_muscle"
+  ]
+ },
+ "FJ1397": {
+  "name": "Medial head of right gastrocnemius",
+  "fma": "FMA45957",
+  "origin": [
+   "FJ3365"
+  ],
+  "insertion": [
+   "FJ3360"
+  ],
+  "originText": "Femur above the medial femoral condyle (FMA: Area of origin of medial head of right gastrocnemius)",
+  "insertionText": "Posterior calcaneus via calcaneal (Achilles) tendon",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1397M": {
+  "name": "Medial head of left gastrocnemius",
+  "fma": "FMA45958",
+  "origin": [
+   "FJ3259"
+  ],
+  "insertion": [
+   "FJ3256"
+  ],
+  "originText": "Femur above the medial femoral condyle (FMA: Area of origin of medial head of left gastrocnemius)",
+  "insertionText": "Posterior calcaneus via calcaneal (Achilles) tendon",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1398": {
+  "name": "Oblique head of right adductor hallucis",
+  "fma": "FMA46018",
+  "origin": [
+   "FJ3353",
+   "FJ3355",
+   "FJ3357"
+  ],
+  "insertion": [
+   "FJ3310",
+   "FJ3376"
+  ],
+  "originText": "Bases of metatarsals 2-4",
+  "insertionText": "Lateral side of base of proximal phalanx of great toe; lateral sesamoid",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Adductor_hallucis_muscle"
+  ]
+ },
+ "FJ1398M": {
+  "name": "Oblique head of left adductor hallucis",
+  "fma": "FMA46019",
+  "origin": [
+   "FJ3244",
+   "FJ3247",
+   "FJ3250"
+  ],
+  "insertion": [
+   "FJ3329",
+   "FJ3270"
+  ],
+  "originText": "Bases of metatarsals 2-4",
+  "insertionText": "Lateral side of base of proximal phalanx of great toe; lateral sesamoid",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Adductor_hallucis_muscle"
+  ]
+ },
+ "FJ1399": {
+  "name": "Opponens digiti minimi of right foot",
+  "fma": "FMA86034",
+  "origin": [
+   "FJ3359"
+  ],
+  "insertion": [
+   "FJ3359"
+  ],
+  "originText": "Base of 5th metatarsal; long plantar ligament; fibularis longus tendon sheath",
+  "insertionText": "Lateral border of 5th metatarsal",
+  "sources": [
+   "https://kenhub.com/en/library/anatomy/opponens-digiti-minimi-muscle-of-foot"
+  ]
+ },
+ "FJ1399M": {
+  "name": "Opponens digiti minimi of left foot",
+  "fma": "FMA86035",
+  "origin": [
+   "FJ3253"
+  ],
+  "insertion": [
+   "FJ3253"
+  ],
+  "originText": "Base of 5th metatarsal; long plantar ligament; fibularis longus tendon sheath",
+  "insertionText": "Lateral border of 5th metatarsal",
+  "sources": [
+   "https://kenhub.com/en/library/anatomy/opponens-digiti-minimi-muscle-of-foot"
+  ]
+ },
+ "FJ1400": {
+  "name": "Right abductor hallucis",
+  "fma": "FMA37459",
+  "origin": [
+   "FJ3360"
+  ],
+  "insertion": [
+   "FJ3310",
+   "FJ3372"
+  ],
+  "originText": "Medial side of calcaneal tuberosity; plantar aponeurosis; flexor retinaculum",
+  "insertionText": "Medial side of base of proximal phalanx of great toe; medial sesamoid",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Abductor_hallucis_muscle"
+  ]
+ },
+ "FJ1400M": {
+  "name": "Left abductor hallucis",
+  "fma": "FMA37460",
+  "origin": [
+   "FJ3256"
+  ],
+  "insertion": [
+   "FJ3329",
+   "FJ3266"
+  ],
+  "originText": "Medial side of calcaneal tuberosity; plantar aponeurosis; flexor retinaculum",
+  "insertionText": "Medial side of base of proximal phalanx of great toe; medial sesamoid",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Abductor_hallucis_muscle"
+  ]
+ },
+ "FJ1401": {
+  "name": "Right adductor brevis",
+  "fma": "FMA22452",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "Inferior pubic ramus",
+  "insertionText": "Pectineal line and linea aspera of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1401M": {
+  "name": "Left adductor brevis",
+  "fma": "FMA22454",
+  "origin": [
+   "FJ3288"
+  ],
+  "insertion": [
+   "FJ3259"
+  ],
+  "originText": "Inferior pubic ramus",
+  "insertionText": "Pectineal line and linea aspera of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1402": {
+  "name": "Right adductor longus",
+  "fma": "FMA22456",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "Medial superior pubic ramus",
+  "insertionText": "Linea aspera of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1402M": {
+  "name": "Left adductor longus",
+  "fma": "FMA22457",
+  "origin": [
+   "FJ3288"
+  ],
+  "insertion": [
+   "FJ3259"
+  ],
+  "originText": "Medial superior pubic ramus",
+  "insertionText": "Linea aspera of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1403": {
+  "name": "Right adductor magnus",
+  "fma": "FMA22459",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "Ischiopubic ramus and ischial tuberosity",
+  "insertionText": "Linea aspera; adductor tubercle of femur (ischiocondylar part)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1403M": {
+  "name": "Left adductor magnus",
+  "fma": "FMA22460",
+  "origin": [
+   "FJ3288"
+  ],
+  "insertion": [
+   "FJ3259"
+  ],
+  "originText": "Ischiopubic ramus and ischial tuberosity",
+  "insertionText": "Linea aspera; adductor tubercle of femur (ischiocondylar part)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1404": {
+  "name": "Right adductor minimus",
+  "fma": "FMA43886",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "Lower inferior pubic ramus",
+  "insertionText": "Gluteal ridge and upper linea aspera of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1404M": {
+  "name": "Left adductor minimus",
+  "fma": "FMA43887",
+  "origin": [
+   "FJ3288"
+  ],
+  "insertion": [
+   "FJ3259"
+  ],
+  "originText": "Lower inferior pubic ramus",
+  "insertionText": "Gluteal ridge and upper linea aspera of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1406": {
+  "name": "Right extensor digitorum longus",
+  "fma": "FMA22548",
+  "origin": [
+   "FJ3387",
+   "FJ3366"
+  ],
+  "insertion": [
+   "FJ3300",
+   "FJ3301",
+   "FJ3302",
+   "FJ3305",
+   "FJ3189",
+   "FJ3190",
+   "FJ3191",
+   "FJ3195"
+  ],
+  "originText": "Lateral tibial condyle, anterior fibula; interosseous membrane",
+  "insertionText": "Extensor expansions of toes 2-5: bases of middle and distal phalanges",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1406M": {
+  "name": "Left extensor digitorum longus",
+  "fma": "FMA22549",
+  "origin": [
+   "FJ3282",
+   "FJ3260"
+  ],
+  "insertion": [
+   "FJ3293",
+   "FJ3294",
+   "FJ3295",
+   "FJ3298",
+   "FJ3179",
+   "FJ3180",
+   "FJ3181",
+   "FJ3185"
+  ],
+  "originText": "Lateral tibial condyle, anterior fibula; interosseous membrane",
+  "insertionText": "Extensor expansions of toes 2-5: bases of middle and distal phalanges",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1407": {
+  "name": "Right extensor hallucis brevis",
+  "fma": "FMA51144",
+  "origin": [
+   "FJ3360"
+  ],
+  "insertion": [
+   "FJ3310"
+  ],
+  "originText": "Superolateral surface of calcaneus",
+  "insertionText": "Dorsum of base of proximal phalanx of great toe",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1407M": {
+  "name": "Left extensor hallucis brevis",
+  "fma": "FMA51145",
+  "origin": [
+   "FJ3256"
+  ],
+  "insertion": [
+   "FJ3329"
+  ],
+  "originText": "Superolateral surface of calcaneus",
+  "insertionText": "Dorsum of base of proximal phalanx of great toe",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1408": {
+  "name": "Right extensor hallucis longus",
+  "fma": "FMA22546",
+  "origin": [
+   "FJ3366"
+  ],
+  "insertion": [
+   "FJ3192"
+  ],
+  "originText": "Middle anterior fibula; interosseous membrane",
+  "insertionText": "Base of distal phalanx of great toe",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1408M": {
+  "name": "Left extensor hallucis longus",
+  "fma": "FMA22547",
+  "origin": [
+   "FJ3260"
+  ],
+  "insertion": [
+   "FJ3182"
+  ],
+  "originText": "Middle anterior fibula; interosseous membrane",
+  "insertionText": "Base of distal phalanx of great toe",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1409": {
+  "name": "Right fibularis brevis",
+  "fma": "FMA22554",
+  "origin": [
+   "FJ3366"
+  ],
+  "insertion": [
+   "FJ3359"
+  ],
+  "originText": "Lower third of lateral fibula",
+  "insertionText": "Tuberosity of base of 5th metatarsal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1409M": {
+  "name": "Left fibularis brevis",
+  "fma": "FMA22555",
+  "origin": [
+   "FJ3260"
+  ],
+  "insertion": [
+   "FJ3253"
+  ],
+  "originText": "Lower third of lateral fibula",
+  "insertionText": "Tuberosity of base of 5th metatarsal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1410": {
+  "name": "Right fibularis longus",
+  "fma": "FMA22552",
+  "origin": [
+   "FJ3366"
+  ],
+  "insertion": [
+   "FJ3377",
+   "FJ3351"
+  ],
+  "originText": "Upper two-thirds of lateral fibula",
+  "insertionText": "Medial cuneiform and base of 1st metatarsal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1410M": {
+  "name": "Left fibularis longus",
+  "fma": "FMA22553",
+  "origin": [
+   "FJ3260"
+  ],
+  "insertion": [
+   "FJ3271",
+   "FJ3241"
+  ],
+  "originText": "Upper two-thirds of lateral fibula",
+  "insertionText": "Medial cuneiform and base of 1st metatarsal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1411": {
+  "name": "Right fibularis tertius",
+  "fma": "FMA22550",
+  "origin": [
+   "FJ3366"
+  ],
+  "insertion": [
+   "FJ3359"
+  ],
+  "originText": "Distal anterior fibula",
+  "insertionText": "Dorsum of shaft of 5th metatarsal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1411M": {
+  "name": "Left fibularis tertius",
+  "fma": "FMA22551",
+  "origin": [
+   "FJ3260"
+  ],
+  "insertion": [
+   "FJ3253"
+  ],
+  "originText": "Distal anterior fibula",
+  "insertionText": "Dorsum of shaft of 5th metatarsal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1412": {
+  "name": "Right flexor accessorius",
+  "fma": "FMA37465",
+  "origin": [
+   "FJ3360"
+  ],
+  "insertion": [],
+  "originText": "Anterior calcaneus; long plantar ligament",
+  "insertionText": "Tendons of flexor digitorum longus (soft tissue only)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Quadratus_plantae_muscle"
+  ]
+ },
+ "FJ1412M": {
+  "name": "Left flexor accessorius",
+  "fma": "FMA37466",
+  "origin": [
+   "FJ3256"
+  ],
+  "insertion": [],
+  "originText": "Anterior calcaneus; long plantar ligament",
+  "insertionText": "Tendons of flexor digitorum longus (soft tissue only)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Quadratus_plantae_muscle"
+  ]
+ },
+ "FJ1413": {
+  "name": "Right flexor digitorum brevis",
+  "fma": "FMA37461",
+  "origin": [
+   "FJ3360"
+  ],
+  "insertion": [
+   "FJ3300",
+   "FJ3301",
+   "FJ3302",
+   "FJ3305"
+  ],
+  "originText": "Calcaneal tuberosity; plantar aponeurosis; intermuscular septa",
+  "insertionText": "Bases of middle phalanges of toes 2-5",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1413M": {
+  "name": "Left flexor digitorum brevis",
+  "fma": "FMA37462",
+  "origin": [
+   "FJ3256"
+  ],
+  "insertion": [
+   "FJ3293",
+   "FJ3294",
+   "FJ3295",
+   "FJ3298"
+  ],
+  "originText": "Calcaneal tuberosity; plantar aponeurosis; intermuscular septa",
+  "insertionText": "Bases of middle phalanges of toes 2-5",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1414": {
+  "name": "Right flexor digitorum longus",
+  "fma": "FMA65016",
+  "origin": [
+   "FJ3387"
+  ],
+  "insertion": [
+   "FJ3189",
+   "FJ3190",
+   "FJ3191",
+   "FJ3195"
+  ],
+  "originText": "Middle posterior tibia",
+  "insertionText": "Bases of distal phalanges of toes 2-5",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1414M": {
+  "name": "Left flexor digitorum longus",
+  "fma": "FMA65017",
+  "origin": [
+   "FJ3282"
+  ],
+  "insertion": [
+   "FJ3179",
+   "FJ3180",
+   "FJ3181",
+   "FJ3185"
+  ],
+  "originText": "Middle posterior tibia",
+  "insertionText": "Bases of distal phalanges of toes 2-5",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1415": {
+  "name": "Right flexor hallucis longus",
+  "fma": "FMA65014",
+  "origin": [
+   "FJ3366"
+  ],
+  "insertion": [
+   "FJ3192"
+  ],
+  "originText": "Lower two-thirds of posterior fibula",
+  "insertionText": "Base of distal phalanx of great toe",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1415M": {
+  "name": "Left flexor hallucis longus",
+  "fma": "FMA65015",
+  "origin": [
+   "FJ3260"
+  ],
+  "insertion": [
+   "FJ3182"
+  ],
+  "originText": "Lower two-thirds of posterior fibula",
+  "insertionText": "Base of distal phalanx of great toe",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1416": {
+  "name": "Right gemellus inferior",
+  "fma": "FMA22336",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "Ischial tuberosity",
+  "insertionText": "Obturator internus tendon, to medial greater trochanter of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Gemelli_muscles"
+  ]
+ },
+ "FJ1416M": {
+  "name": "Left gemellus inferior",
+  "fma": "FMA22337",
+  "origin": [
+   "FJ3288"
+  ],
+  "insertion": [
+   "FJ3259"
+  ],
+  "originText": "Ischial tuberosity",
+  "insertionText": "Obturator internus tendon, to medial greater trochanter of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Gemelli_muscles"
+  ]
+ },
+ "FJ1417": {
+  "name": "Right gemellus superior",
+  "fma": "FMA22334",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "Ischial spine",
+  "insertionText": "Obturator internus tendon, to medial greater trochanter of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Gemelli_muscles"
+  ]
+ },
+ "FJ1417M": {
+  "name": "Left gemellus superior",
+  "fma": "FMA22335",
+  "origin": [
+   "FJ3288"
+  ],
+  "insertion": [
+   "FJ3259"
+  ],
+  "originText": "Ischial spine",
+  "insertionText": "Obturator internus tendon, to medial greater trochanter of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Gemelli_muscles"
+  ]
+ },
+ "FJ1418": {
+  "name": "Right gluteus maximus",
+  "fma": "FMA22328",
+  "origin": [
+   "FJ3152",
+   "FJ3393"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "Posterior gluteal line of ilium, posterior sacrum and coccyx; sacrotuberous ligament",
+  "insertionText": "Gluteal tuberosity of femur; upper fibers to iliotibial tract",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Gluteus_maximus"
+  ]
+ },
+ "FJ1418M": {
+  "name": "Left gluteus maximus",
+  "fma": "FMA22329",
+  "origin": [
+   "FJ3288",
+   "FJ3393"
+  ],
+  "insertion": [
+   "FJ3259"
+  ],
+  "originText": "Posterior gluteal line of ilium, posterior sacrum and coccyx; sacrotuberous ligament",
+  "insertionText": "Gluteal tuberosity of femur; upper fibers to iliotibial tract",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Gluteus_maximus"
+  ]
+ },
+ "FJ1419": {
+  "name": "Right gluteus medius",
+  "fma": "FMA22330",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "External ilium between posterior and anterior gluteal lines",
+  "insertionText": "Greater trochanter of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1419M": {
+  "name": "Left gluteus medius",
+  "fma": "FMA22331",
+  "origin": [
+   "FJ3288"
+  ],
+  "insertion": [
+   "FJ3259"
+  ],
+  "originText": "External ilium between posterior and anterior gluteal lines",
+  "insertionText": "Greater trochanter of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1420": {
+  "name": "Right gluteus minimus",
+  "fma": "FMA22332",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "External ilium between anterior and inferior gluteal lines",
+  "insertionText": "Greater trochanter of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1420M": {
+  "name": "Left gluteus minimus",
+  "fma": "FMA22333",
+  "origin": [
+   "FJ3288"
+  ],
+  "insertion": [
+   "FJ3259"
+  ],
+  "originText": "External ilium between anterior and inferior gluteal lines",
+  "insertionText": "Greater trochanter of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1421": {
+  "name": "Right gracilis",
+  "fma": "FMA43883",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3387"
+  ],
+  "originText": "Pubic symphysis and inferior pubic ramus (FMA: Inferior pubic ramus; Inferior half of body of pubis)",
+  "insertionText": "Medial tibia (pes anserinus) (FMA: Medial surface of diaphysis of tibia)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1421M": {
+  "name": "Left gracilis",
+  "fma": "FMA43884",
+  "origin": [
+   "FJ3288"
+  ],
+  "insertion": [
+   "FJ3282"
+  ],
+  "originText": "Pubic symphysis and inferior pubic ramus (FMA: Inferior pubic ramus; Inferior half of body of pubis)",
+  "insertionText": "Medial tibia (pes anserinus) (FMA: Medial surface of diaphysis of tibia)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1422": {
+  "name": "Right iliacus",
+  "fma": "FMA22322",
+  "origin": [
+   "FJ3152",
+   "FJ3393"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "Iliac fossa and iliac crest; ala of sacrum (FMA: Anterior inferior iliac spine)",
+  "insertionText": "Lesser trochanter of femur (FMA: Tendon of psoas major; Lesser trochanter)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1422M": {
+  "name": "Left iliacus",
+  "fma": "FMA22323",
+  "origin": [
+   "FJ3288",
+   "FJ3393"
+  ],
+  "insertion": [
+   "FJ3259"
+  ],
+  "originText": "Iliac fossa and iliac crest; ala of sacrum (FMA: Anterior inferior iliac spine)",
+  "insertionText": "Lesser trochanter of femur (FMA: Tendon of psoas major; Lesser trochanter)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1425": {
+  "name": "Right obturator externus",
+  "fma": "FMA22326",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "External obturator membrane; superior and inferior pubic rami",
+  "insertionText": "Trochanteric fossa of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1425M": {
+  "name": "Left obturator externus",
+  "fma": "FMA22327",
+  "origin": [
+   "FJ3288"
+  ],
+  "insertion": [
+   "FJ3259"
+  ],
+  "originText": "External obturator membrane; superior and inferior pubic rami",
+  "insertionText": "Trochanteric fossa of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1426": {
+  "name": "Right obturator internus",
+  "fma": "FMA22324",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "Internal obturator membrane and margin of obturator foramen",
+  "insertionText": "Medial greater trochanter above trochanteric fossa",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1426M": {
+  "name": "Left obturator internus",
+  "fma": "FMA22325",
+  "origin": [
+   "FJ3288"
+  ],
+  "insertion": [
+   "FJ3259"
+  ],
+  "originText": "Internal obturator membrane and margin of obturator foramen",
+  "insertionText": "Medial greater trochanter above trochanteric fossa",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1427": {
+  "name": "Right pectineus",
+  "fma": "FMA22450",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "Pecten pubis",
+  "insertionText": "Pectineal line of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1427M": {
+  "name": "Left pectineus",
+  "fma": "FMA22451",
+  "origin": [
+   "FJ3288"
+  ],
+  "insertion": [
+   "FJ3259"
+  ],
+  "originText": "Pecten pubis",
+  "insertionText": "Pectineal line of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1428": {
+  "name": "Right piriformis",
+  "fma": "FMA22340",
+  "origin": [
+   "FJ3393"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "Anterior sacrum",
+  "insertionText": "Upper border of greater trochanter of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1428M": {
+  "name": "Left piriformis",
+  "fma": "FMA22341",
+  "origin": [
+   "FJ3393"
+  ],
+  "insertion": [
+   "FJ3259"
+  ],
+  "originText": "Anterior sacrum",
+  "insertionText": "Upper border of greater trochanter of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1429": {
+  "name": "Right plantaris",
+  "fma": "FMA22560",
+  "origin": [
+   "FJ3365"
+  ],
+  "insertion": [
+   "FJ3360"
+  ],
+  "originText": "Femur above lateral condyle",
+  "insertionText": "Posterior calcaneus medial to calcaneal tendon",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1429M": {
+  "name": "Left plantaris",
+  "fma": "FMA22561",
+  "origin": [
+   "FJ3259"
+  ],
+  "insertion": [
+   "FJ3256"
+  ],
+  "originText": "Femur above lateral condyle",
+  "insertionText": "Posterior calcaneus medial to calcaneal tendon",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1430": {
+  "name": "Right popliteus",
+  "fma": "FMA22591",
+  "origin": [
+   "FJ3365"
+  ],
+  "insertion": [
+   "FJ3387"
+  ],
+  "originText": "Lateral condyle of femur (FMA: Area of origin of right popliteus)",
+  "insertionText": "Posterior tibia above soleal line",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1430M": {
+  "name": "Left popliteus",
+  "fma": "FMA22592",
+  "origin": [
+   "FJ3259"
+  ],
+  "insertion": [
+   "FJ3282"
+  ],
+  "originText": "Lateral condyle of femur (FMA: Area of origin of left popliteus)",
+  "insertionText": "Posterior tibia above soleal line",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1431": {
+  "name": "Right psoas major",
+  "fma": "FMA22342",
+  "origin": [
+   "FJ3156",
+   "FJ3157",
+   "FJ3159",
+   "FJ3162",
+   "FJ3165",
+   "FJ3168"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "Bodies and transverse processes of T12-L5; intervertebral discs",
+  "insertionText": "Lesser trochanter of femur (iliopsoas tendon)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Psoas_major_muscle"
+  ]
+ },
+ "FJ1431M": {
+  "name": "Left psoas major",
+  "fma": "FMA22343",
+  "origin": [
+   "FJ3156",
+   "FJ3157",
+   "FJ3159",
+   "FJ3162",
+   "FJ3165",
+   "FJ3168"
+  ],
+  "insertion": [
+   "FJ3259"
+  ],
+  "originText": "Bodies and transverse processes of T12-L5; intervertebral discs",
+  "insertionText": "Lesser trochanter of femur (iliopsoas tendon)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Psoas_major_muscle"
+  ]
+ },
+ "FJ1432": {
+  "name": "Right quadratus femoris",
+  "fma": "FMA22338",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "Lateral border of ischial tuberosity",
+  "insertionText": "Quadrate line of femur below intertrochanteric crest",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1432M": {
+  "name": "Left quadratus femoris",
+  "fma": "FMA22339",
+  "origin": [
+   "FJ3288"
+  ],
+  "insertion": [
+   "FJ3259"
+  ],
+  "originText": "Lateral border of ischial tuberosity",
+  "insertionText": "Quadrate line of femur below intertrochanteric crest",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1433": {
+  "name": "Right rectus femoris",
+  "fma": "FMA38928",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3381",
+   "FJ3387"
+  ],
+  "originText": "Anterior inferior iliac spine; above acetabulum (FMA: Right anterior inferior iliac spine; Superior posterior zone of right acetabular rim)",
+  "insertionText": "Patella; via patellar ligament to tibial tuberosity (FMA: Base of right patella; Area of insertion of right rectus femoris)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1433M": {
+  "name": "Left rectus femoris",
+  "fma": "FMA38929",
+  "origin": [
+   "FJ3288"
+  ],
+  "insertion": [
+   "FJ3275",
+   "FJ3282"
+  ],
+  "originText": "Anterior inferior iliac spine; above acetabulum (FMA: Left anterior inferior iliac spine; Superior posterior zone of left acetabular rim)",
+  "insertionText": "Patella; via patellar ligament to tibial tuberosity (FMA: Base of left patella; Area of insertion of left rectus femoris)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1434": {
+  "name": "Right sartorius",
+  "fma": "FMA22354",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3387"
+  ],
+  "originText": "Anterior superior iliac spine (FMA: Anterior superior iliac spine)",
+  "insertionText": "Medial tibia (pes anserinus) (FMA: Medial surface of tibia)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1434M": {
+  "name": "Left sartorius",
+  "fma": "FMA22355",
+  "origin": [
+   "FJ3288"
+  ],
+  "insertion": [
+   "FJ3282"
+  ],
+  "originText": "Anterior superior iliac spine (FMA: Anterior superior iliac spine)",
+  "insertionText": "Medial tibia (pes anserinus) (FMA: Medial surface of tibia)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1435": {
+  "name": "Right semimembranosus",
+  "fma": "FMA22448",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3387",
+   "FJ3365"
+  ],
+  "originText": "Upper outer ischial tuberosity (FMA: Tuberosity of ischium)",
+  "insertionText": "Medial condyle of tibia (FMA: Lateral condyle of femur; Medial condyle of tibia)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1435M": {
+  "name": "Left semimembranosus",
+  "fma": "FMA22449",
+  "origin": [
+   "FJ3288"
+  ],
+  "insertion": [
+   "FJ3282",
+   "FJ3259"
+  ],
+  "originText": "Upper outer ischial tuberosity (FMA: Tuberosity of ischium)",
+  "insertionText": "Medial condyle of tibia (FMA: Lateral condyle of femur; Medial condyle of tibia)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1436": {
+  "name": "Right semitendinosus",
+  "fma": "FMA22358",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3387"
+  ],
+  "originText": "Lower medial ischial tuberosity (FMA: Tuberosity of ischium)",
+  "insertionText": "Medial tibia (pes anserinus) (FMA: Upper region of medial surface of tibia)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1436M": {
+  "name": "Left semitendinosus",
+  "fma": "FMA22359",
+  "origin": [
+   "FJ3288"
+  ],
+  "insertion": [
+   "FJ3282"
+  ],
+  "originText": "Lower medial ischial tuberosity (FMA: Tuberosity of ischium)",
+  "insertionText": "Medial tibia (pes anserinus) (FMA: Upper region of medial surface of tibia)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1437": {
+  "name": "Right soleus",
+  "fma": "FMA22558",
+  "origin": [
+   "FJ3366",
+   "FJ3387"
+  ],
+  "insertion": [
+   "FJ3360"
+  ],
+  "originText": "Head and upper posterior fibula; soleal line of tibia",
+  "insertionText": "Posterior calcaneus via calcaneal (Achilles) tendon",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1437M": {
+  "name": "Left soleus",
+  "fma": "FMA22559",
+  "origin": [
+   "FJ3260",
+   "FJ3282"
+  ],
+  "insertion": [
+   "FJ3256"
+  ],
+  "originText": "Head and upper posterior fibula; soleal line of tibia",
+  "insertionText": "Posterior calcaneus via calcaneal (Achilles) tendon",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1438": {
+  "name": "Right tensor fasciae latae",
+  "fma": "FMA22425",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [],
+  "originText": "Anterior iliac crest; anterior superior iliac spine",
+  "insertionText": "Iliotibial tract (soft tissue only)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Tensor_fasciae_latae_muscle"
+  ]
+ },
+ "FJ1438M": {
+  "name": "Left tensor fasciae latae",
+  "fma": "FMA22426",
+  "origin": [
+   "FJ3288"
+  ],
+  "insertion": [],
+  "originText": "Anterior iliac crest; anterior superior iliac spine",
+  "insertionText": "Iliotibial tract (soft tissue only)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Tensor_fasciae_latae_muscle"
+  ]
+ },
+ "FJ1439": {
+  "name": "Right tibialis anterior",
+  "fma": "FMA22544",
+  "origin": [
+   "FJ3387"
+  ],
+  "insertion": [
+   "FJ3377",
+   "FJ3351"
+  ],
+  "originText": "Lateral tibial condyle and upper lateral tibia",
+  "insertionText": "Medial cuneiform and 1st metatarsal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1439M": {
+  "name": "Left tibialis anterior",
+  "fma": "FMA22545",
+  "origin": [
+   "FJ3282"
+  ],
+  "insertion": [
+   "FJ3271",
+   "FJ3241"
+  ],
+  "originText": "Lateral tibial condyle and upper lateral tibia",
+  "insertionText": "Medial cuneiform and 1st metatarsal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1440": {
+  "name": "Right tibialis posterior",
+  "fma": "FMA65018",
+  "origin": [
+   "FJ3387",
+   "FJ3366"
+  ],
+  "insertion": [
+   "FJ3308",
+   "FJ3377",
+   "FJ3353",
+   "FJ3355",
+   "FJ3357"
+  ],
+  "originText": "Interosseous membrane; posteromedial fibula; posterolateral tibia",
+  "insertionText": "Navicular tuberosity, medial cuneiform, metatarsals 2-4",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1440M": {
+  "name": "Left tibialis posterior",
+  "fma": "FMA65019",
+  "origin": [
+   "FJ3282",
+   "FJ3260"
+  ],
+  "insertion": [
+   "FJ3307",
+   "FJ3271",
+   "FJ3244",
+   "FJ3247",
+   "FJ3250"
+  ],
+  "originText": "Interosseous membrane; posteromedial fibula; posterolateral tibia",
+  "insertionText": "Navicular tuberosity, medial cuneiform, metatarsals 2-4",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1441": {
+  "name": "Right vastus intermedius",
+  "fma": "FMA38934",
+  "origin": [
+   "FJ3365"
+  ],
+  "insertion": [
+   "FJ3381",
+   "FJ3387"
+  ],
+  "originText": "Anterior and lateral femur",
+  "insertionText": "Patella; via patellar ligament to tibial tuberosity (FMA: Area of insertion of right vastus intermedius)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1441M": {
+  "name": "Left vastus intermedius",
+  "fma": "FMA38935",
+  "origin": [
+   "FJ3259"
+  ],
+  "insertion": [
+   "FJ3275",
+   "FJ3282"
+  ],
+  "originText": "Anterior and lateral femur",
+  "insertionText": "Patella; via patellar ligament to tibial tuberosity (FMA: Area of insertion of left vastus intermedius)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1442": {
+  "name": "Right vastus lateralis",
+  "fma": "FMA38930",
+  "origin": [
+   "FJ3365"
+  ],
+  "insertion": [
+   "FJ3381",
+   "FJ3387"
+  ],
+  "originText": "Lateral lip of linea aspera; gluteal tuberosity; lateral intermuscular septum (FMA: Area of origin of right vastus lateralis)",
+  "insertionText": "Patella; via patellar ligament to tibial tuberosity (FMA: Area of insertion of right vastus lateralis)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1442M": {
+  "name": "Left vastus lateralis",
+  "fma": "FMA38931",
+  "origin": [
+   "FJ3259"
+  ],
+  "insertion": [
+   "FJ3275",
+   "FJ3282"
+  ],
+  "originText": "Lateral lip of linea aspera; gluteal tuberosity; lateral intermuscular septum (FMA: Area of origin of left vastus lateralis)",
+  "insertionText": "Patella; via patellar ligament to tibial tuberosity (FMA: Area of insertion of left vastus lateralis)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1443": {
+  "name": "Right vastus medialis",
+  "fma": "FMA38932",
+  "origin": [
+   "FJ3365"
+  ],
+  "insertion": [
+   "FJ3381",
+   "FJ3387"
+  ],
+  "originText": "Medial lip of linea aspera; medial intermuscular septum",
+  "insertionText": "Patella; via patellar ligament to tibial tuberosity (FMA: Area of insertion of right vastus medialis)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1443M": {
+  "name": "Left vastus medialis",
+  "fma": "FMA38933",
+  "origin": [
+   "FJ3259"
+  ],
+  "insertion": [
+   "FJ3275",
+   "FJ3282"
+  ],
+  "originText": "Medial lip of linea aspera; medial intermuscular septum",
+  "insertionText": "Patella; via patellar ligament to tibial tuberosity (FMA: Area of insertion of left vastus medialis)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1444": {
+  "name": "Short head of right biceps femoris",
+  "fma": "FMA45891",
+  "origin": [
+   "FJ3365"
+  ],
+  "insertion": [
+   "FJ3366",
+   "FJ3387"
+  ],
+  "originText": "Lateral lip of linea aspera of femur (FMA: Area of origin of short head of right biceps femoris)",
+  "insertionText": "Head of fibula and lateral condyle of tibia",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1444M": {
+  "name": "Short head of left biceps femoris",
+  "fma": "FMA45892",
+  "origin": [
+   "FJ3259"
+  ],
+  "insertion": [
+   "FJ3260",
+   "FJ3282"
+  ],
+  "originText": "Lateral lip of linea aspera of femur (FMA: Area of origin of short head of left biceps femoris)",
+  "insertionText": "Head of fibula and lateral condyle of tibia",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1445": {
+  "name": "Transverse head of right adductor hallucis",
+  "fma": "FMA46020",
+  "origin": [
+   "FJ3355",
+   "FJ3357",
+   "FJ3359"
+  ],
+  "insertion": [
+   "FJ3310",
+   "FJ3376"
+  ],
+  "originText": "Heads of metatarsals 3-5 (metatarsophalangeal ligaments)",
+  "insertionText": "Lateral side of base of proximal phalanx of great toe; lateral sesamoid",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Adductor_hallucis_muscle"
+  ]
+ },
+ "FJ1445M": {
+  "name": "Transverse head of left adductor hallucis",
+  "fma": "FMA46021",
+  "origin": [
+   "FJ3247",
+   "FJ3250",
+   "FJ3253"
+  ],
+  "insertion": [
+   "FJ3329",
+   "FJ3270"
+  ],
+  "originText": "Heads of metatarsals 3-5 (metatarsophalangeal ligaments)",
+  "insertionText": "Lateral side of base of proximal phalanx of great toe; lateral sesamoid",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Adductor_hallucis_muscle"
+  ]
+ },
+ "FJ1446": {
+  "name": "Abdominal part of right pectoralis major",
+  "fma": "FMA45874",
+  "origin": [],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Rectus sheath of upper abdominal wall (soft tissue)",
+  "insertionText": "Crest of the greater tubercle of the humerus",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Pectoralis_major"
+  ]
+ },
+ "FJ1446M": {
+  "name": "Abdominal part of left pectoralis major",
+  "fma": "FMA45875",
+  "origin": [],
+  "insertion": [
+   "FJ3262"
+  ],
+  "originText": "Rectus sheath of upper abdominal wall (soft tissue)",
+  "insertionText": "Crest of the greater tubercle of the humerus",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Pectoralis_major"
+  ]
+ },
+ "FJ1447": {
+  "name": "Clavicular part of right pectoralis major",
+  "fma": "FMA34690",
+  "origin": [
+   "FJ3362"
+  ],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Medial half of the clavicle",
+  "insertionText": "Crest of the greater tubercle of the humerus",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Pectoralis_major"
+  ]
+ },
+ "FJ1447M": {
+  "name": "Clavicular part of left pectoralis major",
+  "fma": "FMA34691",
+  "origin": [
+   "FJ3237"
+  ],
+  "insertion": [
+   "FJ3262"
+  ],
+  "originText": "Medial half of the clavicle",
+  "insertionText": "Crest of the greater tubercle of the humerus",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Pectoralis_major"
+  ]
+ },
+ "FJ1449M": {
+  "name": "Left coccygeus",
+  "fma": "FMA46444",
+  "origin": [
+   "FJ3288"
+  ],
+  "insertion": [
+   "FJ3393"
+  ],
+  "originText": "Ischial spine",
+  "insertionText": "Side of the coccyx and lower sacrum",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_pelvis_perineum.html",
+   "https://en.wikipedia.org/wiki/Coccygeus_muscle"
+  ]
+ },
+ "FJ1450": {
+  "name": "superficial perineal muscle",
+  "fma": null,
+  "origin": [
+   "FJ3152",
+   "FJ3288"
+  ],
+  "insertion": [],
+  "originText": "Medial surface of the ischial ramus",
+  "insertionText": "Contralateral muscle and perineal body",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_pelvis_perineum.html"
+  ]
+ },
+ "FJ1450M": {
+  "name": "External anal sphincter",
+  "fma": null,
+  "origin": [],
+  "insertion": [],
+  "originText": "Perineal body (central tendinous point of the perineum)",
+  "insertionText": "Encircles the anal canal; superficial fibers attach to the coccyx (anococcygeal body)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_pelvis_perineum.html"
+  ]
+ },
+ "FJ1451": {
+  "name": "external intercostal muscle",
+  "fma": null,
+  "origin": [
+   "FJ3334",
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3228",
+   "FJ3229",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226"
+  ],
+  "insertion": [
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3332",
+   "FJ3229",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226",
+   "FJ3227"
+  ],
+  "originText": "Lower border of a rib (ribs 1-11)",
+  "insertionText": "Upper border of the rib below, fibers coursing downward and medially",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_thorax.html"
+  ]
+ },
+ "FJ1451M": {
+  "name": "External intercostal muscle",
+  "fma": null,
+  "origin": [
+   "FJ3334",
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3228",
+   "FJ3229",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226"
+  ],
+  "insertion": [
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3332",
+   "FJ3229",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226",
+   "FJ3227"
+  ],
+  "originText": "Lower border of a rib (ribs 1-11)",
+  "insertionText": "Upper border of the rib below, fibers coursing downward and medially",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_thorax.html"
+  ]
+ },
+ "FJ1452": {
+  "name": "Right external oblique",
+  "fma": "FMA13336",
+  "origin": [
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3332"
+  ],
+  "insertion": [
+   "FJ3152"
+  ],
+  "originText": "External surfaces of lower 8 ribs (5-12)",
+  "insertionText": "Linea alba, pubic crest and tubercle, ASIS and anterior half of iliac crest",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_abdomen.html",
+   "https://en.wikipedia.org/wiki/Abdominal_external_oblique_muscle"
+  ]
+ },
+ "FJ1452M": {
+  "name": "Left external oblique",
+  "fma": "FMA13337",
+  "origin": [
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226",
+   "FJ3227"
+  ],
+  "insertion": [
+   "FJ3288"
+  ],
+  "originText": "External surfaces of lower 8 ribs (5-12)",
+  "insertionText": "Linea alba, pubic crest and tubercle, ASIS and anterior half of iliac crest",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_abdomen.html",
+   "https://en.wikipedia.org/wiki/Abdominal_external_oblique_muscle"
+  ]
+ },
+ "FJ1453M": {
+  "name": "Left iliococcygeus",
+  "fma": "FMA45859",
+  "origin": [
+   "FJ3288"
+  ],
+  "insertion": [],
+  "originText": "Arcus tendineus levator ani and the ischial spine",
+  "insertionText": "Anococcygeal raphe and the coccyx",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_pelvis_perineum.html"
+  ]
+ },
+ "FJ1454": {
+  "name": "innermost intercostal muscle",
+  "fma": null,
+  "origin": [
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3332",
+   "FJ3229",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226",
+   "FJ3227"
+  ],
+  "insertion": [
+   "FJ3334",
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3228",
+   "FJ3229",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226"
+  ],
+  "originText": "Upper border of a rib (ribs 2-12)",
+  "insertionText": "Inferior margin of the rib above, fibers coursing upward and medially",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_thorax.html"
+  ]
+ },
+ "FJ1454M": {
+  "name": "Innermost intercostal muscle",
+  "fma": null,
+  "origin": [
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3332",
+   "FJ3229",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226",
+   "FJ3227"
+  ],
+  "insertion": [
+   "FJ3334",
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3228",
+   "FJ3229",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226"
+  ],
+  "originText": "Upper border of a rib (ribs 2-12)",
+  "insertionText": "Inferior margin of the rib above, fibers coursing upward and medially",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_thorax.html"
+  ]
+ },
+ "FJ1455": {
+  "name": "internal intercostal muscle",
+  "fma": null,
+  "origin": [
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3332",
+   "FJ3229",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226",
+   "FJ3227"
+  ],
+  "insertion": [
+   "FJ3334",
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3228",
+   "FJ3229",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226"
+  ],
+  "originText": "Upper border of a rib (ribs 2-12)",
+  "insertionText": "Lower border of the rib above, fibers coursing upward and medially",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_thorax.html"
+  ]
+ },
+ "FJ1455M": {
+  "name": "Internal intercostal muscle",
+  "fma": null,
+  "origin": [
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3332",
+   "FJ3229",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226",
+   "FJ3227"
+  ],
+  "insertion": [
+   "FJ3334",
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3228",
+   "FJ3229",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226"
+  ],
+  "originText": "Upper border of a rib (ribs 2-12)",
+  "insertionText": "Lower border of the rib above, fibers coursing upward and medially",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_thorax.html"
+  ]
+ },
+ "FJ1456": {
+  "name": "Right pectoralis minor",
+  "fma": "FMA13375",
+  "origin": [
+   "FJ3338",
+   "FJ3340",
+   "FJ3342"
+  ],
+  "insertion": [
+   "FJ3384"
+  ],
+  "originText": "Ribs 3-5",
+  "insertionText": "Coracoid process of the scapula (FMA: Right coracoid process)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1456M": {
+  "name": "Left pectoralis minor",
+  "fma": "FMA13376",
+  "origin": [
+   "FJ3230",
+   "FJ3231",
+   "FJ3232"
+  ],
+  "insertion": [
+   "FJ3279"
+  ],
+  "originText": "Ribs 3-5",
+  "insertionText": "Coracoid process of the scapula (FMA: Left coracoid process)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1457M": {
+  "name": "Left pubococcygeus",
+  "fma": "FMA45855",
+  "origin": [
+   "FJ3288"
+  ],
+  "insertion": [],
+  "originText": "Posterior aspect of the superior pubic ramus",
+  "insertionText": "Coccyx",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_pelvis_perineum.html"
+  ]
+ },
+ "FJ1458M": {
+  "name": "Left puborectalis",
+  "fma": "FMA45857",
+  "origin": [
+   "FJ3288"
+  ],
+  "insertion": [],
+  "originText": "Posterior aspect of the body of the pubis",
+  "insertionText": "Unites with contralateral puborectalis posterior to the rectum",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_pelvis_perineum.html"
+  ]
+ },
+ "FJ1459": {
+  "name": "Right serratus anterior",
+  "fma": "FMA13398",
+  "origin": [
+   "FJ3334",
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348"
+  ],
+  "insertion": [
+   "FJ3384"
+  ],
+  "originText": "Ribs 1-8 or 9 (FMA: First rib; Seventh rib; Fifth rib; Fourth rib; Sixth rib; Eighth rib; Third rib; Second rib)",
+  "insertionText": "Costal surface of the medial border of the scapula (FMA: Medial zone of scapula)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1459M": {
+  "name": "Left serratus anterior",
+  "fma": "FMA13399",
+  "origin": [
+   "FJ3228",
+   "FJ3229",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236"
+  ],
+  "insertion": [
+   "FJ3279"
+  ],
+  "originText": "Ribs 1-8 or 9 (FMA: First rib; Seventh rib; Fifth rib; Fourth rib; Sixth rib; Eighth rib; Third rib; Second rib)",
+  "insertionText": "Costal surface of the medial border of the scapula (FMA: Medial zone of scapula)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1460": {
+  "name": "Right subclavius",
+  "fma": "FMA13412",
+  "origin": [
+   "FJ3334",
+   "FJ3333"
+  ],
+  "insertion": [
+   "FJ3362"
+  ],
+  "originText": "First rib and its cartilage",
+  "insertionText": "Inferior surface of the clavicle",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1460M": {
+  "name": "Left subclavius",
+  "fma": "FMA13411",
+  "origin": [
+   "FJ3228",
+   "FJ3239"
+  ],
+  "insertion": [
+   "FJ3237"
+  ],
+  "originText": "First rib and its cartilage",
+  "insertionText": "Inferior surface of the clavicle",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1461": {
+  "name": "Right transversus thoracis",
+  "fma": "FMA9761",
+  "origin": [
+   "FJ3178",
+   "FJ3153"
+  ],
+  "insertion": [
+   "FJ3335",
+   "FJ3337",
+   "FJ3339",
+   "FJ3341",
+   "FJ3343"
+  ],
+  "originText": "Posterior surface of the sternum (body and xiphoid)",
+  "insertionText": "Inner surfaces of costal cartilages 2-6",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_thorax.html",
+   "https://en.wikipedia.org/wiki/Transversus_thoracis_muscle"
+  ]
+ },
+ "FJ1461M": {
+  "name": "Left transversus thoracis",
+  "fma": "FMA9762",
+  "origin": [
+   "FJ3178",
+   "FJ3153"
+  ],
+  "insertion": [
+   "FJ3242",
+   "FJ3245",
+   "FJ3248",
+   "FJ3251",
+   "FJ3254"
+  ],
+  "originText": "Posterior surface of the sternum (body and xiphoid)",
+  "insertionText": "Inner surfaces of costal cartilages 2-6",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_thorax.html",
+   "https://en.wikipedia.org/wiki/Transversus_thoracis_muscle"
+  ]
+ },
+ "FJ1462": {
+  "name": "Set of right levatores costarum breves",
+  "fma": "FMA74077",
+  "origin": [
+   "FJ3172",
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171",
+   "FJ3173",
+   "FJ3174",
+   "FJ3175",
+   "FJ3154",
+   "FJ3155"
+  ],
+  "insertion": [
+   "FJ3334",
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3332"
+  ],
+  "originText": "Tips of transverse processes of C7-T11",
+  "insertionText": "Outer surface of the rib immediately below, between tubercle and angle",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_thorax.html",
+   "https://en.wikipedia.org/wiki/Levatores_costarum_muscles"
+  ]
+ },
+ "FJ1462M": {
+  "name": "Set of left levatores costarum breves",
+  "fma": "FMA74078",
+  "origin": [
+   "FJ3172",
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171",
+   "FJ3173",
+   "FJ3174",
+   "FJ3175",
+   "FJ3154",
+   "FJ3155"
+  ],
+  "insertion": [
+   "FJ3228",
+   "FJ3229",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226",
+   "FJ3227"
+  ],
+  "originText": "Tips of transverse processes of C7-T11",
+  "insertionText": "Outer surface of the rib immediately below, between tubercle and angle",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_thorax.html",
+   "https://en.wikipedia.org/wiki/Levatores_costarum_muscles"
+  ]
+ },
+ "FJ1463": {
+  "name": "Set of right levatores costarum longi",
+  "fma": "FMA74075",
+  "origin": [
+   "FJ3173",
+   "FJ3174",
+   "FJ3175",
+   "FJ3154"
+  ],
+  "insertion": [
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3332"
+  ],
+  "originText": "Transverse processes of the four lower levels (T7-T10)",
+  "insertionText": "Second rib below the origin (ribs 9-12)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_thorax.html",
+   "https://en.wikipedia.org/wiki/Levatores_costarum_muscles"
+  ]
+ },
+ "FJ1463M": {
+  "name": "Set of left levatores costarum longi",
+  "fma": "FMA74076",
+  "origin": [
+   "FJ3173",
+   "FJ3174",
+   "FJ3175",
+   "FJ3154"
+  ],
+  "insertion": [
+   "FJ3236",
+   "FJ3225",
+   "FJ3226",
+   "FJ3227"
+  ],
+  "originText": "Transverse processes of the four lower levels (T7-T10)",
+  "insertionText": "Second rib below the origin (ribs 9-12)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_thorax.html",
+   "https://en.wikipedia.org/wiki/Levatores_costarum_muscles"
+  ]
+ },
+ "FJ1464": {
+  "name": "Sternocostal part of right pectoralis major",
+  "fma": "FMA79979",
+  "origin": [
+   "FJ3290",
+   "FJ3178",
+   "FJ3335",
+   "FJ3337",
+   "FJ3339",
+   "FJ3341",
+   "FJ3343"
+  ],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Manubrium and body of sternum, costal cartilages of ribs 2-6",
+  "insertionText": "Crest of the greater tubercle of the humerus",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Pectoralis_major"
+  ]
+ },
+ "FJ1464M": {
+  "name": "Sternocostal part of left pectoralis major",
+  "fma": "FMA79980",
+  "origin": [
+   "FJ3290",
+   "FJ3178",
+   "FJ3242",
+   "FJ3245",
+   "FJ3248",
+   "FJ3251",
+   "FJ3254"
+  ],
+  "insertion": [
+   "FJ3262"
+  ],
+  "originText": "Manubrium and body of sternum, costal cartilages of ribs 2-6",
+  "insertionText": "Crest of the greater tubercle of the humerus",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Pectoralis_major"
+  ]
+ },
+ "FJ1466": {
+  "name": "Abductor digiti minimi of right hand",
+  "fma": "FMA37396",
+  "origin": [
+   "FJ3382"
+  ],
+  "insertion": [
+   "FJ3323"
+  ],
+  "originText": "Pisiform",
+  "insertionText": "Ulnar side of the base of the proximal phalanx of the 5th digit",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1466M": {
+  "name": "Abductor digiti minimi of left hand",
+  "fma": "FMA37397",
+  "origin": [
+   "FJ3276"
+  ],
+  "insertion": [
+   "FJ3314"
+  ],
+  "originText": "Pisiform",
+  "insertionText": "Ulnar side of the base of the proximal phalanx of the 5th digit",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1467": {
+  "name": "Acromial part of right deltoid",
+  "fma": "FMA34682",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Acromion (FMA: Superior part of acromion; Lateral part of acromion)",
+  "insertionText": "Deltoid tuberosity of the humerus",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Deltoid_muscle",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1467M": {
+  "name": "Acromial part of left deltoid",
+  "fma": "FMA34683",
+  "origin": [
+   "FJ3279"
+  ],
+  "insertion": [
+   "FJ3262"
+  ],
+  "originText": "Acromion (FMA: Superior part of acromion; Lateral part of acromion)",
+  "insertionText": "Deltoid tuberosity of the humerus",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Deltoid_muscle",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1468": {
+  "name": "Clavicular part of right deltoid",
+  "fma": "FMA34680",
+  "origin": [
+   "FJ3362"
+  ],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Lateral one-third of the clavicle (FMA: Lateral region of diaphysis of clavicle)",
+  "insertionText": "Deltoid tuberosity of the humerus",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Deltoid_muscle",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1468M": {
+  "name": "Clavicular part of left deltoid",
+  "fma": "FMA34681",
+  "origin": [
+   "FJ3237"
+  ],
+  "insertion": [
+   "FJ3262"
+  ],
+  "originText": "Lateral one-third of the clavicle (FMA: Lateral region of diaphysis of clavicle)",
+  "insertionText": "Deltoid tuberosity of the humerus",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Deltoid_muscle",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1469": {
+  "name": "Left flexor pollicis brevis",
+  "fma": "FMA37389",
+  "origin": [
+   "FJ3283"
+  ],
+  "insertion": [
+   "FJ3318"
+  ],
+  "originText": "Flexor retinaculum, trapezium",
+  "insertionText": "Proximal phalanx of the thumb",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Flexor_pollicis_brevis_muscle"
+  ]
+ },
+ "FJ1469M": {
+  "name": "Right flexor pollicis brevis",
+  "fma": "FMA37388",
+  "origin": [
+   "FJ3388"
+  ],
+  "insertion": [
+   "FJ3327"
+  ],
+  "originText": "Flexor retinaculum, trapezium",
+  "insertionText": "Proximal phalanx of the thumb",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Flexor_pollicis_brevis_muscle"
+  ]
+ },
+ "FJ1470": {
+  "name": "Flexor digiti minimi brevis of right hand",
+  "fma": "FMA37398",
+  "origin": [
+   "FJ3367"
+  ],
+  "insertion": [
+   "FJ3323"
+  ],
+  "originText": "Hook of hamate and flexor retinaculum",
+  "insertionText": "Proximal phalanx of the 5th digit",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1470M": {
+  "name": "Flexor digiti minimi brevis of left hand",
+  "fma": "FMA37399",
+  "origin": [
+   "FJ3261"
+  ],
+  "insertion": [
+   "FJ3314"
+  ],
+  "originText": "Hook of hamate and flexor retinaculum",
+  "insertionText": "Proximal phalanx of the 5th digit",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1472": {
+  "name": "Right extensor carpi ulnaris",
+  "fma": null,
+  "origin": [
+   "FJ3368",
+   "FJ3391"
+  ],
+  "insertion": [
+   "FJ3358"
+  ],
+  "originText": "Common extensor tendon (lateral epicondyle of humerus) and middle half of posterior border of ulna",
+  "insertionText": "Medial side of the base of the 5th metacarpal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Extensor_carpi_ulnaris_muscle"
+  ]
+ },
+ "FJ1472M": {
+  "name": "Left extensor carpi ulnaris",
+  "fma": "FMA38508",
+  "origin": [
+   "FJ3262",
+   "FJ3286"
+  ],
+  "insertion": [
+   "FJ3252"
+  ],
+  "originText": "Common extensor tendon (lateral epicondyle of humerus) and middle half of posterior border of ulna",
+  "insertionText": "Medial side of the base of the 5th metacarpal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Extensor_carpi_ulnaris_muscle"
+  ]
+ },
+ "FJ1473": {
+  "name": "Humeral head of right flexor carpi ulnaris",
+  "fma": "FMA38617",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [
+   "FJ3382",
+   "FJ3367",
+   "FJ3358"
+  ],
+  "originText": "Common flexor tendon (medial epicondyle of humerus) (FMA: Medial epicondyle of humerus)",
+  "insertionText": "Pisiform, hook of hamate, base of 5th metacarpal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Flexor_carpi_ulnaris_muscle",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1473M": {
+  "name": "Humeral head of left flexor carpi ulnaris",
+  "fma": "FMA38618",
+  "origin": [
+   "FJ3262"
+  ],
+  "insertion": [
+   "FJ3276",
+   "FJ3261",
+   "FJ3252"
+  ],
+  "originText": "Common flexor tendon (medial epicondyle of humerus) (FMA: Medial epicondyle of humerus)",
+  "insertionText": "Pisiform, hook of hamate, base of 5th metacarpal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Flexor_carpi_ulnaris_muscle",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1474": {
+  "name": "Humeral head of right pronator teres",
+  "fma": "FMA38560",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [
+   "FJ3349"
+  ],
+  "originText": "Common flexor tendon (medial epicondyle and supracondylar ridge of humerus)",
+  "insertionText": "Midpoint of lateral side of shaft of radius",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Pronator_teres_muscle"
+  ]
+ },
+ "FJ1474M": {
+  "name": "Humeral head of left pronator teres",
+  "fma": "FMA38561",
+  "origin": [
+   "FJ3262"
+  ],
+  "insertion": [
+   "FJ3277"
+  ],
+  "originText": "Common flexor tendon (medial epicondyle and supracondylar ridge of humerus)",
+  "insertionText": "Midpoint of lateral side of shaft of radius",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Pronator_teres_muscle"
+  ]
+ },
+ "FJ1475": {
+  "name": "Right flexor digitorum superficialis",
+  "fma": null,
+  "origin": [
+   "FJ3368",
+   "FJ3391",
+   "FJ3349"
+  ],
+  "insertion": [
+   "FJ3303",
+   "FJ3306",
+   "FJ3292",
+   "FJ3304"
+  ],
+  "originText": "Humeroulnar head: common flexor tendon (medial epicondyle) and ulna; radial head: middle third of radius",
+  "insertionText": "Shafts of the middle phalanges of digits 2-5",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Flexor_digitorum_superficialis_muscle"
+  ]
+ },
+ "FJ1475M": {
+  "name": "Left flexor digitorum superficialis",
+  "fma": "FMA38471",
+  "origin": [
+   "FJ3262",
+   "FJ3286",
+   "FJ3277"
+  ],
+  "insertion": [
+   "FJ3296",
+   "FJ3299",
+   "FJ3291",
+   "FJ3297"
+  ],
+  "originText": "Humeroulnar head: common flexor tendon (medial epicondyle) and ulna; radial head: middle third of radius",
+  "insertionText": "Shafts of the middle phalanges of digits 2-5",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Flexor_digitorum_superficialis_muscle"
+  ]
+ },
+ "FJ1477": {
+  "name": "Lateral head of right triceps brachii",
+  "fma": "FMA37697",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [
+   "FJ3391"
+  ],
+  "originText": "Posterior humerus above the radial groove",
+  "insertionText": "Olecranon process of ulna",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Triceps"
+  ]
+ },
+ "FJ1477M": {
+  "name": "Lateral head of left triceps brachii",
+  "fma": "FMA37698",
+  "origin": [
+   "FJ3262"
+  ],
+  "insertion": [
+   "FJ3286"
+  ],
+  "originText": "Posterior humerus above the radial groove",
+  "insertionText": "Olecranon process of ulna",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Triceps"
+  ]
+ },
+ "FJ1478": {
+  "name": "Long head of right biceps brachii",
+  "fma": "FMA37686",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ3349"
+  ],
+  "originText": "Supraglenoid tubercle of the scapula (FMA: Right supraglenoid tubercle)",
+  "insertionText": "Tuberosity of the radius (and bicipital aponeurosis)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1478M": {
+  "name": "Long head of left biceps brachii",
+  "fma": "FMA37687",
+  "origin": [
+   "FJ3279"
+  ],
+  "insertion": [
+   "FJ3277"
+  ],
+  "originText": "Supraglenoid tubercle of the scapula (FMA: Left supraglenoid tubercle)",
+  "insertionText": "Tuberosity of the radius (and bicipital aponeurosis)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1479": {
+  "name": "Long head of right triceps brachii",
+  "fma": "FMA37699",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ3391"
+  ],
+  "originText": "Infraglenoid tubercle of scapula",
+  "insertionText": "Olecranon process of ulna",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Triceps"
+  ]
+ },
+ "FJ1479M": {
+  "name": "Long head of left triceps brachii",
+  "fma": "FMA37700",
+  "origin": [
+   "FJ3279"
+  ],
+  "insertion": [
+   "FJ3286"
+  ],
+  "originText": "Infraglenoid tubercle of scapula",
+  "insertionText": "Olecranon process of ulna",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Triceps"
+  ]
+ },
+ "FJ1480": {
+  "name": "Medial head of right triceps brachii",
+  "fma": "FMA37695",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [
+   "FJ3391"
+  ],
+  "originText": "Posterior humerus below the radial groove",
+  "insertionText": "Olecranon process of ulna",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Triceps"
+  ]
+ },
+ "FJ1480M": {
+  "name": "Medial head of left triceps brachii",
+  "fma": "FMA37696",
+  "origin": [
+   "FJ3262"
+  ],
+  "insertion": [
+   "FJ3286"
+  ],
+  "originText": "Posterior humerus below the radial groove",
+  "insertionText": "Olecranon process of ulna",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Triceps"
+  ]
+ },
+ "FJ1481": {
+  "name": "Oblique head of right adductor pollicis",
+  "fma": "FMA46121",
+  "origin": [
+   "FJ3361",
+   "FJ3352",
+   "FJ3354"
+  ],
+  "insertion": [
+   "FJ3327"
+  ],
+  "originText": "Capitate and bases of the 2nd and 3rd metacarpals",
+  "insertionText": "Base of the proximal phalanx of the thumb",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Adductor_pollicis_muscle"
+  ]
+ },
+ "FJ1481M": {
+  "name": "Oblique head of left adductor pollicis",
+  "fma": "FMA46122",
+  "origin": [
+   "FJ3257",
+   "FJ3243",
+   "FJ3246"
+  ],
+  "insertion": [
+   "FJ3318"
+  ],
+  "originText": "Capitate and bases of the 2nd and 3rd metacarpals",
+  "insertionText": "Base of the proximal phalanx of the thumb",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Adductor_pollicis_muscle"
+  ]
+ },
+ "FJ1482": {
+  "name": "Opponens digiti minimi of right hand",
+  "fma": "FMA37400",
+  "origin": [
+   "FJ3367"
+  ],
+  "insertion": [
+   "FJ3358"
+  ],
+  "originText": "Hook of hamate and flexor retinaculum",
+  "insertionText": "Shaft of 5th metacarpal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1482M": {
+  "name": "Opponens digiti minimi of left hand",
+  "fma": "FMA37401",
+  "origin": [
+   "FJ3261"
+  ],
+  "insertion": [
+   "FJ3252"
+  ],
+  "originText": "Hook of hamate and flexor retinaculum",
+  "insertionText": "Shaft of 5th metacarpal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1483": {
+  "name": "Right abductor pollicis brevis",
+  "fma": "FMA37386",
+  "origin": [
+   "FJ3383",
+   "FJ3388"
+  ],
+  "insertion": [
+   "FJ3327"
+  ],
+  "originText": "Flexor retinaculum, scaphoid, trapezium",
+  "insertionText": "Base of the proximal phalanx of the thumb",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1483M": {
+  "name": "Left abductor pollicis brevis",
+  "fma": "FMA37387",
+  "origin": [
+   "FJ3278",
+   "FJ3283"
+  ],
+  "insertion": [
+   "FJ3318"
+  ],
+  "originText": "Flexor retinaculum, scaphoid, trapezium",
+  "insertionText": "Base of the proximal phalanx of the thumb",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1484": {
+  "name": "Right abductor pollicis longus",
+  "fma": "FMA38516",
+  "origin": [
+   "FJ3349",
+   "FJ3391"
+  ],
+  "insertion": [
+   "FJ3350"
+  ],
+  "originText": "Middle third of posterior radius, interosseous membrane, mid-portion of posterolateral ulna",
+  "insertionText": "Radial side of the base of the first metacarpal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1484M": {
+  "name": "Left abductor pollicis longus",
+  "fma": "FMA38517",
+  "origin": [
+   "FJ3277",
+   "FJ3286"
+  ],
+  "insertion": [
+   "FJ3240"
+  ],
+  "originText": "Middle third of posterior radius, interosseous membrane, mid-portion of posterolateral ulna",
+  "insertionText": "Radial side of the base of the first metacarpal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1485": {
+  "name": "Right anconeus",
+  "fma": "FMA37705",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [
+   "FJ3391"
+  ],
+  "originText": "Lateral epicondyle of the humerus",
+  "insertionText": "Lateral side of the olecranon and upper one-fourth of the ulna",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1485M": {
+  "name": "Left anconeus",
+  "fma": "FMA37706",
+  "origin": [
+   "FJ3262"
+  ],
+  "insertion": [
+   "FJ3286"
+  ],
+  "originText": "Lateral epicondyle of the humerus",
+  "insertionText": "Lateral side of the olecranon and upper one-fourth of the ulna",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1486": {
+  "name": "Right brachialis",
+  "fma": "FMA37668",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [
+   "FJ3391"
+  ],
+  "originText": "Anterior surface of lower half of humerus and intermuscular septa",
+  "insertionText": "Coronoid process of the ulna (FMA: Right coronoid process)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1486M": {
+  "name": "Left brachialis",
+  "fma": "FMA37669",
+  "origin": [
+   "FJ3262"
+  ],
+  "insertion": [
+   "FJ3286"
+  ],
+  "originText": "Anterior surface of lower half of humerus and intermuscular septa",
+  "insertionText": "Coronoid process of the ulna (FMA: Left coronoid process)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1487": {
+  "name": "Right brachioradialis",
+  "fma": "FMA38486",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [
+   "FJ3349"
+  ],
+  "originText": "Upper two-thirds of lateral supracondylar ridge of humerus",
+  "insertionText": "Lateral side of the base of the styloid process of the radius",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1487M": {
+  "name": "Left brachioradialis",
+  "fma": "FMA38487",
+  "origin": [
+   "FJ3262"
+  ],
+  "insertion": [
+   "FJ3277"
+  ],
+  "originText": "Upper two-thirds of lateral supracondylar ridge of humerus",
+  "insertionText": "Lateral side of the base of the styloid process of the radius",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1488": {
+  "name": "Right coracobrachialis",
+  "fma": "FMA37665",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Coracoid process of the scapula (FMA: Right coracoid process)",
+  "insertionText": "Medial side of the humerus at mid-shaft (FMA: Area of insertion of right coracobrachialis)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1488M": {
+  "name": "Left coracobrachialis",
+  "fma": "FMA37666",
+  "origin": [
+   "FJ3279"
+  ],
+  "insertion": [
+   "FJ3262"
+  ],
+  "originText": "Coracoid process of the scapula (FMA: Left coracoid process)",
+  "insertionText": "Medial side of the humerus at mid-shaft (FMA: Area of insertion of left coracobrachialis)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1489": {
+  "name": "Right extensor carpi radialis brevis",
+  "fma": "FMA38498",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [
+   "FJ3354"
+  ],
+  "originText": "Common extensor tendon (lateral epicondyle of humerus)",
+  "insertionText": "Dorsum of the base of the 3rd metacarpal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1489M": {
+  "name": "Left extensor carpi radialis brevis",
+  "fma": "FMA38499",
+  "origin": [
+   "FJ3262"
+  ],
+  "insertion": [
+   "FJ3246"
+  ],
+  "originText": "Common extensor tendon (lateral epicondyle of humerus)",
+  "insertionText": "Dorsum of the base of the 3rd metacarpal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1490": {
+  "name": "Right extensor carpi radialis longus",
+  "fma": "FMA38495",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [
+   "FJ3352"
+  ],
+  "originText": "Lower third of lateral supracondylar ridge of humerus",
+  "insertionText": "Dorsum of the base of the 2nd metacarpal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1490M": {
+  "name": "Left extensor carpi radialis longus",
+  "fma": "FMA38496",
+  "origin": [
+   "FJ3262"
+  ],
+  "insertion": [
+   "FJ3243"
+  ],
+  "originText": "Lower third of lateral supracondylar ridge of humerus",
+  "insertionText": "Dorsum of the base of the 2nd metacarpal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1491": {
+  "name": "Right extensor digiti minimi",
+  "fma": "FMA38504",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [
+   "FJ3304",
+   "FJ3194"
+  ],
+  "originText": "Common extensor tendon (lateral epicondyle of humerus)",
+  "insertionText": "Extensor expansion of the 5th digit (middle and distal phalanges)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Extensor_digiti_minimi_muscle"
+  ]
+ },
+ "FJ1491M": {
+  "name": "Left extensor digiti minimi",
+  "fma": "FMA38505",
+  "origin": [
+   "FJ3262"
+  ],
+  "insertion": [
+   "FJ3297",
+   "FJ3184"
+  ],
+  "originText": "Common extensor tendon (lateral epicondyle of humerus)",
+  "insertionText": "Extensor expansion of the 5th digit (middle and distal phalanges)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Extensor_digiti_minimi_muscle"
+  ]
+ },
+ "FJ1492": {
+  "name": "Right extensor digitorum",
+  "fma": "FMA38501",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [
+   "FJ3303",
+   "FJ3306",
+   "FJ3292",
+   "FJ3304",
+   "FJ3193",
+   "FJ3196",
+   "FJ3197",
+   "FJ3194"
+  ],
+  "originText": "Common extensor tendon (lateral epicondyle of humerus)",
+  "insertionText": "Extensor expansion of digits 2-5 (middle and distal phalanges)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Extensor_digitorum_muscle"
+  ]
+ },
+ "FJ1492M": {
+  "name": "Left extensor digitorum",
+  "fma": "FMA38502",
+  "origin": [
+   "FJ3262"
+  ],
+  "insertion": [
+   "FJ3296",
+   "FJ3299",
+   "FJ3291",
+   "FJ3297",
+   "FJ3183",
+   "FJ3186",
+   "FJ3187",
+   "FJ3184"
+  ],
+  "originText": "Common extensor tendon (lateral epicondyle of humerus)",
+  "insertionText": "Extensor expansion of digits 2-5 (middle and distal phalanges)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Extensor_digitorum_muscle"
+  ]
+ },
+ "FJ1493": {
+  "name": "Right extensor indicis",
+  "fma": "FMA38525",
+  "origin": [
+   "FJ3391"
+  ],
+  "insertion": [
+   "FJ3303",
+   "FJ3193"
+  ],
+  "originText": "Interosseous membrane and posterolateral surface of distal ulna",
+  "insertionText": "Extensor expansion of the 2nd digit (middle and distal phalanges)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Extensor_indicis_muscle"
+  ]
+ },
+ "FJ1493M": {
+  "name": "Left extensor indicis",
+  "fma": "FMA38526",
+  "origin": [
+   "FJ3286"
+  ],
+  "insertion": [
+   "FJ3296",
+   "FJ3183"
+  ],
+  "originText": "Interosseous membrane and posterolateral surface of distal ulna",
+  "insertionText": "Extensor expansion of the 2nd digit (middle and distal phalanges)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Extensor_indicis_muscle"
+  ]
+ },
+ "FJ1494": {
+  "name": "Right extensor pollicis brevis",
+  "fma": "FMA38519",
+  "origin": [
+   "FJ3349"
+  ],
+  "insertion": [
+   "FJ3327"
+  ],
+  "originText": "Interosseous membrane and posterior surface of distal radius",
+  "insertionText": "Base of the proximal phalanx of the thumb",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1494M": {
+  "name": "Left extensor pollicis brevis",
+  "fma": "FMA38520",
+  "origin": [
+   "FJ3277"
+  ],
+  "insertion": [
+   "FJ3318"
+  ],
+  "originText": "Interosseous membrane and posterior surface of distal radius",
+  "insertionText": "Base of the proximal phalanx of the thumb",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1495": {
+  "name": "Right extensor pollicis longus",
+  "fma": "FMA38522",
+  "origin": [
+   "FJ3391"
+  ],
+  "insertion": [
+   "FJ3198"
+  ],
+  "originText": "Interosseous membrane and middle posterolateral surface of ulna",
+  "insertionText": "Base of the distal phalanx of the thumb",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1495M": {
+  "name": "Left extensor pollicis longus",
+  "fma": "FMA38523",
+  "origin": [
+   "FJ3286"
+  ],
+  "insertion": [
+   "FJ3188"
+  ],
+  "originText": "Interosseous membrane and middle posterolateral surface of ulna",
+  "insertionText": "Base of the distal phalanx of the thumb",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1496": {
+  "name": "Right flexor carpi radialis",
+  "fma": "FMA38460",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [
+   "FJ3352",
+   "FJ3354"
+  ],
+  "originText": "Common flexor tendon (medial epicondyle of humerus) (FMA: Medial epicondyle of humerus)",
+  "insertionText": "Base of the 2nd and 3rd metacarpals (FMA: Proximal epiphysis of third metacarpal bone; Proximal epiphysis of second metacarpal bone)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1496M": {
+  "name": "Left flexor carpi radialis",
+  "fma": "FMA38461",
+  "origin": [
+   "FJ3262"
+  ],
+  "insertion": [
+   "FJ3243",
+   "FJ3246"
+  ],
+  "originText": "Common flexor tendon (medial epicondyle of humerus) (FMA: Medial epicondyle of humerus)",
+  "insertionText": "Base of the 2nd and 3rd metacarpals (FMA: Proximal epiphysis of third metacarpal bone; Proximal epiphysis of second metacarpal bone)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1497": {
+  "name": "Right flexor digitorum profundus",
+  "fma": "FMA38479",
+  "origin": [
+   "FJ3391"
+  ],
+  "insertion": [
+   "FJ3193",
+   "FJ3196",
+   "FJ3197",
+   "FJ3194"
+  ],
+  "originText": "Posterior and proximal two-thirds of medial border of ulna, interosseous membrane",
+  "insertionText": "Base of the distal phalanx of digits 2-5 (FMA: Proximal epiphysis of distal phalanx of index finger; Proximal epiphysis of distal phalanx of little finger; Proximal epiphysis of distal phalanx of ring finger; Proximal epiphysis of distal phalanx of middle finger)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1497M": {
+  "name": "Left flexor digitorum profundus",
+  "fma": "FMA38480",
+  "origin": [
+   "FJ3286"
+  ],
+  "insertion": [
+   "FJ3183",
+   "FJ3186",
+   "FJ3187",
+   "FJ3184"
+  ],
+  "originText": "Posterior and proximal two-thirds of medial border of ulna, interosseous membrane",
+  "insertionText": "Base of the distal phalanx of digits 2-5 (FMA: Proximal epiphysis of distal phalanx of index finger; Proximal epiphysis of distal phalanx of little finger; Proximal epiphysis of distal phalanx of ring finger; Proximal epiphysis of distal phalanx of middle finger)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1498": {
+  "name": "Right flexor pollicis longus",
+  "fma": "FMA38482",
+  "origin": [
+   "FJ3349"
+  ],
+  "insertion": [
+   "FJ3198"
+  ],
+  "originText": "Anterior surface of radius and interosseous membrane",
+  "insertionText": "Base of the distal phalanx of the thumb (FMA: Proximal epiphysis of distal phalanx of thumb)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1498M": {
+  "name": "Left flexor pollicis longus",
+  "fma": "FMA38484",
+  "origin": [
+   "FJ3277"
+  ],
+  "insertion": [
+   "FJ3188"
+  ],
+  "originText": "Anterior surface of radius and interosseous membrane",
+  "insertionText": "Base of the distal phalanx of the thumb (FMA: Proximal epiphysis of distal phalanx of thumb)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1499": {
+  "name": "Right flexor digitorum superficialis",
+  "fma": null,
+  "origin": [
+   "FJ3368",
+   "FJ3391",
+   "FJ3349"
+  ],
+  "insertion": [
+   "FJ3303",
+   "FJ3306",
+   "FJ3292",
+   "FJ3304"
+  ],
+  "originText": "Humeroulnar head: common flexor tendon (medial epicondyle) and ulna; radial head: middle third of radius",
+  "insertionText": "Shafts of the middle phalanges of digits 2-5",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Flexor_digitorum_superficialis_muscle"
+  ]
+ },
+ "FJ1499M": {
+  "name": "Left flexor digitorum superficialis",
+  "fma": "FMA38471",
+  "origin": [
+   "FJ3262",
+   "FJ3286",
+   "FJ3277"
+  ],
+  "insertion": [
+   "FJ3296",
+   "FJ3299",
+   "FJ3291",
+   "FJ3297"
+  ],
+  "originText": "Humeroulnar head: common flexor tendon (medial epicondyle) and ulna; radial head: middle third of radius",
+  "insertionText": "Shafts of the middle phalanges of digits 2-5",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Flexor_digitorum_superficialis_muscle"
+  ]
+ },
+ "FJ1500": {
+  "name": "Right infraspinatus muscle",
+  "fma": "FMA32547",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Infraspinous fossa (FMA: Area of origin of right infraspinatus)",
+  "insertionText": "Greater tubercle of the humerus (middle facet) (FMA: Middle facet of greater tubercle of right humerus)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1500M": {
+  "name": "Left infraspinatus muscle",
+  "fma": "FMA32548",
+  "origin": [
+   "FJ3279"
+  ],
+  "insertion": [
+   "FJ3262"
+  ],
+  "originText": "Infraspinous fossa (FMA: Area of origin of left infraspinatus)",
+  "insertionText": "Greater tubercle of the humerus (middle facet) (FMA: Middle facet of greater tubercle of left humerus)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1501": {
+  "name": "Right opponens pollicis",
+  "fma": "FMA37390",
+  "origin": [
+   "FJ3388"
+  ],
+  "insertion": [
+   "FJ3350"
+  ],
+  "originText": "Flexor retinaculum, trapezium",
+  "insertionText": "Shaft of 1st metacarpal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1501M": {
+  "name": "Left opponens pollicis",
+  "fma": "FMA37391",
+  "origin": [
+   "FJ3283"
+  ],
+  "insertion": [
+   "FJ3240"
+  ],
+  "originText": "Flexor retinaculum, trapezium",
+  "insertionText": "Shaft of 1st metacarpal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1502": {
+  "name": "Right palmaris longus",
+  "fma": "FMA38463",
+  "origin": [
+   "FJ3368"
+  ],
+  "insertion": [],
+  "originText": "Common flexor tendon (medial epicondyle of humerus) (FMA: Medial epicondyle of humerus)",
+  "insertionText": "Palmar aponeurosis (soft tissue) (FMA: Superficial transverse metacarpal ligament; Palmar aponeurosis)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1502M": {
+  "name": "Left palmaris longus",
+  "fma": "FMA38464",
+  "origin": [
+   "FJ3262"
+  ],
+  "insertion": [],
+  "originText": "Common flexor tendon (medial epicondyle of humerus) (FMA: Medial epicondyle of humerus)",
+  "insertionText": "Palmar aponeurosis (soft tissue) (FMA: Superficial transverse metacarpal ligament; Palmar aponeurosis)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1503": {
+  "name": "Right pronator quadratus",
+  "fma": "FMA38454",
+  "origin": [
+   "FJ3391"
+  ],
+  "insertion": [
+   "FJ3349"
+  ],
+  "originText": "Anterior surface of distal fourth of ulna (medial side)",
+  "insertionText": "Anterior surface of distal fourth of radius",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1503M": {
+  "name": "Left pronator quadratus",
+  "fma": "FMA38455",
+  "origin": [
+   "FJ3286"
+  ],
+  "insertion": [
+   "FJ3277"
+  ],
+  "originText": "Anterior surface of distal fourth of ulna (medial side)",
+  "insertionText": "Anterior surface of distal fourth of radius",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1504": {
+  "name": "Right subscapularis",
+  "fma": "FMA13414",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Subscapular fossa (medial two-thirds of costal surface of scapula) (FMA: Right subscapular fossa)",
+  "insertionText": "Lesser tubercle of the humerus (FMA: Lesser tubercle of right humerus)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1504M": {
+  "name": "Left subscapularis",
+  "fma": "FMA13415",
+  "origin": [
+   "FJ3279"
+  ],
+  "insertion": [
+   "FJ3262"
+  ],
+  "originText": "Subscapular fossa (medial two-thirds of costal surface of scapula) (FMA: Left subscapular fossa)",
+  "insertionText": "Lesser tubercle of the humerus (FMA: Lesser tubercle of left humerus)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1505": {
+  "name": "Right supinator",
+  "fma": "FMA38513",
+  "origin": [
+   "FJ3368",
+   "FJ3391"
+  ],
+  "insertion": [
+   "FJ3349"
+  ],
+  "originText": "Lateral epicondyle of humerus, supinator crest and fossa of ulna, radial collateral and annular ligaments",
+  "insertionText": "Lateral side of proximal third of radius",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1505M": {
+  "name": "Left supinator",
+  "fma": "FMA38514",
+  "origin": [
+   "FJ3262",
+   "FJ3286"
+  ],
+  "insertion": [
+   "FJ3277"
+  ],
+  "originText": "Lateral epicondyle of humerus, supinator crest and fossa of ulna, radial collateral and annular ligaments",
+  "insertionText": "Lateral side of proximal third of radius",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1506": {
+  "name": "Right supraspinatus",
+  "fma": "FMA32544",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Supraspinous fossa (FMA: Right supraspinous fossa)",
+  "insertionText": "Greater tubercle of the humerus (highest facet) (FMA: Superior facet of greater tubercle of right humerus)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1506M": {
+  "name": "Left supraspinatus",
+  "fma": "FMA32545",
+  "origin": [
+   "FJ3279"
+  ],
+  "insertion": [
+   "FJ3262"
+  ],
+  "originText": "Supraspinous fossa (FMA: Left supraspinous fossa)",
+  "insertionText": "Greater tubercle of the humerus (highest facet) (FMA: Superior facet of greater tubercle of left humerus)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1507": {
+  "name": "Right teres major",
+  "fma": "FMA32551",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Dorsal surface of the inferior angle of the scapula (FMA: Area of origin of right teres major)",
+  "insertionText": "Crest of the lesser tubercle of the humerus (FMA: Area of insertion of right teres major)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1507M": {
+  "name": "Left teres major",
+  "fma": "FMA32552",
+  "origin": [
+   "FJ3279"
+  ],
+  "insertion": [
+   "FJ3262"
+  ],
+  "originText": "Dorsal surface of the inferior angle of the scapula (FMA: Area of origin of left teres major)",
+  "insertionText": "Crest of the lesser tubercle of the humerus (FMA: Area of insertion of left teres major)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1508": {
+  "name": "Right teres minor",
+  "fma": "FMA32553",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Upper 2/3 of lateral border of scapula (FMA: Area of origin of right teres minor)",
+  "insertionText": "Greater tubercle of the humerus (lowest facet) (FMA: Inferior facet of greater tubercle of right humerus)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1508M": {
+  "name": "Left teres minor",
+  "fma": "FMA32554",
+  "origin": [
+   "FJ3279"
+  ],
+  "insertion": [
+   "FJ3262"
+  ],
+  "originText": "Upper 2/3 of lateral border of scapula (FMA: Area of origin of left teres minor)",
+  "insertionText": "Greater tubercle of the humerus (lowest facet) (FMA: Inferior facet of greater tubercle of left humerus)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1509": {
+  "name": "Set of dorsal interossei of right hand",
+  "fma": "FMA42404",
+  "origin": [
+   "FJ3350",
+   "FJ3352",
+   "FJ3354",
+   "FJ3356",
+   "FJ3358"
+  ],
+  "insertion": [
+   "FJ3322",
+   "FJ3325",
+   "FJ3326"
+  ],
+  "originText": "Four muscles, each from two adjacent metacarpal shafts (1-5)",
+  "insertionText": "Base of proximal phalanx and extensor expansion: lateral 2nd, lateral and medial 3rd, medial 4th digit",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Dorsal_interossei_of_the_hand"
+  ]
+ },
+ "FJ1509M": {
+  "name": "Set of dorsal interossei of left hand",
+  "fma": "FMA42405",
+  "origin": [
+   "FJ3240",
+   "FJ3243",
+   "FJ3246",
+   "FJ3249",
+   "FJ3252"
+  ],
+  "insertion": [
+   "FJ3313",
+   "FJ3316",
+   "FJ3317"
+  ],
+  "originText": "Four muscles, each from two adjacent metacarpal shafts (1-5)",
+  "insertionText": "Base of proximal phalanx and extensor expansion: lateral 2nd, lateral and medial 3rd, medial 4th digit",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Dorsal_interossei_of_the_hand"
+  ]
+ },
+ "FJ1510": {
+  "name": "Set of lumbricals of right hand",
+  "fma": "FMA42398",
+  "origin": [],
+  "insertion": [
+   "FJ3322",
+   "FJ3325",
+   "FJ3326",
+   "FJ3323"
+  ],
+  "originText": "Flexor digitorum profundus tendons of digits 2-5 (soft tissue)",
+  "insertionText": "Extensor expansion on radial side of proximal phalanx of digits 2-5",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Lumbricals_of_the_hand"
+  ]
+ },
+ "FJ1510M": {
+  "name": "Set of lumbricals of left hand",
+  "fma": "FMA42399",
+  "origin": [],
+  "insertion": [
+   "FJ3313",
+   "FJ3316",
+   "FJ3317",
+   "FJ3314"
+  ],
+  "originText": "Flexor digitorum profundus tendons of digits 2-5 (soft tissue)",
+  "insertionText": "Extensor expansion on radial side of proximal phalanx of digits 2-5",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Lumbricals_of_the_hand"
+  ]
+ },
+ "FJ1511": {
+  "name": "Set of palmar interossei of right hand",
+  "fma": "FMA42402",
+  "origin": [
+   "FJ3350",
+   "FJ3352",
+   "FJ3356",
+   "FJ3358"
+  ],
+  "insertion": [
+   "FJ3327",
+   "FJ3322",
+   "FJ3326",
+   "FJ3323"
+  ],
+  "originText": "Palmar surface of shafts of metacarpals 1, 2, 4, 5",
+  "insertionText": "Base of proximal phalanx and extensor expansion: medial side of digits 1-2, lateral side of digits 4-5",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Palmar_interossei_muscles"
+  ]
+ },
+ "FJ1511M": {
+  "name": "Set of palmar interossei of left hand",
+  "fma": "FMA42403",
+  "origin": [
+   "FJ3240",
+   "FJ3243",
+   "FJ3249",
+   "FJ3252"
+  ],
+  "insertion": [
+   "FJ3318",
+   "FJ3313",
+   "FJ3317",
+   "FJ3314"
+  ],
+  "originText": "Palmar surface of shafts of metacarpals 1, 2, 4, 5",
+  "insertionText": "Base of proximal phalanx and extensor expansion: medial side of digits 1-2, lateral side of digits 4-5",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Palmar_interossei_muscles"
+  ]
+ },
+ "FJ1512": {
+  "name": "Short head of right biceps brachii",
+  "fma": "FMA37684",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ3349"
+  ],
+  "originText": "Tip of the coracoid process of the scapula (FMA: Apical part of right coracoid process)",
+  "insertionText": "Tuberosity of the radius (and bicipital aponeurosis)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1512M": {
+  "name": "Short head of left biceps brachii",
+  "fma": "FMA37685",
+  "origin": [
+   "FJ3279"
+  ],
+  "insertion": [
+   "FJ3277"
+  ],
+  "originText": "Tip of the coracoid process of the scapula (FMA: Apical part of left coracoid process)",
+  "insertionText": "Tuberosity of the radius (and bicipital aponeurosis)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1513": {
+  "name": "Spinal part of right deltoid",
+  "fma": "FMA34684",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ3368"
+  ],
+  "originText": "Lower lip of the crest of the spine of the scapula (FMA: Lower edge of crest of spine of scapula)",
+  "insertionText": "Deltoid tuberosity of the humerus",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Deltoid_muscle",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1513M": {
+  "name": "Spinal part of left deltoid",
+  "fma": "FMA34685",
+  "origin": [
+   "FJ3279"
+  ],
+  "insertion": [
+   "FJ3262"
+  ],
+  "originText": "Lower lip of the crest of the spine of the scapula (FMA: Lower edge of crest of spine of scapula)",
+  "insertionText": "Deltoid tuberosity of the humerus",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Deltoid_muscle",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1514": {
+  "name": "Superficial head of right flexor pollicis brevis",
+  "fma": "FMA65198",
+  "origin": [
+   "FJ3388"
+  ],
+  "insertion": [
+   "FJ3327"
+  ],
+  "originText": "Flexor retinaculum, trapezium",
+  "insertionText": "Proximal phalanx of the thumb",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Flexor_pollicis_brevis_muscle"
+  ]
+ },
+ "FJ1514M": {
+  "name": "Superficial head of left flexor pollicis brevis",
+  "fma": "FMA65199",
+  "origin": [
+   "FJ3283"
+  ],
+  "insertion": [
+   "FJ3318"
+  ],
+  "originText": "Flexor retinaculum, trapezium",
+  "insertionText": "Proximal phalanx of the thumb",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Flexor_pollicis_brevis_muscle"
+  ]
+ },
+ "FJ1515": {
+  "name": "Transverse head of right adductor pollicis",
+  "fma": "FMA46123",
+  "origin": [
+   "FJ3354"
+  ],
+  "insertion": [
+   "FJ3327"
+  ],
+  "originText": "Shaft of the 3rd metacarpal",
+  "insertionText": "Base of the proximal phalanx of the thumb",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Adductor_pollicis_muscle"
+  ]
+ },
+ "FJ1515M": {
+  "name": "Transverse head of left adductor pollicis",
+  "fma": "FMA46124",
+  "origin": [
+   "FJ3246"
+  ],
+  "insertion": [
+   "FJ3318"
+  ],
+  "originText": "Shaft of the 3rd metacarpal",
+  "insertionText": "Base of the proximal phalanx of the thumb",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Adductor_pollicis_muscle"
+  ]
+ },
+ "FJ1516": {
+  "name": "Ulnar head of right pronator teres",
+  "fma": "FMA38562",
+  "origin": [
+   "FJ3391"
+  ],
+  "insertion": [
+   "FJ3349"
+  ],
+  "originText": "Medial side of coronoid process of ulna",
+  "insertionText": "Midpoint of lateral side of shaft of radius",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Pronator_teres_muscle"
+  ]
+ },
+ "FJ1516M": {
+  "name": "Ulnar head of left pronator teres",
+  "fma": "FMA38563",
+  "origin": [
+   "FJ3286"
+  ],
+  "insertion": [
+   "FJ3277"
+  ],
+  "originText": "Medial side of coronoid process of ulna",
+  "insertionText": "Midpoint of lateral side of shaft of radius",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Pronator_teres_muscle"
+  ]
+ },
+ "FJ1517": {
+  "name": "Right extensor carpi ulnaris",
+  "fma": null,
+  "origin": [
+   "FJ3368",
+   "FJ3391"
+  ],
+  "insertion": [
+   "FJ3358"
+  ],
+  "originText": "Common extensor tendon (lateral epicondyle of humerus) and middle half of posterior border of ulna",
+  "insertionText": "Medial side of the base of the 5th metacarpal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Extensor_carpi_ulnaris_muscle"
+  ]
+ },
+ "FJ1517M": {
+  "name": "Left extensor carpi ulnaris",
+  "fma": "FMA38508",
+  "origin": [
+   "FJ3262",
+   "FJ3286"
+  ],
+  "insertion": [
+   "FJ3252"
+  ],
+  "originText": "Common extensor tendon (lateral epicondyle of humerus) and middle half of posterior border of ulna",
+  "insertionText": "Medial side of the base of the 5th metacarpal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Extensor_carpi_ulnaris_muscle"
+  ]
+ },
+ "FJ1518": {
+  "name": "Ulnar head of right flexor carpi ulnaris",
+  "fma": "FMA38619",
+  "origin": [
+   "FJ3391"
+  ],
+  "insertion": [
+   "FJ3382",
+   "FJ3367",
+   "FJ3358"
+  ],
+  "originText": "Medial border of olecranon and upper 2/3 of posterior border of ulna (FMA: Olecranon; Common ulnar aponeurosis)",
+  "insertionText": "Pisiform, hook of hamate, base of 5th metacarpal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Flexor_carpi_ulnaris_muscle",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1518M": {
+  "name": "Ulnar head of left flexor carpi ulnaris",
+  "fma": "FMA38620",
+  "origin": [
+   "FJ3286"
+  ],
+  "insertion": [
+   "FJ3276",
+   "FJ3261",
+   "FJ3252"
+  ],
+  "originText": "Medial border of olecranon and upper 2/3 of posterior border of ulna (FMA: Olecranon; Common ulnar aponeurosis)",
+  "insertionText": "Pisiform, hook of hamate, base of 5th metacarpal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Flexor_carpi_ulnaris_muscle",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1520": {
+  "name": "Ascending part of right trapezius",
+  "fma": "FMA33581",
+  "origin": [
+   "FJ3166",
+   "FJ3169",
+   "FJ3171",
+   "FJ3173",
+   "FJ3174",
+   "FJ3175",
+   "FJ3154",
+   "FJ3155",
+   "FJ3156"
+  ],
+  "insertion": [
+   "FJ3384"
+  ],
+  "originText": "Spinous processes of T4-T12",
+  "insertionText": "Tubercle at the medial end of the spine of the scapula",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Trapezius"
+  ]
+ },
+ "FJ1520M": {
+  "name": "Ascending part of left trapezius",
+  "fma": "FMA33583",
+  "origin": [
+   "FJ3166",
+   "FJ3169",
+   "FJ3171",
+   "FJ3173",
+   "FJ3174",
+   "FJ3175",
+   "FJ3154",
+   "FJ3155",
+   "FJ3156"
+  ],
+  "insertion": [
+   "FJ3279"
+  ],
+  "originText": "Spinous processes of T4-T12",
+  "insertionText": "Tubercle at the medial end of the spine of the scapula",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Trapezius"
+  ]
+ },
+ "FJ1521": {
+  "name": "Descending part of right trapezius",
+  "fma": "FMA33586",
+  "origin": [
+   "FJ3309",
+   "FJ3172"
+  ],
+  "insertion": [
+   "FJ3362"
+  ],
+  "originText": "Medial third of superior nuchal line, external occipital protuberance, ligamentum nuchae, spinous process of C7",
+  "insertionText": "Posterior border of lateral third of the clavicle",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Trapezius"
+  ]
+ },
+ "FJ1521M": {
+  "name": "Descending part of left trapezius",
+  "fma": "FMA33587",
+  "origin": [
+   "FJ3309",
+   "FJ3172"
+  ],
+  "insertion": [
+   "FJ3237"
+  ],
+  "originText": "Medial third of superior nuchal line, external occipital protuberance, ligamentum nuchae, spinous process of C7",
+  "insertionText": "Posterior border of lateral third of the clavicle",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Trapezius"
+  ]
+ },
+ "FJ1522": {
+  "name": "Right lumbar rotator",
+  "fma": "FMA23089",
+  "origin": [
+   "FJ3157",
+   "FJ3159",
+   "FJ3162",
+   "FJ3165",
+   "FJ3168"
+  ],
+  "insertion": [
+   "FJ3155",
+   "FJ3156",
+   "FJ3157",
+   "FJ3159",
+   "FJ3162",
+   "FJ3165"
+  ],
+  "originText": "Transverse (mammillary) processes of lumbar vertebrae",
+  "insertionText": "Lamina/spinous process 1 (brevis) or 2 (longus) vertebrae above",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Rotatores_muscles"
+  ]
+ },
+ "FJ1522M": {
+  "name": "Left lumbar rotator",
+  "fma": "FMA23090",
+  "origin": [
+   "FJ3157",
+   "FJ3159",
+   "FJ3162",
+   "FJ3165",
+   "FJ3168"
+  ],
+  "insertion": [
+   "FJ3155",
+   "FJ3156",
+   "FJ3157",
+   "FJ3159",
+   "FJ3162",
+   "FJ3165"
+  ],
+  "originText": "Transverse (mammillary) processes of lumbar vertebrae",
+  "insertionText": "Lamina/spinous process 1 (brevis) or 2 (longus) vertebrae above",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Rotatores_muscles"
+  ]
+ },
+ "FJ1524": {
+  "name": "Right cervical rotator",
+  "fma": "FMA81752",
+  "origin": [
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172"
+  ],
+  "insertion": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170"
+  ],
+  "originText": "Transverse processes of cervical vertebrae",
+  "insertionText": "Lamina/spinous process 1 (brevis) or 2 (longus) vertebrae above",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Rotatores_muscles"
+  ]
+ },
+ "FJ1524M": {
+  "name": "Left cervical rotator",
+  "fma": "FMA81753",
+  "origin": [
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172"
+  ],
+  "insertion": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170"
+  ],
+  "originText": "Transverse processes of cervical vertebrae",
+  "insertionText": "Lamina/spinous process 1 (brevis) or 2 (longus) vertebrae above",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Rotatores_muscles"
+  ]
+ },
+ "FJ1525": {
+  "name": "thoracic rotator",
+  "fma": null,
+  "origin": [
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171",
+   "FJ3173",
+   "FJ3174",
+   "FJ3175",
+   "FJ3154",
+   "FJ3155",
+   "FJ3156"
+  ],
+  "insertion": [
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171",
+   "FJ3173",
+   "FJ3174",
+   "FJ3175",
+   "FJ3154",
+   "FJ3155"
+  ],
+  "originText": "Transverse processes of T2-T12",
+  "insertionText": "Lamina/spinous process root of the 1-2 vertebrae above (T1-T11)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Rotatores_muscles"
+  ]
+ },
+ "FJ1525M": {
+  "name": "Thoracic rotator",
+  "fma": null,
+  "origin": [
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171",
+   "FJ3173",
+   "FJ3174",
+   "FJ3175",
+   "FJ3154",
+   "FJ3155",
+   "FJ3156"
+  ],
+  "insertion": [
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171",
+   "FJ3173",
+   "FJ3174",
+   "FJ3175",
+   "FJ3154",
+   "FJ3155"
+  ],
+  "originText": "Transverse processes of T2-T12",
+  "insertionText": "Lamina/spinous process root of the 1-2 vertebrae above (T1-T11)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Rotatores_muscles"
+  ]
+ },
+ "FJ1526": {
+  "name": "Right iliocostalis cervicis",
+  "fma": "FMA22744",
+  "origin": [
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344"
+  ],
+  "insertion": [
+   "FJ3164",
+   "FJ3167",
+   "FJ3170"
+  ],
+  "originText": "Angles of ribs 3-6",
+  "insertionText": "Posterior tubercles of transverse processes of C4-C6 (FMA: Transverse process of fifth cervical vertebra; Transverse process of fourth cervical vertebra; Transverse process of sixth cervical vertebra)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Iliocostalis",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1526M": {
+  "name": "Left iliocostalis cervicis",
+  "fma": "FMA22745",
+  "origin": [
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233"
+  ],
+  "insertion": [
+   "FJ3164",
+   "FJ3167",
+   "FJ3170"
+  ],
+  "originText": "Angles of ribs 3-6",
+  "insertionText": "Posterior tubercles of transverse processes of C4-C6 (FMA: Transverse process of fifth cervical vertebra; Transverse process of fourth cervical vertebra; Transverse process of sixth cervical vertebra)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Iliocostalis",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1527": {
+  "name": "Right iliocostalis lumborum",
+  "fma": "FMA22740",
+  "origin": [
+   "FJ3152",
+   "FJ3393",
+   "FJ3155",
+   "FJ3156",
+   "FJ3157",
+   "FJ3159",
+   "FJ3162",
+   "FJ3165",
+   "FJ3168"
+  ],
+  "insertion": [
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3332"
+  ],
+  "originText": "Iliac crest, sacrum, thoracolumbar fascia, spinous processes T11-L5 (common erector spinae origin)",
+  "insertionText": "Inferior borders of angles of lower 6-9 ribs",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Iliocostalis"
+  ]
+ },
+ "FJ1527M": {
+  "name": "Left iliocostalis lumborum",
+  "fma": "FMA22741",
+  "origin": [
+   "FJ3288",
+   "FJ3393",
+   "FJ3155",
+   "FJ3156",
+   "FJ3157",
+   "FJ3159",
+   "FJ3162",
+   "FJ3165",
+   "FJ3168"
+  ],
+  "insertion": [
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226",
+   "FJ3227"
+  ],
+  "originText": "Iliac crest, sacrum, thoracolumbar fascia, spinous processes T11-L5 (common erector spinae origin)",
+  "insertionText": "Inferior borders of angles of lower 6-9 ribs",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Iliocostalis"
+  ]
+ },
+ "FJ1528": {
+  "name": "Right iliocostalis thoracis",
+  "fma": "FMA22742",
+  "origin": [
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3332"
+  ],
+  "insertion": [
+   "FJ3334",
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3172"
+  ],
+  "originText": "Upper borders of angles of lower six ribs (7-12)",
+  "insertionText": "Angles of upper six ribs and transverse process of C7",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Iliocostalis"
+  ]
+ },
+ "FJ1528M": {
+  "name": "Left iliocostalis thoracis",
+  "fma": "FMA22743",
+  "origin": [
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226",
+   "FJ3227"
+  ],
+  "insertion": [
+   "FJ3228",
+   "FJ3229",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3172"
+  ],
+  "originText": "Upper borders of angles of lower six ribs (7-12)",
+  "insertionText": "Angles of upper six ribs and transverse process of C7",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Iliocostalis"
+  ]
+ },
+ "FJ1532": {
+  "name": "Right levator scapulae",
+  "fma": "FMA32540",
+  "origin": [
+   "FJ3176",
+   "FJ3177",
+   "FJ3161",
+   "FJ3164"
+  ],
+  "insertion": [
+   "FJ3384"
+  ],
+  "originText": "Transverse processes of C1-C4 (FMA: Right transverse process of axis; Right transverse process of fourth cervical vertebra; Right transverse process of atlas; Right transverse process of third cervical vertebra)",
+  "insertionText": "Medial border of scapula from superior angle to spine",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Levator_scapulae_muscle",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1532M": {
+  "name": "Left levator scapulae",
+  "fma": "FMA32541",
+  "origin": [
+   "FJ3176",
+   "FJ3177",
+   "FJ3161",
+   "FJ3164"
+  ],
+  "insertion": [
+   "FJ3279"
+  ],
+  "originText": "Transverse processes of C1-C4 (FMA: Left transverse process of axis; Left transverse process of fourth cervical vertebra; Left transverse process of atlas; Left transverse process of third cervical vertebra)",
+  "insertionText": "Medial border of scapula from superior angle to spine",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Levator_scapulae_muscle",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1533": {
+  "name": "Right longissimus capitis",
+  "fma": "FMA22754",
+  "origin": [
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172",
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169"
+  ],
+  "insertion": [
+   "FJ3386"
+  ],
+  "originText": "Transverse processes of T1-T5 and articular processes of C4-C7",
+  "insertionText": "Posterior margin of the mastoid process",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Longissimus"
+  ]
+ },
+ "FJ1533M": {
+  "name": "Left longissimus capitis",
+  "fma": "FMA22756",
+  "origin": [
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172",
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169"
+  ],
+  "insertion": [
+   "FJ3281"
+  ],
+  "originText": "Transverse processes of T1-T5 and articular processes of C4-C7",
+  "insertionText": "Posterior margin of the mastoid process",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Longissimus"
+  ]
+ },
+ "FJ1534": {
+  "name": "Right longissimus cervicis",
+  "fma": "FMA22757",
+  "origin": [
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169"
+  ],
+  "insertion": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170"
+  ],
+  "originText": "Transverse processes of T1-T5",
+  "insertionText": "Posterior tubercles of transverse processes of C2-C6",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Longissimus"
+  ]
+ },
+ "FJ1534M": {
+  "name": "Left longissimus cervicis",
+  "fma": "FMA22758",
+  "origin": [
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169"
+  ],
+  "insertion": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170"
+  ],
+  "originText": "Transverse processes of T1-T5",
+  "insertionText": "Posterior tubercles of transverse processes of C2-C6",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Longissimus"
+  ]
+ },
+ "FJ1535": {
+  "name": "Right longissimus thoracis",
+  "fma": "FMA22751",
+  "origin": [
+   "FJ3393",
+   "FJ3152",
+   "FJ3157",
+   "FJ3159",
+   "FJ3162",
+   "FJ3165",
+   "FJ3168"
+  ],
+  "insertion": [
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171",
+   "FJ3173",
+   "FJ3174",
+   "FJ3175",
+   "FJ3154",
+   "FJ3155",
+   "FJ3156",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342",
+   "FJ3344",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3332"
+  ],
+  "originText": "Common erector spinae origin (sacrum, iliac crest); transverse and accessory processes of lumbar vertebrae",
+  "insertionText": "Tips of transverse processes of all thoracic vertebrae; lower 9-10 ribs between tubercle and angle",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Longissimus"
+  ]
+ },
+ "FJ1535M": {
+  "name": "Left longissimus thoracis",
+  "fma": "FMA22753",
+  "origin": [
+   "FJ3393",
+   "FJ3288",
+   "FJ3157",
+   "FJ3159",
+   "FJ3162",
+   "FJ3165",
+   "FJ3168"
+  ],
+  "insertion": [
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171",
+   "FJ3173",
+   "FJ3174",
+   "FJ3175",
+   "FJ3154",
+   "FJ3155",
+   "FJ3156",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232",
+   "FJ3233",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226",
+   "FJ3227"
+  ],
+  "originText": "Common erector spinae origin (sacrum, iliac crest); transverse and accessory processes of lumbar vertebrae",
+  "insertionText": "Tips of transverse processes of all thoracic vertebrae; lower 9-10 ribs between tubercle and angle",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Longissimus"
+  ]
+ },
+ "FJ1536": {
+  "name": "Right rhomboid major",
+  "fma": "FMA13381",
+  "origin": [
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169"
+  ],
+  "insertion": [
+   "FJ3384"
+  ],
+  "originText": "Spines of vertebrae T2-T5",
+  "insertionText": "Medial border of scapula inferior to the spine",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1536M": {
+  "name": "Left rhomboid major",
+  "fma": "FMA13382",
+  "origin": [
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169"
+  ],
+  "insertion": [
+   "FJ3279"
+  ],
+  "originText": "Spines of vertebrae T2-T5",
+  "insertionText": "Medial border of scapula inferior to the spine",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1537": {
+  "name": "Right rhomboid minor",
+  "fma": "FMA13383",
+  "origin": [
+   "FJ3172",
+   "FJ3158"
+  ],
+  "insertion": [
+   "FJ3384"
+  ],
+  "originText": "Inferior end of ligamentum nuchae, spines of C7 and T1",
+  "insertionText": "Medial border of scapula at the root of the spine",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1537M": {
+  "name": "Left rhomboid minor",
+  "fma": "FMA13384",
+  "origin": [
+   "FJ3172",
+   "FJ3158"
+  ],
+  "insertion": [
+   "FJ3279"
+  ],
+  "originText": "Inferior end of ligamentum nuchae, spines of C7 and T1",
+  "insertionText": "Medial border of scapula at the root of the spine",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html"
+  ]
+ },
+ "FJ1538": {
+  "name": "Right semispinalis capitis",
+  "fma": "FMA22876",
+  "origin": [
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172",
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171"
+  ],
+  "insertion": [
+   "FJ3309"
+  ],
+  "originText": "Transverse processes of T1-T6 (TTUHSC: C7-T12) and articular processes of C4-C7",
+  "insertionText": "Occipital bone between superior and inferior nuchal lines",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Semispinalis_muscles"
+  ]
+ },
+ "FJ1538M": {
+  "name": "Left semispinalis capitis",
+  "fma": "FMA22877",
+  "origin": [
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172",
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171"
+  ],
+  "insertion": [
+   "FJ3309"
+  ],
+  "originText": "Transverse processes of T1-T6 (TTUHSC: C7-T12) and articular processes of C4-C7",
+  "insertionText": "Occipital bone between superior and inferior nuchal lines",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Semispinalis_muscles"
+  ]
+ },
+ "FJ1539": {
+  "name": "Right semispinalis cervicis",
+  "fma": "FMA22874",
+  "origin": [
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171"
+  ],
+  "insertion": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167"
+  ],
+  "originText": "Transverse processes of T1-T6",
+  "insertionText": "Spinous processes of C2-C5",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Semispinalis_muscles"
+  ]
+ },
+ "FJ1539M": {
+  "name": "Left semispinalis cervicis",
+  "fma": "FMA22875",
+  "origin": [
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171"
+  ],
+  "insertion": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167"
+  ],
+  "originText": "Transverse processes of T1-T6",
+  "insertionText": "Spinous processes of C2-C5",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Semispinalis_muscles"
+  ]
+ },
+ "FJ1540": {
+  "name": "Right semispinalis thoracis",
+  "fma": "FMA22872",
+  "origin": [
+   "FJ3171",
+   "FJ3173",
+   "FJ3174",
+   "FJ3175",
+   "FJ3154"
+  ],
+  "insertion": [
+   "FJ3170",
+   "FJ3172",
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166"
+  ],
+  "originText": "Transverse processes of T6-T10",
+  "insertionText": "Spinous processes of C6-T4",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Semispinalis_muscles"
+  ]
+ },
+ "FJ1540M": {
+  "name": "Left semispinalis thoracis",
+  "fma": "FMA22873",
+  "origin": [
+   "FJ3171",
+   "FJ3173",
+   "FJ3174",
+   "FJ3175",
+   "FJ3154"
+  ],
+  "insertion": [
+   "FJ3170",
+   "FJ3172",
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166"
+  ],
+  "originText": "Transverse processes of T6-T10",
+  "insertionText": "Spinous processes of C6-T4",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Semispinalis_muscles"
+  ]
+ },
+ "FJ1541": {
+  "name": "Right serratus posterior inferior",
+  "fma": "FMA13405",
+  "origin": [
+   "FJ3155",
+   "FJ3156",
+   "FJ3157",
+   "FJ3159",
+   "FJ3162"
+  ],
+  "insertion": [
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3332"
+  ],
+  "originText": "Thoracolumbar fascia, spines of T11-L2 (FMA: Spinous process of third lumbar vertebra; Spinous process of first lumbar vertebra; Spinous process of eleventh thoracic vertebra; Spinous process of twelfth thoracic vertebra; Spinous process of second lumbar vertebra)",
+  "insertionText": "Ribs 9-12, lateral to the angles (FMA: Inferior margin of twelfth rib; Inferior margin of eleventh rib; Inferior margin of tenth rib; Inferior margin of ninth rib)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://anatomy.ttuhscep.edu/schemes/back_tables.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1541M": {
+  "name": "Left serratus posterior inferior",
+  "fma": "FMA13406",
+  "origin": [
+   "FJ3155",
+   "FJ3156",
+   "FJ3157",
+   "FJ3159",
+   "FJ3162"
+  ],
+  "insertion": [
+   "FJ3236",
+   "FJ3225",
+   "FJ3226",
+   "FJ3227"
+  ],
+  "originText": "Thoracolumbar fascia, spines of T11-L2 (FMA: Spinous process of third lumbar vertebra; Spinous process of first lumbar vertebra; Spinous process of eleventh thoracic vertebra; Spinous process of twelfth thoracic vertebra; Spinous process of second lumbar vertebra)",
+  "insertionText": "Ribs 9-12, lateral to the angles (FMA: Inferior margin of twelfth rib; Inferior margin of eleventh rib; Inferior margin of tenth rib; Inferior margin of ninth rib)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://anatomy.ttuhscep.edu/schemes/back_tables.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1542": {
+  "name": "Right serratus posterior superior",
+  "fma": "FMA13403",
+  "origin": [
+   "FJ3172",
+   "FJ3158",
+   "FJ3160",
+   "FJ3163"
+  ],
+  "insertion": [
+   "FJ3334",
+   "FJ3336",
+   "FJ3338",
+   "FJ3340",
+   "FJ3342"
+  ],
+  "originText": "Ligamentum nuchae, spines of C7-T3 (FMA: Spinous process of second thoracic vertebra; Spinous process of seventh cervical vertebra; Ligamentum nuchae; Spinous process of first thoracic vertebra; Spinous process of third thoracic vertebra)",
+  "insertionText": "Ribs 1-4, lateral to the angles (FMA: Second rib; Fifth rib; Fourth rib; Third rib)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://anatomy.ttuhscep.edu/schemes/back_tables.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1542M": {
+  "name": "Left serratus posterior superior",
+  "fma": "FMA13404",
+  "origin": [
+   "FJ3172",
+   "FJ3158",
+   "FJ3160",
+   "FJ3163"
+  ],
+  "insertion": [
+   "FJ3228",
+   "FJ3229",
+   "FJ3230",
+   "FJ3231",
+   "FJ3232"
+  ],
+  "originText": "Ligamentum nuchae, spines of C7-T3 (FMA: Spinous process of second thoracic vertebra; Spinous process of seventh cervical vertebra; Ligamentum nuchae; Spinous process of first thoracic vertebra; Spinous process of third thoracic vertebra)",
+  "insertionText": "Ribs 1-4, lateral to the angles (FMA: Second rib; Fifth rib; Fourth rib; Third rib)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://anatomy.ttuhscep.edu/schemes/back_tables.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1543": {
+  "name": "spinalis",
+  "fma": null,
+  "origin": [
+   "FJ3172",
+   "FJ3158",
+   "FJ3160",
+   "FJ3155",
+   "FJ3156",
+   "FJ3157",
+   "FJ3159"
+  ],
+  "insertion": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171",
+   "FJ3173",
+   "FJ3174",
+   "FJ3309"
+  ],
+  "originText": "Spinous processes of T11-L2 (thoracis); nuchal ligament and spine of C7, sometimes T1-T2 (cervicis)",
+  "insertionText": "Spinous processes of upper thoracic vertebrae (T1-T8); spine of axis (C2-C4); base of skull (capitis)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Spinalis"
+  ]
+ },
+ "FJ1543M": {
+  "name": "Spinalis",
+  "fma": null,
+  "origin": [
+   "FJ3172",
+   "FJ3158",
+   "FJ3160",
+   "FJ3155",
+   "FJ3156",
+   "FJ3157",
+   "FJ3159"
+  ],
+  "insertion": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171",
+   "FJ3173",
+   "FJ3174",
+   "FJ3309"
+  ],
+  "originText": "Spinous processes of T11-L2 (thoracis); nuchal ligament and spine of C7, sometimes T1-T2 (cervicis)",
+  "insertionText": "Spinous processes of upper thoracic vertebrae (T1-T8); spine of axis (C2-C4); base of skull (capitis)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Spinalis"
+  ]
+ },
+ "FJ1544": {
+  "name": "Right spinalis thoracis",
+  "fma": "FMA22779",
+  "origin": [
+   "FJ3155",
+   "FJ3156",
+   "FJ3157",
+   "FJ3159"
+  ],
+  "insertion": [
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171",
+   "FJ3173",
+   "FJ3174"
+  ],
+  "originText": "Spinous processes of T11-L2",
+  "insertionText": "Spinous processes of upper thoracic vertebrae (4 to 8)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Spinalis"
+  ]
+ },
+ "FJ1544M": {
+  "name": "Left spinalis thoracis",
+  "fma": "FMA22780",
+  "origin": [
+   "FJ3155",
+   "FJ3156",
+   "FJ3157",
+   "FJ3159"
+  ],
+  "insertion": [
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171",
+   "FJ3173",
+   "FJ3174"
+  ],
+  "originText": "Spinous processes of T11-L2",
+  "insertionText": "Spinous processes of upper thoracic vertebrae (4 to 8)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Spinalis"
+  ]
+ },
+ "FJ1545": {
+  "name": "Right splenius capitis",
+  "fma": "FMA22728",
+  "origin": [
+   "FJ3172",
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171"
+  ],
+  "insertion": [
+   "FJ3386",
+   "FJ3309"
+  ],
+  "originText": "Ligamentum nuchae and spines of C7-T6 (Wikipedia: C7-T3)",
+  "insertionText": "Mastoid process and lateral end of the superior nuchal line",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Splenius_capitis_muscle"
+  ]
+ },
+ "FJ1545M": {
+  "name": "Left splenius capitis",
+  "fma": "FMA22729",
+  "origin": [
+   "FJ3172",
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171"
+  ],
+  "insertion": [
+   "FJ3281",
+   "FJ3309"
+  ],
+  "originText": "Ligamentum nuchae and spines of C7-T6 (Wikipedia: C7-T3)",
+  "insertionText": "Mastoid process and lateral end of the superior nuchal line",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Splenius_capitis_muscle"
+  ]
+ },
+ "FJ1546": {
+  "name": "Right splenius cervicis",
+  "fma": "FMA22726",
+  "origin": [
+   "FJ3172",
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171"
+  ],
+  "insertion": [
+   "FJ3176",
+   "FJ3177",
+   "FJ3161"
+  ],
+  "originText": "Ligamentum nuchae and spines of C7-T6 (Wikipedia: T3-T6)",
+  "insertionText": "Posterior tubercles of transverse processes of C1-C3",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Splenius_cervicis_muscle"
+  ]
+ },
+ "FJ1546M": {
+  "name": "Left splenius cervicis",
+  "fma": "FMA22727",
+  "origin": [
+   "FJ3172",
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3166",
+   "FJ3169",
+   "FJ3171"
+  ],
+  "insertion": [
+   "FJ3176",
+   "FJ3177",
+   "FJ3161"
+  ],
+  "originText": "Ligamentum nuchae and spines of C7-T6 (Wikipedia: T3-T6)",
+  "insertionText": "Posterior tubercles of transverse processes of C1-C3",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Splenius_cervicis_muscle"
+  ]
+ },
+ "FJ1547": {
+  "name": "lateral lumbar intertransversarius",
+  "fma": null,
+  "origin": [
+   "FJ3159",
+   "FJ3162",
+   "FJ3165",
+   "FJ3168"
+  ],
+  "insertion": [
+   "FJ3157",
+   "FJ3159",
+   "FJ3162",
+   "FJ3165"
+  ],
+  "originText": "Transverse process of lumbar vertebra (L2-L5)",
+  "insertionText": "Transverse process of the vertebra above (L1-L4)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Intertransversarii"
+  ]
+ },
+ "FJ1547M": {
+  "name": "Lateral lumbar intertransversarius",
+  "fma": null,
+  "origin": [
+   "FJ3159",
+   "FJ3162",
+   "FJ3165",
+   "FJ3168"
+  ],
+  "insertion": [
+   "FJ3157",
+   "FJ3159",
+   "FJ3162",
+   "FJ3165"
+  ],
+  "originText": "Transverse process of lumbar vertebra (L2-L5)",
+  "insertionText": "Transverse process of the vertebra above (L1-L4)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Intertransversarii"
+  ]
+ },
+ "FJ1548": {
+  "name": "medial lumbar intertransversarius",
+  "fma": null,
+  "origin": [
+   "FJ3159",
+   "FJ3162",
+   "FJ3165",
+   "FJ3168"
+  ],
+  "insertion": [
+   "FJ3157",
+   "FJ3159",
+   "FJ3162",
+   "FJ3165"
+  ],
+  "originText": "Mammillary process of lumbar vertebra (L2-L5)",
+  "insertionText": "Accessory process of the vertebra above (L1-L4)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Intertransversarii"
+  ]
+ },
+ "FJ1548M": {
+  "name": "Medial lumbar intertransversarius",
+  "fma": null,
+  "origin": [
+   "FJ3159",
+   "FJ3162",
+   "FJ3165",
+   "FJ3168"
+  ],
+  "insertion": [
+   "FJ3157",
+   "FJ3159",
+   "FJ3162",
+   "FJ3165"
+  ],
+  "originText": "Mammillary process of lumbar vertebra (L2-L5)",
+  "insertionText": "Accessory process of the vertebra above (L1-L4)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Intertransversarii"
+  ]
+ },
+ "FJ1549": {
+  "name": "set of anterior cervical intertransversarii",
+  "fma": null,
+  "origin": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172",
+   "FJ3158"
+  ],
+  "insertion": [
+   "FJ3176",
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172"
+  ],
+  "originText": "Anterior tubercle of transverse process (C2-T1)",
+  "insertionText": "Anterior tubercle of transverse process of the vertebra above (C1-C7)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Intertransversarii"
+  ]
+ },
+ "FJ1549M": {
+  "name": "Set of anterior cervical intertransversarii",
+  "fma": null,
+  "origin": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172",
+   "FJ3158"
+  ],
+  "insertion": [
+   "FJ3176",
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172"
+  ],
+  "originText": "Anterior tubercle of transverse process (C2-T1)",
+  "insertionText": "Anterior tubercle of transverse process of the vertebra above (C1-C7)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Intertransversarii"
+  ]
+ },
+ "FJ1550": {
+  "name": "set of interspinales lumborum",
+  "fma": null,
+  "origin": [
+   "FJ3159",
+   "FJ3162",
+   "FJ3165",
+   "FJ3168"
+  ],
+  "insertion": [
+   "FJ3157",
+   "FJ3159",
+   "FJ3162",
+   "FJ3165"
+  ],
+  "originText": "Spinous process of lumbar vertebra (L2-L5)",
+  "insertionText": "Spinous process of the vertebra above (L1-L4); four pairs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Interspinales_muscles"
+  ]
+ },
+ "FJ1550M": {
+  "name": "Set of interspinales lumborum",
+  "fma": null,
+  "origin": [
+   "FJ3159",
+   "FJ3162",
+   "FJ3165",
+   "FJ3168"
+  ],
+  "insertion": [
+   "FJ3157",
+   "FJ3159",
+   "FJ3162",
+   "FJ3165"
+  ],
+  "originText": "Spinous process of lumbar vertebra (L2-L5)",
+  "insertionText": "Spinous process of the vertebra above (L1-L4); four pairs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Interspinales_muscles"
+  ]
+ },
+ "FJ1551": {
+  "name": "Right interspinalis thoracis",
+  "fma": "FMA22890",
+  "origin": [
+   "FJ3160",
+   "FJ3163",
+   "FJ3156"
+  ],
+  "insertion": [
+   "FJ3158",
+   "FJ3160",
+   "FJ3155"
+  ],
+  "originText": "Spinous processes T2 (sometimes T3) and T12",
+  "insertionText": "Spinous process of vertebra above (T1-T2, T11)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Interspinales_muscles"
+  ]
+ },
+ "FJ1551M": {
+  "name": "Left interspinalis thoracis",
+  "fma": "FMA22891",
+  "origin": [
+   "FJ3160",
+   "FJ3163",
+   "FJ3156"
+  ],
+  "insertion": [
+   "FJ3158",
+   "FJ3160",
+   "FJ3155"
+  ],
+  "originText": "Spinous processes T2 (sometimes T3) and T12",
+  "insertionText": "Spinous process of vertebra above (T1-T2, T11)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Interspinales_muscles"
+  ]
+ },
+ "FJ1552": {
+  "name": "set of interspinales cervicis",
+  "fma": null,
+  "origin": [
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172",
+   "FJ3158"
+  ],
+  "insertion": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172"
+  ],
+  "originText": "Spinous process apex (C3-T1)",
+  "insertionText": "Spinous process apex of the vertebra above (C2-C7); six pairs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Interspinales_muscles"
+  ]
+ },
+ "FJ1552M": {
+  "name": "Set of interspinales cervicis",
+  "fma": null,
+  "origin": [
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172",
+   "FJ3158"
+  ],
+  "insertion": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172"
+  ],
+  "originText": "Spinous process apex (C3-T1)",
+  "insertionText": "Spinous process apex of the vertebra above (C2-C7); six pairs",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Interspinales_muscles"
+  ]
+ },
+ "FJ1553": {
+  "name": "set of posterior cervical intertransversarii",
+  "fma": null,
+  "origin": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172",
+   "FJ3158"
+  ],
+  "insertion": [
+   "FJ3176",
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172"
+  ],
+  "originText": "Posterior tubercle of transverse process (C2-T1)",
+  "insertionText": "Posterior tubercle of transverse process of the vertebra above (C1-C7)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Intertransversarii"
+  ]
+ },
+ "FJ1553M": {
+  "name": "Set of posterior cervical intertransversarii",
+  "fma": null,
+  "origin": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172",
+   "FJ3158"
+  ],
+  "insertion": [
+   "FJ3176",
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172"
+  ],
+  "originText": "Posterior tubercle of transverse process (C2-T1)",
+  "insertionText": "Posterior tubercle of transverse process of the vertebra above (C1-C7)",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Intertransversarii"
+  ]
+ },
+ "FJ1554": {
+  "name": "Transverse part of right trapezius",
+  "fma": "FMA33584",
+  "origin": [
+   "FJ3172",
+   "FJ3158",
+   "FJ3160",
+   "FJ3163"
+  ],
+  "insertion": [
+   "FJ3384"
+  ],
+  "originText": "Spinous processes of C7-T3",
+  "insertionText": "Medial margin of acromion and superior lip of the spine of the scapula",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Trapezius"
+  ]
+ },
+ "FJ1554M": {
+  "name": "Transverse part of left trapezius",
+  "fma": "FMA33585",
+  "origin": [
+   "FJ3172",
+   "FJ3158",
+   "FJ3160",
+   "FJ3163"
+  ],
+  "insertion": [
+   "FJ3279"
+  ],
+  "originText": "Spinous processes of C7-T3",
+  "insertionText": "Medial margin of acromion and superior lip of the spine of the scapula",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_upperlimb.html",
+   "https://en.wikipedia.org/wiki/Trapezius"
+  ]
+ },
+ "FJ1555": {
+  "name": "Left digastric",
+  "fma": "FMA46293",
+  "origin": [
+   "FJ3289"
+  ],
+  "insertion": [
+   "FJ2772",
+   "FJ3201"
+  ],
+  "originText": "anterior belly: digastric fossa of the mandible",
+  "insertionText": "body of the hyoid via a fibrous loop over an intermediate tendon",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1556": {
+  "name": "Right digastric",
+  "fma": "FMA46292",
+  "origin": [
+   "FJ3289"
+  ],
+  "insertion": [
+   "FJ2772",
+   "FJ3201"
+  ],
+  "originText": "anterior belly: digastric fossa of the mandible",
+  "insertionText": "body of the hyoid via a fibrous loop over an intermediate tendon",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1557": {
+  "name": "Inferior oblique part of left longus colli",
+  "fma": "FMA46288",
+  "origin": [
+   "FJ3158",
+   "FJ3160",
+   "FJ3163"
+  ],
+  "insertion": [
+   "FJ3167",
+   "FJ3170"
+  ],
+  "originText": "Front of the bodies of the first two or three thoracic vertebrae",
+  "insertionText": "Anterior tubercles of the transverse processes of C5 and C6",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html",
+   "https://en.wikipedia.org/wiki/Longus_colli_muscle"
+  ]
+ },
+ "FJ1558": {
+  "name": "Left platysma",
+  "fma": "FMA45740",
+  "origin": [],
+  "insertion": [
+   "FJ3289"
+  ],
+  "originText": "fascia overlying the pectoralis major and deltoid muscles",
+  "insertionText": "inferior border of the mandible and skin of lower face",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1559": {
+  "name": "Left geniohyoid",
+  "fma": "FMA46327",
+  "origin": [
+   "FJ3289"
+  ],
+  "insertion": [
+   "FJ2772",
+   "FJ3201"
+  ],
+  "originText": "mental spines of the mandible",
+  "insertionText": "body of the hyoid bone",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1560": {
+  "name": "Left digastric",
+  "fma": "FMA46293",
+  "origin": [
+   "FJ3289",
+   "FJ3281"
+  ],
+  "insertion": [
+   "FJ2772",
+   "FJ3201"
+  ],
+  "originText": "anterior belly: digastric fossa of the mandible; posterior belly: mastoid notch of the temporal bone",
+  "insertionText": "body of the hyoid via a fibrous loop over an intermediate tendon",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1561": {
+  "name": "Left longus capitis",
+  "fma": "FMA46310",
+  "origin": [
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170"
+  ],
+  "insertion": [
+   "FJ3309"
+  ],
+  "originText": "anterior tubercles of vertebrae C3-6",
+  "insertionText": "basilar portion of the occipital bone",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1562": {
+  "name": "Left mylohyoid",
+  "fma": "FMA46322",
+  "origin": [
+   "FJ3289"
+  ],
+  "insertion": [
+   "FJ2772",
+   "FJ3201"
+  ],
+  "originText": "mylohyoid line of mandible",
+  "insertionText": "midline raphe and body of the hyoid bone",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1563": {
+  "name": "Left obliquus capitis inferior",
+  "fma": "FMA32537",
+  "origin": [
+   "FJ3177"
+  ],
+  "insertion": [
+   "FJ3176"
+  ],
+  "originText": "spinous process of the axis",
+  "insertionText": "transverse process of atlas",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html"
+  ]
+ },
+ "FJ1564": {
+  "name": "Left obliquus capitis superior",
+  "fma": "FMA32535",
+  "origin": [
+   "FJ3176"
+  ],
+  "insertion": [
+   "FJ3309"
+  ],
+  "originText": "transverse process of atlas",
+  "insertionText": "occipital bone above inferior nuchal line",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html"
+  ]
+ },
+ "FJ1565": {
+  "name": "Left omohyoid",
+  "fma": "FMA13349",
+  "origin": [
+   "FJ3279"
+  ],
+  "insertion": [
+   "FJ2772",
+   "FJ3201"
+  ],
+  "originText": "inferior belly: upper border of the scapula medial to the scapular notch",
+  "insertionText": "superior belly: lower border of the hyoid bone lateral to the sternohyoid insertion (via intermediate tendon)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1566": {
+  "name": "Left rectus capitis anterior",
+  "fma": "FMA46314",
+  "origin": [
+   "FJ3176"
+  ],
+  "insertion": [
+   "FJ3309"
+  ],
+  "originText": "lateral mass of atlas",
+  "insertionText": "basilar portion of occipital bone",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1567": {
+  "name": "Left rectus capitis posterior major",
+  "fma": "FMA32531",
+  "origin": [
+   "FJ3177"
+  ],
+  "insertion": [
+   "FJ3309"
+  ],
+  "originText": "spinous process of axis",
+  "insertionText": "inferior nuchal line",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html"
+  ]
+ },
+ "FJ1568": {
+  "name": "Left rectus capitis posterior minor",
+  "fma": "FMA32533",
+  "origin": [
+   "FJ3176"
+  ],
+  "insertion": [
+   "FJ3309"
+  ],
+  "originText": "posterior tubercle of atlas",
+  "insertionText": "inferior nuchal line medially",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html"
+  ]
+ },
+ "FJ1569": {
+  "name": "Left rectus capitis lateralis",
+  "fma": "FMA46318",
+  "origin": [
+   "FJ3176"
+  ],
+  "insertion": [
+   "FJ3309"
+  ],
+  "originText": "transverse process of atlas",
+  "insertionText": "occipital bone anterolateral to foramen magnum",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1570": {
+  "name": "Left scalenus anterior",
+  "fma": "FMA13393",
+  "origin": [
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170"
+  ],
+  "insertion": [
+   "FJ3228"
+  ],
+  "originText": "anterior tubercles of the transverse processes of vertebrae C3-C6",
+  "insertionText": "scalene tubercle of the first rib (FMA: Left scalene tubercle)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1571": {
+  "name": "Left scalenus medius",
+  "fma": "FMA13391",
+  "origin": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172"
+  ],
+  "insertion": [
+   "FJ3228"
+  ],
+  "originText": "posterior tubercles of the transverse processes of vertebrae C2-C7 (FMA: Transverse process of fifth cervical vertebra; Transverse process of third cervical vertebra; Transverse process of sixth cervical vertebra; Transverse process of seventh cervical vertebra; Transverse process of axis; Transverse process of fourth cervical vertebra)",
+  "insertionText": "upper surface of the first rib behind the subclavian artery (FMA: Superior surface of first rib)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1572": {
+  "name": "Left scalenus posterior",
+  "fma": "FMA13389",
+  "origin": [
+   "FJ3167",
+   "FJ3170",
+   "FJ3172",
+   "FJ3164"
+  ],
+  "insertion": [
+   "FJ3229"
+  ],
+  "originText": "posterior tubercles of the transverse processes of vertebrae C5-C7 (FMA: Posterior tubercle of transverse process of sixth cervical vertebra; Posterior tubercle of transverse process of fourth cervical vertebra; Posterior tubercle of transverse process of fifth cervical vertebra)",
+  "insertionText": "lateral surface of the second rib (FMA: Second rib)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1573": {
+  "name": "Left sternocleidomastoid",
+  "fma": "FMA13409",
+  "origin": [
+   "FJ3290",
+   "FJ3237"
+  ],
+  "insertion": [
+   "FJ3281",
+   "FJ3309"
+  ],
+  "originText": "sternal head: anterior surface of the manubrium; clavicular head: medial 1/3rd of the clavicle",
+  "insertionText": "mastoid process and lateral 1/2 of the superior nuchal line",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1574": {
+  "name": "Left sternohyoid",
+  "fma": "FMA13347",
+  "origin": [
+   "FJ3290",
+   "FJ3237"
+  ],
+  "insertion": [
+   "FJ2772",
+   "FJ3201"
+  ],
+  "originText": "posterior surfaces of both the manubrium and sternal end of the clavicle",
+  "insertionText": "lower border of the hyoid bone, medial to the omohyoid m. insertion",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1575": {
+  "name": "Left sternothyroid",
+  "fma": "FMA13351",
+  "origin": [
+   "FJ3290"
+  ],
+  "insertion": [
+   "FJ2808"
+  ],
+  "originText": "posterior surface of the manubrium below the origin of the sternohyoid m.",
+  "insertionText": "oblique line of the thyroid cartilage",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1576": {
+  "name": "Left stylohyoid",
+  "fma": "FMA45827",
+  "origin": [
+   "FJ3281"
+  ],
+  "insertion": [
+   "FJ2772",
+   "FJ3201"
+  ],
+  "originText": "posterior side of the styloid process",
+  "insertionText": "splits around the intermediate tendon of the digastric m. to insert on the body of the hyoid bone",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1577": {
+  "name": "Left thyrohyoid",
+  "fma": "FMA13353",
+  "origin": [
+   "FJ2808"
+  ],
+  "insertion": [
+   "FJ2772",
+   "FJ3201"
+  ],
+  "originText": "oblique line of the thyroid cartilage",
+  "insertionText": "lower border of the hyoid bone",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1578": {
+  "name": "Left digastric",
+  "fma": "FMA46293",
+  "origin": [
+   "FJ3281"
+  ],
+  "insertion": [
+   "FJ2772",
+   "FJ3201"
+  ],
+  "originText": "posterior belly: mastoid notch of the temporal bone",
+  "insertionText": "body of the hyoid via a fibrous loop over an intermediate tendon",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1579": {
+  "name": "Right digastric",
+  "fma": "FMA46292",
+  "origin": [
+   "FJ3386"
+  ],
+  "insertion": [
+   "FJ2772",
+   "FJ3201"
+  ],
+  "originText": "posterior belly: mastoid notch of the temporal bone",
+  "insertionText": "body of the hyoid via a fibrous loop over an intermediate tendon",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1580": {
+  "name": "Right geniohyoid",
+  "fma": "FMA46326",
+  "origin": [
+   "FJ3289"
+  ],
+  "insertion": [
+   "FJ2772",
+   "FJ3201"
+  ],
+  "originText": "mental spines of the mandible",
+  "insertionText": "body of the hyoid bone",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1582": {
+  "name": "Right longus capitis",
+  "fma": "FMA46309",
+  "origin": [
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170"
+  ],
+  "insertion": [
+   "FJ3309"
+  ],
+  "originText": "anterior tubercles of vertebrae C3-6",
+  "insertionText": "basilar portion of the occipital bone",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1583": {
+  "name": "Right mylohyoid",
+  "fma": "FMA46321",
+  "origin": [
+   "FJ3289"
+  ],
+  "insertion": [
+   "FJ2772",
+   "FJ3201"
+  ],
+  "originText": "mylohyoid line of mandible",
+  "insertionText": "midline raphe and body of the hyoid bone",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1584": {
+  "name": "Right obliquus capitis inferior",
+  "fma": "FMA32536",
+  "origin": [
+   "FJ3177"
+  ],
+  "insertion": [
+   "FJ3176"
+  ],
+  "originText": "spinous process of the axis",
+  "insertionText": "transverse process of atlas",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html"
+  ]
+ },
+ "FJ1585": {
+  "name": "Right obliquus capitis superior",
+  "fma": "FMA32534",
+  "origin": [
+   "FJ3176"
+  ],
+  "insertion": [
+   "FJ3309"
+  ],
+  "originText": "transverse process of atlas",
+  "insertionText": "occipital bone above inferior nuchal line",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html"
+  ]
+ },
+ "FJ1586": {
+  "name": "Right omohyoid",
+  "fma": "FMA13348",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ2772",
+   "FJ3201"
+  ],
+  "originText": "inferior belly: upper border of the scapula medial to the scapular notch",
+  "insertionText": "superior belly: lower border of the hyoid bone lateral to the sternohyoid insertion (via intermediate tendon)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1587": {
+  "name": "Right platysma",
+  "fma": "FMA45739",
+  "origin": [],
+  "insertion": [
+   "FJ3289"
+  ],
+  "originText": "fascia overlying the pectoralis major and deltoid muscles",
+  "insertionText": "inferior border of the mandible and skin of lower face",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1588": {
+  "name": "Right rectus capitis anterior",
+  "fma": "FMA46313",
+  "origin": [
+   "FJ3176"
+  ],
+  "insertion": [
+   "FJ3309"
+  ],
+  "originText": "lateral mass of atlas",
+  "insertionText": "basilar portion of occipital bone",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1589": {
+  "name": "Right rectus capitis posterior major",
+  "fma": "FMA32530",
+  "origin": [
+   "FJ3177"
+  ],
+  "insertion": [
+   "FJ3309"
+  ],
+  "originText": "spinous process of axis",
+  "insertionText": "inferior nuchal line",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html"
+  ]
+ },
+ "FJ1590": {
+  "name": "Right rectus capitis posterior minor",
+  "fma": "FMA32532",
+  "origin": [
+   "FJ3176"
+  ],
+  "insertion": [
+   "FJ3309"
+  ],
+  "originText": "posterior tubercle of atlas",
+  "insertionText": "inferior nuchal line medially",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html"
+  ]
+ },
+ "FJ1591": {
+  "name": "Right rectus capitis lateralis",
+  "fma": "FMA46317",
+  "origin": [
+   "FJ3176"
+  ],
+  "insertion": [
+   "FJ3309"
+  ],
+  "originText": "transverse process of atlas",
+  "insertionText": "occipital bone anterolateral to foramen magnum",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1592": {
+  "name": "Right scalenus anterior",
+  "fma": "FMA13392",
+  "origin": [
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170"
+  ],
+  "insertion": [
+   "FJ3334"
+  ],
+  "originText": "anterior tubercles of the transverse processes of vertebrae C3-C6",
+  "insertionText": "scalene tubercle of the first rib (FMA: Right scalene tubercle)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1593": {
+  "name": "Right scalenus medius",
+  "fma": "FMA13390",
+  "origin": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172"
+  ],
+  "insertion": [
+   "FJ3334"
+  ],
+  "originText": "posterior tubercles of the transverse processes of vertebrae C2-C7 (FMA: Transverse process of fifth cervical vertebra; Transverse process of third cervical vertebra; Transverse process of sixth cervical vertebra; Transverse process of seventh cervical vertebra; Transverse process of axis; Transverse process of fourth cervical vertebra)",
+  "insertionText": "upper surface of the first rib behind the subclavian artery (FMA: Superior surface of first rib)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1594": {
+  "name": "Right scalenus posterior",
+  "fma": "FMA13388",
+  "origin": [
+   "FJ3167",
+   "FJ3170",
+   "FJ3172",
+   "FJ3164"
+  ],
+  "insertion": [
+   "FJ3336"
+  ],
+  "originText": "posterior tubercles of the transverse processes of vertebrae C5-C7 (FMA: Posterior tubercle of transverse process of sixth cervical vertebra; Posterior tubercle of transverse process of fourth cervical vertebra; Posterior tubercle of transverse process of fifth cervical vertebra)",
+  "insertionText": "lateral surface of the second rib (FMA: Second rib)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ1595": {
+  "name": "Right sternocleidomastoid",
+  "fma": "FMA13408",
+  "origin": [
+   "FJ3290",
+   "FJ3362"
+  ],
+  "insertion": [
+   "FJ3386",
+   "FJ3309"
+  ],
+  "originText": "sternal head: anterior surface of the manubrium; clavicular head: medial 1/3rd of the clavicle",
+  "insertionText": "mastoid process and lateral 1/2 of the superior nuchal line",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1596": {
+  "name": "Right sternohyoid",
+  "fma": "FMA13346",
+  "origin": [
+   "FJ3290",
+   "FJ3362"
+  ],
+  "insertion": [
+   "FJ2772",
+   "FJ3201"
+  ],
+  "originText": "posterior surfaces of both the manubrium and sternal end of the clavicle",
+  "insertionText": "lower border of the hyoid bone, medial to the omohyoid m. insertion",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1597": {
+  "name": "Right sternothyroid",
+  "fma": "FMA13350",
+  "origin": [
+   "FJ3290"
+  ],
+  "insertion": [
+   "FJ2808"
+  ],
+  "originText": "posterior surface of the manubrium below the origin of the sternohyoid m.",
+  "insertionText": "oblique line of the thyroid cartilage",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1598": {
+  "name": "Right stylohyoid",
+  "fma": "FMA45826",
+  "origin": [
+   "FJ3386"
+  ],
+  "insertion": [
+   "FJ2772",
+   "FJ3201"
+  ],
+  "originText": "posterior side of the styloid process",
+  "insertionText": "splits around the intermediate tendon of the digastric m. to insert on the body of the hyoid bone",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1599": {
+  "name": "Right thyrohyoid",
+  "fma": "FMA13352",
+  "origin": [
+   "FJ2808"
+  ],
+  "insertion": [
+   "FJ2772",
+   "FJ3201"
+  ],
+  "originText": "oblique line of the thyroid cartilage",
+  "insertionText": "lower border of the hyoid bone",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1600": {
+  "name": "Superior oblique part of left longus colli",
+  "fma": "FMA46284",
+  "origin": [
+   "FJ3161",
+   "FJ3164",
+   "FJ3167"
+  ],
+  "insertion": [
+   "FJ3176"
+  ],
+  "originText": "Anterior tubercles of the transverse processes of C3–C5",
+  "insertionText": "Tubercle on the anterior arch of the atlas",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html",
+   "https://en.wikipedia.org/wiki/Longus_colli_muscle"
+  ]
+ },
+ "FJ1601": {
+  "name": "Vertical intermediate part of left longus colli",
+  "fma": "FMA46286",
+  "origin": [
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172"
+  ],
+  "insertion": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164"
+  ],
+  "originText": "Front of the bodies of T1–T3 and C5–C7",
+  "insertionText": "Front of the bodies of C2–C4",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html",
+   "https://en.wikipedia.org/wiki/Longus_colli_muscle"
+  ]
+ },
+ "FJ2542": {
+  "name": "Left coccygeus",
+  "fma": "FMA46444",
+  "origin": [
+   "FJ3288"
+  ],
+  "insertion": [
+   "FJ3393"
+  ],
+  "originText": "Ischial spine",
+  "insertionText": "Side of the coccyx and lower sacrum",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_pelvis_perineum.html",
+   "https://en.wikipedia.org/wiki/Coccygeus_muscle"
+  ]
+ },
+ "FJ2543": {
+  "name": "External anal sphincter",
+  "fma": null,
+  "origin": [],
+  "insertion": [],
+  "originText": "Perineal body (central tendinous point of the perineum)",
+  "insertionText": "Encircles the anal canal; superficial fibers attach to the coccyx (anococcygeal body)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_pelvis_perineum.html"
+  ]
+ },
+ "FJ2544": {
+  "name": "Left iliococcygeus",
+  "fma": "FMA45859",
+  "origin": [
+   "FJ3288"
+  ],
+  "insertion": [],
+  "originText": "Arcus tendineus levator ani and the ischial spine",
+  "insertionText": "Anococcygeal raphe and the coccyx",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_pelvis_perineum.html"
+  ]
+ },
+ "FJ2545": {
+  "name": "Left pubococcygeus",
+  "fma": "FMA45855",
+  "origin": [
+   "FJ3288"
+  ],
+  "insertion": [],
+  "originText": "Posterior aspect of the superior pubic ramus",
+  "insertionText": "Coccyx",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_pelvis_perineum.html"
+  ]
+ },
+ "FJ2546": {
+  "name": "Left puborectalis",
+  "fma": "FMA45857",
+  "origin": [
+   "FJ3288"
+  ],
+  "insertion": [],
+  "originText": "Posterior aspect of the body of the pubis",
+  "insertionText": "Unites with contralateral puborectalis posterior to the rectum",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_pelvis_perineum.html"
+  ]
+ },
+ "FJ2547": {
+  "name": "Right coccygeus",
+  "fma": "FMA46443",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3393"
+  ],
+  "originText": "Ischial spine",
+  "insertionText": "Side of the coccyx and lower sacrum",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_pelvis_perineum.html",
+   "https://en.wikipedia.org/wiki/Coccygeus_muscle"
+  ]
+ },
+ "FJ2548": {
+  "name": "External anal sphincter",
+  "fma": null,
+  "origin": [],
+  "insertion": [],
+  "originText": "Perineal body (central tendinous point of the perineum)",
+  "insertionText": "Encircles the anal canal; superficial fibers attach to the coccyx (anococcygeal body)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_pelvis_perineum.html"
+  ]
+ },
+ "FJ2549": {
+  "name": "Right iliococcygeus",
+  "fma": "FMA45858",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [],
+  "originText": "Arcus tendineus levator ani and the ischial spine",
+  "insertionText": "Anococcygeal raphe and the coccyx",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_pelvis_perineum.html"
+  ]
+ },
+ "FJ2550": {
+  "name": "Right pubococcygeus",
+  "fma": "FMA45854",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [],
+  "originText": "Posterior aspect of the superior pubic ramus",
+  "insertionText": "Coccyx",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_pelvis_perineum.html"
+  ]
+ },
+ "FJ2551": {
+  "name": "Right puborectalis",
+  "fma": "FMA45856",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [],
+  "originText": "Posterior aspect of the body of the pubis",
+  "insertionText": "Unites with contralateral puborectalis posterior to the rectum",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_pelvis_perineum.html"
+  ]
+ },
+ "FJ2738": {
+  "name": "Left genioglossus",
+  "fma": "FMA46702",
+  "origin": [
+   "FJ3289"
+  ],
+  "insertion": [],
+  "originText": "mental spine on the inner aspect of the mental symphysis",
+  "insertionText": "fans out to insert into the tongue from the tip to the base",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2739": {
+  "name": "Left hyoglossus",
+  "fma": "FMA46704",
+  "origin": [
+   "FJ2772",
+   "FJ3201"
+  ],
+  "insertion": [],
+  "originText": "upper border of the greater horn of the hyoid and body of the hyoid bone (FMA: Greater horn of hyoid bone; Body of hyoid bone)",
+  "insertionText": "spreads out into the intrinsic muscles of the tongue (FMA: Lateral part of tongue)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ2741": {
+  "name": "Left levator veli palatini",
+  "fma": "FMA46729",
+  "origin": [
+   "FJ3281"
+  ],
+  "insertion": [],
+  "originText": "apex of the petrous part of the temporal bone and the medial surface of the auditory tube cartilage",
+  "insertionText": "muscles and fascia of the soft palate; palatine aponeurosis",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2748": {
+  "name": "Left tensor veli palatini",
+  "fma": "FMA46732",
+  "origin": [
+   "FJ3394"
+  ],
+  "insertion": [],
+  "originText": "scaphoid fossa, lateral wall of the auditory tube cartilage",
+  "insertionText": "palatine aponeurosis",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2750": {
+  "name": "Right genioglossus",
+  "fma": "FMA46698",
+  "origin": [
+   "FJ3289"
+  ],
+  "insertion": [],
+  "originText": "mental spine on the inner aspect of the mental symphysis",
+  "insertionText": "fans out to insert into the tongue from the tip to the base",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2751": {
+  "name": "Right hyoglossus",
+  "fma": "FMA46703",
+  "origin": [
+   "FJ2772",
+   "FJ3201"
+  ],
+  "insertion": [],
+  "originText": "upper border of the greater horn of the hyoid and body of the hyoid bone (FMA: Greater horn of hyoid bone; Body of hyoid bone)",
+  "insertionText": "spreads out into the intrinsic muscles of the tongue (FMA: Lateral part of tongue)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html",
+   "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
+  ]
+ },
+ "FJ2753": {
+  "name": "Right levator veli palatini",
+  "fma": "FMA46728",
+  "origin": [
+   "FJ3386"
+  ],
+  "insertion": [],
+  "originText": "apex of the petrous part of the temporal bone and the medial surface of the auditory tube cartilage",
+  "insertionText": "muscles and fascia of the soft palate; palatine aponeurosis",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2760": {
+  "name": "Right tensor veli palatini",
+  "fma": "FMA46731",
+  "origin": [
+   "FJ3394"
+  ],
+  "insertion": [],
+  "originText": "scaphoid fossa, lateral wall of the auditory tube cartilage",
+  "insertionText": "palatine aponeurosis",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2762": {
+  "name": "Uvular muscle",
+  "fma": "FMA46733",
+  "origin": [
+   "FJ3379"
+  ],
+  "insertion": [],
+  "originText": "posterior nasal spine (palatine bone)",
+  "insertionText": "mucosa of the uvula",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2774": {
+  "name": "Left aryepiglotticus",
+  "fma": "FMA46605",
+  "origin": [
+   "FJ2775"
+  ],
+  "insertion": [],
+  "originText": "apex (superior part) of the arytenoid cartilage",
+  "insertionText": "epiglottis",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2778": {
+  "name": "Left lateral crico-arytenoid",
+  "fma": "FMA46581",
+  "origin": [
+   "FJ2440",
+   "FJ2769"
+  ],
+  "insertion": [
+   "FJ2775"
+  ],
+  "originText": "arch of the cricoid cartilage",
+  "insertionText": "muscular process of the arytenoid cartilage",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2780": {
+  "name": "Left oblique arytenoid",
+  "fma": "FMA46585",
+  "origin": [
+   "FJ2775"
+  ],
+  "insertion": [
+   "FJ2792"
+  ],
+  "originText": "muscular process of the arytenoid cartilage",
+  "insertionText": "posterior surface of the contralateral arytenoid cartilage, near its apex",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2781": {
+  "name": "Oblique part of left cricothyroid",
+  "fma": "FMA46614",
+  "origin": [
+   "FJ2440",
+   "FJ2769"
+  ],
+  "insertion": [
+   "FJ2808"
+  ],
+  "originText": "arch of the cricoid cartilage",
+  "insertionText": "inferior border of the thyroid cartilage",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2782": {
+  "name": "Left posterior crico-arytenoid",
+  "fma": "FMA46578",
+  "origin": [
+   "FJ2440",
+   "FJ2769"
+  ],
+  "insertion": [
+   "FJ2775"
+  ],
+  "originText": "posterior surface of the lamina of the cricoid cartilage",
+  "insertionText": "muscular process of the arytenoid cartilage",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2783": {
+  "name": "Straight part of left cricothyroid",
+  "fma": "FMA46612",
+  "origin": [
+   "FJ2440",
+   "FJ2769"
+  ],
+  "insertion": [
+   "FJ2808"
+  ],
+  "originText": "arch of the cricoid cartilage",
+  "insertionText": "inferior border of the thyroid cartilage",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2784": {
+  "name": "Left thyro-arytenoid",
+  "fma": "FMA46590",
+  "origin": [
+   "FJ2808"
+  ],
+  "insertion": [
+   "FJ2775"
+  ],
+  "originText": "inner surface of the thyroid cartilage anteriorly",
+  "insertionText": "lateral border of the arytenoid cartilage",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2785": {
+  "name": "Left thyro-arytenoid",
+  "fma": "FMA46590",
+  "origin": [
+   "FJ2808"
+  ],
+  "insertion": [
+   "FJ2775"
+  ],
+  "originText": "inner surface of the thyroid cartilage anteriorly",
+  "insertionText": "lateral border of the arytenoid cartilage (second mesh of same FMA concept, superior part)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2788": {
+  "name": "Left vocalis",
+  "fma": "FMA46593",
+  "origin": [
+   "FJ2808",
+   "FJ2775"
+  ],
+  "insertion": [],
+  "originText": "surface of the thyroid cartilage, vocal process of the arytenoid cartilage",
+  "insertionText": "vocal ligament",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2791": {
+  "name": "Right aryepiglotticus",
+  "fma": "FMA46604",
+  "origin": [
+   "FJ2792"
+  ],
+  "insertion": [],
+  "originText": "apex (superior part) of the arytenoid cartilage",
+  "insertionText": "epiglottis",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2796": {
+  "name": "Right lateral crico-arytenoid",
+  "fma": "FMA46580",
+  "origin": [
+   "FJ2440",
+   "FJ2769"
+  ],
+  "insertion": [
+   "FJ2792"
+  ],
+  "originText": "arch of the cricoid cartilage",
+  "insertionText": "muscular process of the arytenoid cartilage",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2798": {
+  "name": "Right oblique arytenoid",
+  "fma": "FMA46584",
+  "origin": [
+   "FJ2792"
+  ],
+  "insertion": [
+   "FJ2775"
+  ],
+  "originText": "muscular process of the arytenoid cartilage",
+  "insertionText": "posterior surface of the contralateral arytenoid cartilage, near its apex",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2799": {
+  "name": "Oblique part of right cricothyroid",
+  "fma": "FMA46613",
+  "origin": [
+   "FJ2440",
+   "FJ2769"
+  ],
+  "insertion": [
+   "FJ2808"
+  ],
+  "originText": "arch of the cricoid cartilage",
+  "insertionText": "inferior border of the thyroid cartilage",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2800": {
+  "name": "Right posterior crico-arytenoid",
+  "fma": "FMA46577",
+  "origin": [
+   "FJ2440",
+   "FJ2769"
+  ],
+  "insertion": [
+   "FJ2792"
+  ],
+  "originText": "posterior surface of the lamina of the cricoid cartilage",
+  "insertionText": "muscular process of the arytenoid cartilage",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2801": {
+  "name": "Straight part of right cricothyroid",
+  "fma": "FMA46611",
+  "origin": [
+   "FJ2440",
+   "FJ2769"
+  ],
+  "insertion": [
+   "FJ2808"
+  ],
+  "originText": "arch of the cricoid cartilage",
+  "insertionText": "inferior border of the thyroid cartilage",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2802": {
+  "name": "Right thyro-arytenoid",
+  "fma": "FMA46589",
+  "origin": [
+   "FJ2808"
+  ],
+  "insertion": [
+   "FJ2792"
+  ],
+  "originText": "inner surface of the thyroid cartilage anteriorly",
+  "insertionText": "lateral border of the arytenoid cartilage",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2803": {
+  "name": "Right thyro-arytenoid",
+  "fma": "FMA46589",
+  "origin": [
+   "FJ2808"
+  ],
+  "insertion": [
+   "FJ2792"
+  ],
+  "originText": "inner surface of the thyroid cartilage anteriorly",
+  "insertionText": "lateral border of the arytenoid cartilage (second mesh of same FMA concept, superior part)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2806": {
+  "name": "Right vocalis",
+  "fma": "FMA46592",
+  "origin": [
+   "FJ2808",
+   "FJ2792"
+  ],
+  "insertion": [],
+  "originText": "surface of the thyroid cartilage, vocal process of the arytenoid cartilage",
+  "insertionText": "vocal ligament",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2809": {
+  "name": "Transverse arytenoid",
+  "fma": "FMA46582",
+  "origin": [
+   "FJ2792",
+   "FJ2775"
+  ],
+  "insertion": [
+   "FJ2792",
+   "FJ2775"
+  ],
+  "originText": "posterior surface of the arytenoid cartilage",
+  "insertionText": "posterior surface of the contralateral arytenoid cartilage",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ3131": {
+  "name": "Diaphragm",
+  "fma": "FMA13295",
+  "origin": [
+   "FJ3153",
+   "FJ3346",
+   "FJ3347",
+   "FJ3348",
+   "FJ3330",
+   "FJ3331",
+   "FJ3332",
+   "FJ3234",
+   "FJ3235",
+   "FJ3236",
+   "FJ3225",
+   "FJ3226",
+   "FJ3227",
+   "FJ3345",
+   "FJ3255",
+   "FJ3157",
+   "FJ3159",
+   "FJ3162"
+  ],
+  "insertion": [],
+  "originText": "Xiphoid process, costal margin (ribs/cartilages 7-12), arcuate ligaments, bodies of L1-L3",
+  "insertionText": "Central tendon of the diaphragm",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_thorax.html",
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_abdomen.html",
+   "https://en.wikipedia.org/wiki/Thoracic_diaphragm"
+  ]
+ }
+}

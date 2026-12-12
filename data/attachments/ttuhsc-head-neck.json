@@ -1,0 +1,709 @@
+{
+ "FJ1345": {
+  "name": "Right inferior oblique",
+  "fma": "FMA49050",
+  "origin": [
+   "FJ3375"
+  ],
+  "insertion": [],
+  "originText": "floor of the orbit lateral to the lacrimal groove (orbital surface of maxilla)",
+  "insertionText": "sclera on the inferior surface of the eyeball",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1346": {
+  "name": "Right inferior rectus",
+  "fma": "FMA49046",
+  "origin": [
+   "FJ3394"
+  ],
+  "insertion": [],
+  "originText": "common tendinous ring at the apex of the orbit (tendinous ring attached to sphenoid around optic canal)",
+  "insertionText": "sclera on the inferior surface of the eyeball",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1355": {
+  "name": "Right lateral rectus",
+  "fma": "FMA49054",
+  "origin": [
+   "FJ3394"
+  ],
+  "insertion": [],
+  "originText": "common tendinous ring at the apex of the orbit (tendinous ring attached to sphenoid around optic canal)",
+  "insertionText": "sclera on the lateral surface of the eyeball",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1357": {
+  "name": "Right levator palpebrae superioris",
+  "fma": "FMA49048",
+  "origin": [
+   "FJ3394"
+  ],
+  "insertion": [],
+  "originText": "apex of the orbit above the optic canal (lesser wing of sphenoid)",
+  "insertionText": "skin and fascia of upper eyelid and the superior tarsal plate",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1359": {
+  "name": "Right medial rectus",
+  "fma": "FMA49056",
+  "origin": [
+   "FJ3394"
+  ],
+  "insertion": [],
+  "originText": "common tendinous ring at the apex of the orbit (tendinous ring attached to sphenoid around optic canal)",
+  "insertionText": "sclera on the medial surface of the eyeball",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1373": {
+  "name": "Right superior oblique",
+  "fma": "FMA49052",
+  "origin": [
+   "FJ3394"
+  ],
+  "insertion": [],
+  "originText": "apex of the orbit above the optic canal (body of sphenoid)",
+  "insertionText": "sclera on the posterior superior surface of the eyeball",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1374": {
+  "name": "Right superior rectus",
+  "fma": "FMA49044",
+  "origin": [
+   "FJ3394"
+  ],
+  "insertion": [],
+  "originText": "common tendinous ring at the apex of the orbit (tendinous ring attached to sphenoid around optic canal)",
+  "insertionText": "sclera on the superior surface of the eyeball",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1556": {
+  "name": "Right digastric",
+  "fma": "FMA46292",
+  "origin": [
+   "FJ3289"
+  ],
+  "insertion": [
+   "FJ2772",
+   "FJ3201"
+  ],
+  "originText": "anterior belly: digastric fossa of the mandible",
+  "insertionText": "body of the hyoid via a fibrous loop over an intermediate tendon",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1579": {
+  "name": "Right digastric",
+  "fma": "FMA46292",
+  "origin": [
+   "FJ3386"
+  ],
+  "insertion": [
+   "FJ2772",
+   "FJ3201"
+  ],
+  "originText": "posterior belly: mastoid notch of the temporal bone",
+  "insertionText": "body of the hyoid via a fibrous loop over an intermediate tendon",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1580": {
+  "name": "Right geniohyoid",
+  "fma": "FMA46326",
+  "origin": [
+   "FJ3289"
+  ],
+  "insertion": [
+   "FJ2772",
+   "FJ3201"
+  ],
+  "originText": "mental spines of the mandible",
+  "insertionText": "body of the hyoid bone",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1582": {
+  "name": "Right longus capitis",
+  "fma": "FMA46309",
+  "origin": [
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170"
+  ],
+  "insertion": [
+   "FJ3309"
+  ],
+  "originText": "anterior tubercles of vertebrae C3-6",
+  "insertionText": "basilar portion of the occipital bone",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1583": {
+  "name": "Right mylohyoid",
+  "fma": "FMA46321",
+  "origin": [
+   "FJ3289"
+  ],
+  "insertion": [
+   "FJ2772",
+   "FJ3201"
+  ],
+  "originText": "mylohyoid line of mandible",
+  "insertionText": "midline raphe and body of the hyoid bone",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1584": {
+  "name": "Right obliquus capitis inferior",
+  "fma": "FMA32536",
+  "origin": [
+   "FJ3177"
+  ],
+  "insertion": [
+   "FJ3176"
+  ],
+  "originText": "spinous process of the axis",
+  "insertionText": "transverse process of atlas",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html"
+  ]
+ },
+ "FJ1585": {
+  "name": "Right obliquus capitis superior",
+  "fma": "FMA32534",
+  "origin": [
+   "FJ3176"
+  ],
+  "insertion": [
+   "FJ3309"
+  ],
+  "originText": "transverse process of atlas",
+  "insertionText": "occipital bone above inferior nuchal line",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html"
+  ]
+ },
+ "FJ1586": {
+  "name": "Right omohyoid",
+  "fma": "FMA13348",
+  "origin": [
+   "FJ3384"
+  ],
+  "insertion": [
+   "FJ2772",
+   "FJ3201"
+  ],
+  "originText": "inferior belly: upper border of the scapula medial to the scapular notch",
+  "insertionText": "superior belly: lower border of the hyoid bone lateral to the sternohyoid insertion (via intermediate tendon)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1587": {
+  "name": "Right platysma",
+  "fma": "FMA45739",
+  "origin": [],
+  "insertion": [
+   "FJ3289"
+  ],
+  "originText": "fascia overlying the pectoralis major and deltoid muscles",
+  "insertionText": "inferior border of the mandible and skin of lower face",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1588": {
+  "name": "Right rectus capitis anterior",
+  "fma": "FMA46313",
+  "origin": [
+   "FJ3176"
+  ],
+  "insertion": [
+   "FJ3309"
+  ],
+  "originText": "lateral mass of atlas",
+  "insertionText": "basilar portion of occipital bone",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1589": {
+  "name": "Right rectus capitis posterior major",
+  "fma": "FMA32530",
+  "origin": [
+   "FJ3177"
+  ],
+  "insertion": [
+   "FJ3309"
+  ],
+  "originText": "spinous process of axis",
+  "insertionText": "inferior nuchal line",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html"
+  ]
+ },
+ "FJ1590": {
+  "name": "Right rectus capitis posterior minor",
+  "fma": "FMA32532",
+  "origin": [
+   "FJ3176"
+  ],
+  "insertion": [
+   "FJ3309"
+  ],
+  "originText": "posterior tubercle of atlas",
+  "insertionText": "inferior nuchal line medially",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html"
+  ]
+ },
+ "FJ1591": {
+  "name": "Right rectus capitis lateralis",
+  "fma": "FMA46317",
+  "origin": [
+   "FJ3176"
+  ],
+  "insertion": [
+   "FJ3309"
+  ],
+  "originText": "transverse process of atlas",
+  "insertionText": "occipital bone anterolateral to foramen magnum",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1592": {
+  "name": "Right scalenus anterior",
+  "fma": "FMA13392",
+  "origin": [
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170"
+  ],
+  "insertion": [
+   "FJ3334"
+  ],
+  "originText": "anterior tubercles of the transverse processes of vertebrae C3-C6",
+  "insertionText": "scalene tubercle of the first rib",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1593": {
+  "name": "Right scalenus medius",
+  "fma": "FMA13390",
+  "origin": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172"
+  ],
+  "insertion": [
+   "FJ3334"
+  ],
+  "originText": "posterior tubercles of the transverse processes of vertebrae C2-C7",
+  "insertionText": "upper surface of the first rib behind the subclavian artery",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1594": {
+  "name": "Right scalenus posterior",
+  "fma": "FMA13388",
+  "origin": [
+   "FJ3167",
+   "FJ3170",
+   "FJ3172"
+  ],
+  "insertion": [
+   "FJ3336"
+  ],
+  "originText": "posterior tubercles of the transverse processes of vertebrae C5-C7",
+  "insertionText": "lateral surface of the second rib",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1595": {
+  "name": "Right sternocleidomastoid",
+  "fma": "FMA13408",
+  "origin": [
+   "FJ3290",
+   "FJ3362"
+  ],
+  "insertion": [
+   "FJ3386",
+   "FJ3309"
+  ],
+  "originText": "sternal head: anterior surface of the manubrium; clavicular head: medial 1/3rd of the clavicle",
+  "insertionText": "mastoid process and lateral 1/2 of the superior nuchal line",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1596": {
+  "name": "Right sternohyoid",
+  "fma": "FMA13346",
+  "origin": [
+   "FJ3290",
+   "FJ3362"
+  ],
+  "insertion": [
+   "FJ2772",
+   "FJ3201"
+  ],
+  "originText": "posterior surfaces of both the manubrium and sternal end of the clavicle",
+  "insertionText": "lower border of the hyoid bone, medial to the omohyoid m. insertion",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1597": {
+  "name": "Right sternothyroid",
+  "fma": "FMA13350",
+  "origin": [
+   "FJ3290"
+  ],
+  "insertion": [
+   "FJ2808"
+  ],
+  "originText": "posterior surface of the manubrium below the origin of the sternohyoid m.",
+  "insertionText": "oblique line of the thyroid cartilage",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1598": {
+  "name": "Right stylohyoid",
+  "fma": "FMA45826",
+  "origin": [
+   "FJ3386"
+  ],
+  "insertion": [
+   "FJ2772",
+   "FJ3201"
+  ],
+  "originText": "posterior side of the styloid process",
+  "insertionText": "splits around the intermediate tendon of the digastric m. to insert on the body of the hyoid bone",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1599": {
+  "name": "Right thyrohyoid",
+  "fma": "FMA13352",
+  "origin": [
+   "FJ2808"
+  ],
+  "insertion": [
+   "FJ2772",
+   "FJ3201"
+  ],
+  "originText": "oblique line of the thyroid cartilage",
+  "insertionText": "lower border of the hyoid bone",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2750": {
+  "name": "Right genioglossus",
+  "fma": "FMA46698",
+  "origin": [
+   "FJ3289"
+  ],
+  "insertion": [],
+  "originText": "mental spine on the inner aspect of the mental symphysis",
+  "insertionText": "fans out to insert into the tongue from the tip to the base",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2751": {
+  "name": "Right hyoglossus",
+  "fma": "FMA46703",
+  "origin": [
+   "FJ2772",
+   "FJ3201"
+  ],
+  "insertion": [],
+  "originText": "upper border of the greater horn of the hyoid and body of the hyoid bone",
+  "insertionText": "spreads out into the intrinsic muscles of the tongue",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2753": {
+  "name": "Right levator veli palatini",
+  "fma": "FMA46728",
+  "origin": [
+   "FJ3386"
+  ],
+  "insertion": [],
+  "originText": "apex of the petrous part of the temporal bone and the medial surface of the auditory tube cartilage",
+  "insertionText": "muscles and fascia of the soft palate; palatine aponeurosis",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2760": {
+  "name": "Right tensor veli palatini",
+  "fma": "FMA46731",
+  "origin": [
+   "FJ3394"
+  ],
+  "insertion": [],
+  "originText": "scaphoid fossa, lateral wall of the auditory tube cartilage",
+  "insertionText": "palatine aponeurosis",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2762": {
+  "name": "Uvular muscle",
+  "fma": "FMA46733",
+  "origin": [
+   "FJ3379"
+  ],
+  "insertion": [],
+  "originText": "posterior nasal spine (palatine bone)",
+  "insertionText": "mucosa of the uvula",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2791": {
+  "name": "Right aryepiglotticus",
+  "fma": "FMA46604",
+  "origin": [
+   "FJ2792"
+  ],
+  "insertion": [],
+  "originText": "apex (superior part) of the arytenoid cartilage",
+  "insertionText": "epiglottis",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2796": {
+  "name": "Right lateral crico-arytenoid",
+  "fma": "FMA46580",
+  "origin": [
+   "FJ2440",
+   "FJ2769"
+  ],
+  "insertion": [
+   "FJ2792"
+  ],
+  "originText": "arch of the cricoid cartilage",
+  "insertionText": "muscular process of the arytenoid cartilage",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2798": {
+  "name": "Right oblique arytenoid",
+  "fma": "FMA46584",
+  "origin": [
+   "FJ2792"
+  ],
+  "insertion": [
+   "FJ2775"
+  ],
+  "originText": "muscular process of the arytenoid cartilage",
+  "insertionText": "posterior surface of the contralateral arytenoid cartilage, near its apex",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2799": {
+  "name": "Oblique part of right cricothyroid",
+  "fma": "FMA46613",
+  "origin": [
+   "FJ2440",
+   "FJ2769"
+  ],
+  "insertion": [
+   "FJ2808"
+  ],
+  "originText": "arch of the cricoid cartilage",
+  "insertionText": "inferior border of the thyroid cartilage",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2800": {
+  "name": "Right posterior crico-arytenoid",
+  "fma": "FMA46577",
+  "origin": [
+   "FJ2440",
+   "FJ2769"
+  ],
+  "insertion": [
+   "FJ2792"
+  ],
+  "originText": "posterior surface of the lamina of the cricoid cartilage",
+  "insertionText": "muscular process of the arytenoid cartilage",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2801": {
+  "name": "Straight part of right cricothyroid",
+  "fma": "FMA46611",
+  "origin": [
+   "FJ2440",
+   "FJ2769"
+  ],
+  "insertion": [
+   "FJ2808"
+  ],
+  "originText": "arch of the cricoid cartilage",
+  "insertionText": "inferior border of the thyroid cartilage",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2802": {
+  "name": "Right thyro-arytenoid",
+  "fma": "FMA46589",
+  "origin": [
+   "FJ2808"
+  ],
+  "insertion": [
+   "FJ2792"
+  ],
+  "originText": "inner surface of the thyroid cartilage anteriorly",
+  "insertionText": "lateral border of the arytenoid cartilage",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2803": {
+  "name": "Right thyro-arytenoid",
+  "fma": "FMA46589",
+  "origin": [
+   "FJ2808"
+  ],
+  "insertion": [
+   "FJ2792"
+  ],
+  "originText": "inner surface of the thyroid cartilage anteriorly",
+  "insertionText": "lateral border of the arytenoid cartilage (second mesh of same FMA concept, superior part)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2806": {
+  "name": "Right vocalis",
+  "fma": "FMA46592",
+  "origin": [
+   "FJ2808",
+   "FJ2792"
+  ],
+  "insertion": [],
+  "originText": "surface of the thyroid cartilage, vocal process of the arytenoid cartilage",
+  "insertionText": "vocal ligament",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ2809": {
+  "name": "Transverse arytenoid",
+  "fma": "FMA46582",
+  "origin": [
+   "FJ2792",
+   "FJ2775"
+  ],
+  "insertion": [
+   "FJ2792",
+   "FJ2775"
+  ],
+  "originText": "posterior surface of the arytenoid cartilage",
+  "insertionText": "posterior surface of the contralateral arytenoid cartilage",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+  ]
+ },
+ "FJ1600": {
+  "name": "Superior oblique part of left longus colli",
+  "fma": "FMA46284",
+  "origin": [
+   "FJ3161",
+   "FJ3164",
+   "FJ3167"
+  ],
+  "insertion": [
+   "FJ3176"
+  ],
+  "originText": "Anterior tubercles of the transverse processes of C3–C5",
+  "insertionText": "Tubercle on the anterior arch of the atlas",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html",
+   "https://en.wikipedia.org/wiki/Longus_colli_muscle"
+  ]
+ },
+ "FJ1557": {
+  "name": "Inferior oblique part of left longus colli",
+  "fma": "FMA46288",
+  "origin": [
+   "FJ3158",
+   "FJ3160",
+   "FJ3163"
+  ],
+  "insertion": [
+   "FJ3167",
+   "FJ3170"
+  ],
+  "originText": "Front of the bodies of the first two or three thoracic vertebrae",
+  "insertionText": "Anterior tubercles of the transverse processes of C5 and C6",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html",
+   "https://en.wikipedia.org/wiki/Longus_colli_muscle"
+  ]
+ },
+ "FJ1601": {
+  "name": "Vertical intermediate part of left longus colli",
+  "fma": "FMA46286",
+  "origin": [
+   "FJ3158",
+   "FJ3160",
+   "FJ3163",
+   "FJ3167",
+   "FJ3170",
+   "FJ3172"
+  ],
+  "insertion": [
+   "FJ3177",
+   "FJ3161",
+   "FJ3164"
+  ],
+  "originText": "Front of the bodies of T1–T3 and C5–C7",
+  "insertionText": "Front of the bodies of C2–C4",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html",
+   "https://en.wikipedia.org/wiki/Longus_colli_muscle"
+  ]
+ }
+}

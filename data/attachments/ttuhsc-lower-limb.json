@@ -1,0 +1,939 @@
+{
+ "FJ1383": {
+  "name": "First lumbrical of right foot",
+  "fma": "FMA37717",
+  "origin": [],
+  "insertion": [
+   "FJ3319"
+  ],
+  "originText": "Medial side of flexor digitorum longus tendon(s) (soft tissue only)",
+  "insertionText": "Medial side of extensor expansion / proximal phalanx of toe 2",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Lumbricals_of_the_foot"
+  ]
+ },
+ "FJ1384": {
+  "name": "First plantar interosseous of right foot",
+  "fma": "FMA37745",
+  "origin": [
+   "FJ3355"
+  ],
+  "insertion": [
+   "FJ3320"
+  ],
+  "originText": "Base and medial side of metatarsal 3",
+  "insertionText": "Medial side of base of proximal phalanx of toe 3; extensor expansion",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Plantar_interossei_muscles"
+  ]
+ },
+ "FJ1385": {
+  "name": "Second lumbrical of right foot",
+  "fma": "FMA37719",
+  "origin": [],
+  "insertion": [
+   "FJ3320"
+  ],
+  "originText": "Medial side of flexor digitorum longus tendon(s) (soft tissue only)",
+  "insertionText": "Medial side of extensor expansion / proximal phalanx of toe 3",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Lumbricals_of_the_foot"
+  ]
+ },
+ "FJ1386": {
+  "name": "Second plantar interosseous of right foot",
+  "fma": "FMA37743",
+  "origin": [
+   "FJ3357"
+  ],
+  "insertion": [
+   "FJ3321"
+  ],
+  "originText": "Base and medial side of metatarsal 4",
+  "insertionText": "Medial side of base of proximal phalanx of toe 4; extensor expansion",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Plantar_interossei_muscles"
+  ]
+ },
+ "FJ1387": {
+  "name": "Third lumbrical of right foot",
+  "fma": "FMA37485",
+  "origin": [],
+  "insertion": [
+   "FJ3321"
+  ],
+  "originText": "Medial side of flexor digitorum longus tendon(s) (soft tissue only)",
+  "insertionText": "Medial side of extensor expansion / proximal phalanx of toe 4",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Lumbricals_of_the_foot"
+  ]
+ },
+ "FJ1388": {
+  "name": "Third plantar interosseous of right foot",
+  "fma": "FMA37741",
+  "origin": [
+   "FJ3359"
+  ],
+  "insertion": [
+   "FJ3324"
+  ],
+  "originText": "Base and medial side of metatarsal 5",
+  "insertionText": "Medial side of base of proximal phalanx of toe 5; extensor expansion",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Plantar_interossei_muscles"
+  ]
+ },
+ "FJ1389": {
+  "name": "Fourth lumbrical of right foot",
+  "fma": "FMA37483",
+  "origin": [],
+  "insertion": [
+   "FJ3324"
+  ],
+  "originText": "Medial side of flexor digitorum longus tendon(s) (soft tissue only)",
+  "insertionText": "Medial side of extensor expansion / proximal phalanx of toe 5",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Lumbricals_of_the_foot"
+  ]
+ },
+ "FJ1390": {
+  "name": "Abductor digiti minimi of right foot",
+  "fma": "FMA37463",
+  "origin": [
+   "FJ3360"
+  ],
+  "insertion": [
+   "FJ3324"
+  ],
+  "originText": "Medial and lateral sides of calcaneal tuberosity",
+  "insertionText": "Lateral side of base of proximal phalanx of 5th toe",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1391": {
+  "name": "Flexor digiti minimi brevis of right foot",
+  "fma": "FMA37471",
+  "origin": [
+   "FJ3359"
+  ],
+  "insertion": [
+   "FJ3324"
+  ],
+  "originText": "Base of 5th metatarsal",
+  "insertionText": "Lateral side of base of proximal phalanx of 5th toe",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1393": {
+  "name": "Lateral head of right flexor hallucis brevis",
+  "fma": "FMA45973",
+  "origin": [
+   "FJ3364",
+   "FJ3373"
+  ],
+  "insertion": [
+   "FJ3310",
+   "FJ3376"
+  ],
+  "originText": "Cuboid and lateral cuneiform (shared origin of both heads; plantar ligaments)",
+  "insertionText": "Lateral side of base of proximal phalanx of great toe, via lateral sesamoid",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Flexor_hallucis_brevis_muscle"
+  ]
+ },
+ "FJ1394": {
+  "name": "Lateral head of right gastrocnemius",
+  "fma": "FMA45960",
+  "origin": [
+   "FJ3365"
+  ],
+  "insertion": [
+   "FJ3360"
+  ],
+  "originText": "Femur above the lateral femoral condyle",
+  "insertionText": "Posterior calcaneus via calcaneal (Achilles) tendon",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1395": {
+  "name": "Long head of right biceps femoris",
+  "fma": "FMA45888",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3366",
+   "FJ3387"
+  ],
+  "originText": "Ischial tuberosity",
+  "insertionText": "Head of fibula and lateral condyle of tibia",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1396": {
+  "name": "Medial head of right flexor hallucis brevis",
+  "fma": "FMA45971",
+  "origin": [
+   "FJ3364",
+   "FJ3373"
+  ],
+  "insertion": [
+   "FJ3310",
+   "FJ3372"
+  ],
+  "originText": "Cuboid and lateral cuneiform (shared origin of both heads; plantar ligaments)",
+  "insertionText": "Medial side of base of proximal phalanx of great toe, via medial sesamoid",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Flexor_hallucis_brevis_muscle"
+  ]
+ },
+ "FJ1397": {
+  "name": "Medial head of right gastrocnemius",
+  "fma": "FMA45957",
+  "origin": [
+   "FJ3365"
+  ],
+  "insertion": [
+   "FJ3360"
+  ],
+  "originText": "Femur above the medial femoral condyle",
+  "insertionText": "Posterior calcaneus via calcaneal (Achilles) tendon",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1398": {
+  "name": "Oblique head of right adductor hallucis",
+  "fma": "FMA46018",
+  "origin": [
+   "FJ3353",
+   "FJ3355",
+   "FJ3357"
+  ],
+  "insertion": [
+   "FJ3310",
+   "FJ3376"
+  ],
+  "originText": "Bases of metatarsals 2-4",
+  "insertionText": "Lateral side of base of proximal phalanx of great toe; lateral sesamoid",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Adductor_hallucis_muscle"
+  ]
+ },
+ "FJ1399": {
+  "name": "Opponens digiti minimi of right foot",
+  "fma": "FMA86034",
+  "origin": [
+   "FJ3359"
+  ],
+  "insertion": [
+   "FJ3359"
+  ],
+  "originText": "Base of 5th metatarsal; long plantar ligament; fibularis longus tendon sheath",
+  "insertionText": "Lateral border of 5th metatarsal",
+  "sources": [
+   "https://kenhub.com/en/library/anatomy/opponens-digiti-minimi-muscle-of-foot"
+  ]
+ },
+ "FJ1400": {
+  "name": "Right abductor hallucis",
+  "fma": "FMA37459",
+  "origin": [
+   "FJ3360"
+  ],
+  "insertion": [
+   "FJ3310",
+   "FJ3372"
+  ],
+  "originText": "Medial side of calcaneal tuberosity; plantar aponeurosis; flexor retinaculum",
+  "insertionText": "Medial side of base of proximal phalanx of great toe; medial sesamoid",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Abductor_hallucis_muscle"
+  ]
+ },
+ "FJ1401": {
+  "name": "Right adductor brevis",
+  "fma": "FMA22452",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "Inferior pubic ramus",
+  "insertionText": "Pectineal line and linea aspera of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1402": {
+  "name": "Right adductor longus",
+  "fma": "FMA22456",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "Medial superior pubic ramus",
+  "insertionText": "Linea aspera of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1403": {
+  "name": "Right adductor magnus",
+  "fma": "FMA22459",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "Ischiopubic ramus and ischial tuberosity",
+  "insertionText": "Linea aspera; adductor tubercle of femur (ischiocondylar part)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1404": {
+  "name": "Right adductor minimus",
+  "fma": "FMA43886",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "Lower inferior pubic ramus",
+  "insertionText": "Gluteal ridge and upper linea aspera of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1406": {
+  "name": "Right extensor digitorum longus",
+  "fma": "FMA22548",
+  "origin": [
+   "FJ3387",
+   "FJ3366"
+  ],
+  "insertion": [
+   "FJ3300",
+   "FJ3301",
+   "FJ3302",
+   "FJ3305",
+   "FJ3189",
+   "FJ3190",
+   "FJ3191",
+   "FJ3195"
+  ],
+  "originText": "Lateral tibial condyle, anterior fibula; interosseous membrane",
+  "insertionText": "Extensor expansions of toes 2-5: bases of middle and distal phalanges",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1407": {
+  "name": "Right extensor hallucis brevis",
+  "fma": "FMA51144",
+  "origin": [
+   "FJ3360"
+  ],
+  "insertion": [
+   "FJ3310"
+  ],
+  "originText": "Superolateral surface of calcaneus",
+  "insertionText": "Dorsum of base of proximal phalanx of great toe",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1408": {
+  "name": "Right extensor hallucis longus",
+  "fma": "FMA22546",
+  "origin": [
+   "FJ3366"
+  ],
+  "insertion": [
+   "FJ3192"
+  ],
+  "originText": "Middle anterior fibula; interosseous membrane",
+  "insertionText": "Base of distal phalanx of great toe",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1409": {
+  "name": "Right fibularis brevis",
+  "fma": "FMA22554",
+  "origin": [
+   "FJ3366"
+  ],
+  "insertion": [
+   "FJ3359"
+  ],
+  "originText": "Lower third of lateral fibula",
+  "insertionText": "Tuberosity of base of 5th metatarsal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1410": {
+  "name": "Right fibularis longus",
+  "fma": "FMA22552",
+  "origin": [
+   "FJ3366"
+  ],
+  "insertion": [
+   "FJ3377",
+   "FJ3351"
+  ],
+  "originText": "Upper two-thirds of lateral fibula",
+  "insertionText": "Medial cuneiform and base of 1st metatarsal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1411": {
+  "name": "Right fibularis tertius",
+  "fma": "FMA22550",
+  "origin": [
+   "FJ3366"
+  ],
+  "insertion": [
+   "FJ3359"
+  ],
+  "originText": "Distal anterior fibula",
+  "insertionText": "Dorsum of shaft of 5th metatarsal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1412": {
+  "name": "Right flexor accessorius",
+  "fma": "FMA37465",
+  "origin": [
+   "FJ3360"
+  ],
+  "insertion": [],
+  "originText": "Anterior calcaneus; long plantar ligament",
+  "insertionText": "Tendons of flexor digitorum longus (soft tissue only)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Quadratus_plantae_muscle"
+  ]
+ },
+ "FJ1413": {
+  "name": "Right flexor digitorum brevis",
+  "fma": "FMA37461",
+  "origin": [
+   "FJ3360"
+  ],
+  "insertion": [
+   "FJ3300",
+   "FJ3301",
+   "FJ3302",
+   "FJ3305"
+  ],
+  "originText": "Calcaneal tuberosity; plantar aponeurosis; intermuscular septa",
+  "insertionText": "Bases of middle phalanges of toes 2-5",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1414": {
+  "name": "Right flexor digitorum longus",
+  "fma": "FMA65016",
+  "origin": [
+   "FJ3387"
+  ],
+  "insertion": [
+   "FJ3189",
+   "FJ3190",
+   "FJ3191",
+   "FJ3195"
+  ],
+  "originText": "Middle posterior tibia",
+  "insertionText": "Bases of distal phalanges of toes 2-5",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1415": {
+  "name": "Right flexor hallucis longus",
+  "fma": "FMA65014",
+  "origin": [
+   "FJ3366"
+  ],
+  "insertion": [
+   "FJ3192"
+  ],
+  "originText": "Lower two-thirds of posterior fibula",
+  "insertionText": "Base of distal phalanx of great toe",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1416": {
+  "name": "Right gemellus inferior",
+  "fma": "FMA22336",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "Ischial tuberosity",
+  "insertionText": "Obturator internus tendon, to medial greater trochanter of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Gemelli_muscles"
+  ]
+ },
+ "FJ1417": {
+  "name": "Right gemellus superior",
+  "fma": "FMA22334",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "Ischial spine",
+  "insertionText": "Obturator internus tendon, to medial greater trochanter of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Gemelli_muscles"
+  ]
+ },
+ "FJ1418": {
+  "name": "Right gluteus maximus",
+  "fma": "FMA22328",
+  "origin": [
+   "FJ3152",
+   "FJ3393"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "Posterior gluteal line of ilium, posterior sacrum and coccyx; sacrotuberous ligament",
+  "insertionText": "Gluteal tuberosity of femur; upper fibers to iliotibial tract",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Gluteus_maximus"
+  ]
+ },
+ "FJ1419": {
+  "name": "Right gluteus medius",
+  "fma": "FMA22330",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "External ilium between posterior and anterior gluteal lines",
+  "insertionText": "Greater trochanter of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1420": {
+  "name": "Right gluteus minimus",
+  "fma": "FMA22332",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "External ilium between anterior and inferior gluteal lines",
+  "insertionText": "Greater trochanter of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1421": {
+  "name": "Right gracilis",
+  "fma": "FMA43883",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3387"
+  ],
+  "originText": "Pubic symphysis and inferior pubic ramus",
+  "insertionText": "Medial tibia (pes anserinus)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1422": {
+  "name": "Right iliacus",
+  "fma": "FMA22322",
+  "origin": [
+   "FJ3152",
+   "FJ3393"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "Iliac fossa and iliac crest; ala of sacrum",
+  "insertionText": "Lesser trochanter of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1425": {
+  "name": "Right obturator externus",
+  "fma": "FMA22326",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "External obturator membrane; superior and inferior pubic rami",
+  "insertionText": "Trochanteric fossa of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1426": {
+  "name": "Right obturator internus",
+  "fma": "FMA22324",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "Internal obturator membrane and margin of obturator foramen",
+  "insertionText": "Medial greater trochanter above trochanteric fossa",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1427": {
+  "name": "Right pectineus",
+  "fma": "FMA22450",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "Pecten pubis",
+  "insertionText": "Pectineal line of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1428": {
+  "name": "Right piriformis",
+  "fma": "FMA22340",
+  "origin": [
+   "FJ3393"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "Anterior sacrum",
+  "insertionText": "Upper border of greater trochanter of femur",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1429": {
+  "name": "Right plantaris",
+  "fma": "FMA22560",
+  "origin": [
+   "FJ3365"
+  ],
+  "insertion": [
+   "FJ3360"
+  ],
+  "originText": "Femur above lateral condyle",
+  "insertionText": "Posterior calcaneus medial to calcaneal tendon",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1430": {
+  "name": "Right popliteus",
+  "fma": "FMA22591",
+  "origin": [
+   "FJ3365"
+  ],
+  "insertion": [
+   "FJ3387"
+  ],
+  "originText": "Lateral condyle of femur",
+  "insertionText": "Posterior tibia above soleal line",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1431": {
+  "name": "Right psoas major",
+  "fma": "FMA22342",
+  "origin": [
+   "FJ3156",
+   "FJ3157",
+   "FJ3159",
+   "FJ3162",
+   "FJ3165",
+   "FJ3168"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "Bodies and transverse processes of T12-L5; intervertebral discs",
+  "insertionText": "Lesser trochanter of femur (iliopsoas tendon)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Psoas_major_muscle"
+  ]
+ },
+ "FJ1432": {
+  "name": "Right quadratus femoris",
+  "fma": "FMA22338",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3365"
+  ],
+  "originText": "Lateral border of ischial tuberosity",
+  "insertionText": "Quadrate line of femur below intertrochanteric crest",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1433": {
+  "name": "Right rectus femoris",
+  "fma": "FMA38928",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3381",
+   "FJ3387"
+  ],
+  "originText": "Anterior inferior iliac spine; above acetabulum",
+  "insertionText": "Patella; via patellar ligament to tibial tuberosity",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1434": {
+  "name": "Right sartorius",
+  "fma": "FMA22354",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3387"
+  ],
+  "originText": "Anterior superior iliac spine",
+  "insertionText": "Medial tibia (pes anserinus)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1435": {
+  "name": "Right semimembranosus",
+  "fma": "FMA22448",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3387"
+  ],
+  "originText": "Upper outer ischial tuberosity",
+  "insertionText": "Medial condyle of tibia",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1436": {
+  "name": "Right semitendinosus",
+  "fma": "FMA22358",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [
+   "FJ3387"
+  ],
+  "originText": "Lower medial ischial tuberosity",
+  "insertionText": "Medial tibia (pes anserinus)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1437": {
+  "name": "Right soleus",
+  "fma": "FMA22558",
+  "origin": [
+   "FJ3366",
+   "FJ3387"
+  ],
+  "insertion": [
+   "FJ3360"
+  ],
+  "originText": "Head and upper posterior fibula; soleal line of tibia",
+  "insertionText": "Posterior calcaneus via calcaneal (Achilles) tendon",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1438": {
+  "name": "Right tensor fasciae latae",
+  "fma": "FMA22425",
+  "origin": [
+   "FJ3152"
+  ],
+  "insertion": [],
+  "originText": "Anterior iliac crest; anterior superior iliac spine",
+  "insertionText": "Iliotibial tract (soft tissue only)",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Tensor_fasciae_latae_muscle"
+  ]
+ },
+ "FJ1439": {
+  "name": "Right tibialis anterior",
+  "fma": "FMA22544",
+  "origin": [
+   "FJ3387"
+  ],
+  "insertion": [
+   "FJ3377",
+   "FJ3351"
+  ],
+  "originText": "Lateral tibial condyle and upper lateral tibia",
+  "insertionText": "Medial cuneiform and 1st metatarsal",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1440": {
+  "name": "Right tibialis posterior",
+  "fma": "FMA65018",
+  "origin": [
+   "FJ3387",
+   "FJ3366"
+  ],
+  "insertion": [
+   "FJ3308",
+   "FJ3377",
+   "FJ3353",
+   "FJ3355",
+   "FJ3357"
+  ],
+  "originText": "Interosseous membrane; posteromedial fibula; posterolateral tibia",
+  "insertionText": "Navicular tuberosity, medial cuneiform, metatarsals 2-4",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1441": {
+  "name": "Right vastus intermedius",
+  "fma": "FMA38934",
+  "origin": [
+   "FJ3365"
+  ],
+  "insertion": [
+   "FJ3381",
+   "FJ3387"
+  ],
+  "originText": "Anterior and lateral femur",
+  "insertionText": "Patella; via patellar ligament to tibial tuberosity",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1442": {
+  "name": "Right vastus lateralis",
+  "fma": "FMA38930",
+  "origin": [
+   "FJ3365"
+  ],
+  "insertion": [
+   "FJ3381",
+   "FJ3387"
+  ],
+  "originText": "Lateral lip of linea aspera; gluteal tuberosity; lateral intermuscular septum",
+  "insertionText": "Patella; via patellar ligament to tibial tuberosity",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1443": {
+  "name": "Right vastus medialis",
+  "fma": "FMA38932",
+  "origin": [
+   "FJ3365"
+  ],
+  "insertion": [
+   "FJ3381",
+   "FJ3387"
+  ],
+  "originText": "Medial lip of linea aspera; medial intermuscular septum",
+  "insertionText": "Patella; via patellar ligament to tibial tuberosity",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1444": {
+  "name": "Short head of right biceps femoris",
+  "fma": "FMA45891",
+  "origin": [
+   "FJ3365"
+  ],
+  "insertion": [
+   "FJ3366",
+   "FJ3387"
+  ],
+  "originText": "Lateral lip of linea aspera of femur",
+  "insertionText": "Head of fibula and lateral condyle of tibia",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+  ]
+ },
+ "FJ1445": {
+  "name": "Transverse head of right adductor hallucis",
+  "fma": "FMA46020",
+  "origin": [
+   "FJ3355",
+   "FJ3357",
+   "FJ3359"
+  ],
+  "insertion": [
+   "FJ3310",
+   "FJ3376"
+  ],
+  "originText": "Heads of metatarsals 3-5 (metatarsophalangeal ligaments)",
+  "insertionText": "Lateral side of base of proximal phalanx of great toe; lateral sesamoid",
+  "sources": [
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Adductor_hallucis_muscle"
+  ]
+ }
+}

@@ -6,20 +6,34 @@ import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js
 import { createExplosionLayout } from "./explosion-layout";
 import { decodeModelResponse } from "./model-download";
 import { PointerTap } from "./pointer-tap";
-import { SYSTEMS, type Atlas, type SceneState } from "./anatomy";
+import { GHOST_LEVEL, SYSTEMS, partVisibility, type Atlas, type SceneState } from "./anatomy";
+export interface PickModifiers {
+  alt: boolean;
+  add: boolean;
+}
 interface Props {
   atlas: Atlas;
   state: SceneState;
-  onSelect: (id: string) => void;
+  onSelect: (id: string, modifiers: PickModifiers) => void;
+  onLongPress: (id: string, x: number, y: number) => void;
   onProgress: (n: number) => void;
   onError: (s: string) => void;
 }
-export default function AnatomyScene({ atlas, state, onSelect, onProgress, onError }: Props) {
+export default function AnatomyScene({
+  atlas,
+  state,
+  onSelect,
+  onLongPress,
+  onProgress,
+  onError,
+}: Props) {
   const host = useRef<HTMLDivElement>(null),
     latest = useRef(state),
-    select = useRef(onSelect);
+    select = useRef(onSelect),
+    longPress = useRef(onLongPress);
   latest.current = state;
   select.current = onSelect;
+  longPress.current = onLongPress;
   useEffect(() => {
     const el = host.current!;
     let disposed = false,
@@ -199,16 +213,22 @@ export default function AnatomyScene({ atlas, state, onSelect, onProgress, onErr
       }
       return best;
     };
-    const materialFor = (system: string) => {
+    const materialFor = (system: string, ghost = false) => {
       const m = new T.MeshStandardMaterial({
         color: SYSTEMS.find((s) => s.id === system)?.color ?? "#aebbb8",
         metalness: 0.08,
         roughness: 0.53,
         side: T.DoubleSide,
-        transparent: system === "integumentary",
-        opacity: system === "integumentary" ? 0.1 : 1,
-        depthWrite: system !== "integumentary",
+        transparent: ghost || system === "integumentary",
+        opacity: ghost ? GHOST_LEVEL : system === "integumentary" ? 0.1 : 1,
+        depthWrite: !ghost && system !== "integumentary",
       });
+      // Separate solid and ghost programs because both share the same compile hook source.
+      m.customProgramCacheKey = () => (ghost ? "ghost" : "solid");
+      // Draw only solid parts in the solid pass and only ghosted parts in the ghost pass.
+      const discard = ghost
+        ? `if (abs(partVisible - ${GHOST_LEVEL.toFixed(3)}) > 0.01) discard;`
+        : "if (partVisible < 0.99) discard;";
       m.onBeforeCompile = (shader) => {
         shader.uniforms.partState = { value: partTexture };
         shader.uniforms.selectionState = { value: selectionTexture };
@@ -224,7 +244,7 @@ export default function AnatomyScene({ atlas, state, onSelect, onProgress, onErr
           "varying float partVisible; varying float partSelected;\n" + shader.fragmentShader;
         shader.fragmentShader = shader.fragmentShader.replace(
           "#include <clipping_planes_fragment>",
-          "#include <clipping_planes_fragment>\nif (partVisible < 0.5) discard;",
+          `#include <clipping_planes_fragment>\n${discard}`,
         );
         shader.fragmentShader = shader.fragmentShader.replace(
           "#include <color_fragment>",
@@ -235,6 +255,8 @@ export default function AnatomyScene({ atlas, state, onSelect, onProgress, onErr
       return m;
     };
     const mats = new Map(SYSTEMS.map((s) => [s.id, materialFor(s.id)]));
+    const ghostMats = new Map(SYSTEMS.map((s) => [s.id, materialFor(s.id, true)]));
+    const ghostMeshes: T.Mesh[] = [];
     let loaded = 0;
     const loadChunk = async (ci: number) => {
       const chunk = atlas.chunks[ci],
@@ -277,6 +299,14 @@ export default function AnatomyScene({ atlas, state, onSelect, onProgress, onErr
         const mesh = new T.Mesh(geometry, mats.get(system as never));
         mesh.frustumCulled = false;
         scene.add(mesh);
+        if (system === "integumentary") return;
+        // Render ghosts after solids without depth writes to avoid transparency sorting.
+        const ghostMesh = new T.Mesh(geometry, ghostMats.get(system as never));
+        ghostMesh.frustumCulled = false;
+        ghostMesh.renderOrder = 1;
+        ghostMesh.visible = latest.current.ghost;
+        ghostMeshes.push(ghostMesh);
+        scene.add(ghostMesh);
       });
       lastState = null;
       loaded++;
@@ -360,12 +390,34 @@ export default function AnatomyScene({ atlas, state, onSelect, onProgress, onErr
       tap = new PointerTap(),
       worldBox = new T.Box3(),
       hitPoint = new T.Vector3();
+    let pressTimer = 0,
+      pressStart = { x: 0, y: 0 },
+      pressed = false;
+    const clearPress = () => {
+      clearTimeout(pressTimer);
+      pressTimer = 0;
+    };
     const down = (e: PointerEvent) => {
       hover.hidden = true;
       tap.down(e.pointerId, e.clientX, e.clientY, e.pointerType === "touch" ? 12 : 5);
+      clearPress();
+      pressed = false;
+      if (e.pointerType !== "touch" || !e.isPrimary) return;
+      // Open the touch menu on long press because touch has no modifier keys.
+      pressStart = { x: e.clientX, y: e.clientY };
+      pressTimer = window.setTimeout(() => {
+        pressTimer = 0;
+        const found = pickAt(pressStart.x, pressStart.y, true);
+        if (found < 0) return;
+        pressed = true;
+        hover.hidden = true;
+        longPress.current(atlas.parts[found].id, pressStart.x, pressStart.y);
+      }, 550);
     };
     const move = (e: PointerEvent) => {
       tap.move(e.pointerId, e.clientX, e.clientY);
+      if (pressTimer && Math.hypot(e.clientX - pressStart.x, e.clientY - pressStart.y) > 12)
+        clearPress();
       if (e.buttons || amount < 0.5 || e.pointerType === "touch") {
         hover.hidden = true;
         return;
@@ -382,14 +434,16 @@ export default function AnatomyScene({ atlas, state, onSelect, onProgress, onErr
         hover.style.top = `${Math.max(8, Math.min(y + 18, el.clientHeight - 55))}px`;
       }
     };
-    const cancel = (e: PointerEvent) => tap.cancel(e.pointerId);
-    const up = (e: PointerEvent) => {
-      const validTap = tap.up(e.pointerId, e.clientX, e.clientY);
-      if (!validTap || !ready) return;
+    const cancel = (e: PointerEvent) => {
+      clearPress();
+      tap.cancel(e.pointerId);
+    };
+    const pickAt = (clientX: number, clientY: number, touch: boolean) => {
+      if (!ready) return -1;
       const rect = renderer.domElement.getBoundingClientRect();
       pointer.set(
-        ((e.clientX - rect.left) / rect.width) * 2 - 1,
-        (-(e.clientY - rect.top) / rect.height) * 2 + 1,
+        ((clientX - rect.left) / rect.width) * 2 - 1,
+        (-(clientY - rect.top) / rect.height) * 2 + 1,
       );
       raycaster.setFromCamera(pointer, camera);
       let nearest = Infinity,
@@ -413,14 +467,21 @@ export default function AnatomyScene({ atlas, state, onSelect, onProgress, onErr
         }
       });
       if (found < 0 && amount > 0.45)
-        found = findTarget(
-          e.clientX - rect.left,
-          e.clientY - rect.top,
-          e.pointerType === "touch" ? 24 : 16,
-        );
+        found = findTarget(clientX - rect.left, clientY - rect.top, touch ? 24 : 16);
+      return found;
+    };
+    const up = (e: PointerEvent) => {
+      clearPress();
+      const validTap = tap.up(e.pointerId, e.clientX, e.clientY);
+      if (pressed) {
+        pressed = false;
+        return;
+      }
+      if (!validTap) return;
+      const found = pickAt(e.clientX, e.clientY, e.pointerType === "touch");
       if (found >= 0) {
         hover.hidden = true;
-        select.current(atlas.parts[found].id);
+        select.current(atlas.parts[found].id, { alt: e.altKey, add: e.ctrlKey || e.metaKey });
       }
     };
     renderer.domElement.addEventListener("pointerdown", down);
@@ -437,18 +498,21 @@ export default function AnatomyScene({ atlas, state, onSelect, onProgress, onErr
       const changed =
         lastState?.visible !== s.visible ||
         lastState?.selected !== s.selected ||
-        lastState?.isolate !== s.isolate;
+        lastState?.isolate !== s.isolate ||
+        lastState?.hidden !== s.hidden ||
+        lastState?.pinned !== s.pinned ||
+        lastState?.ghost !== s.ghost;
       const moving = Math.abs(amount - s.explode) > 0.0001;
       if (moving) {
         amount = T.MathUtils.damp(amount, s.explode, 8, dt);
         dirty = true;
       }
       if (changed || moving || lastExtent < 0) {
-        const visible = new Set(s.visible),
-          selection = new Set(s.selected);
-        const visibleParts = atlas.parts.filter((p) =>
-          s.isolate ? selection.has(p.id) : visible.has(p.system) || selection.has(p.id),
-        );
+        const selection = new Set(s.selected),
+          pinned = new Set(s.pinned),
+          rule = partVisibility(s);
+        const visibleParts = atlas.parts.filter(rule.isPartShown);
+        ghostMeshes.forEach((m) => (m.visible = s.ghost));
         const nextLayoutKey =
           visibleParts.map((p) => p.id).join(",") + ":" + camera.aspect.toFixed(3);
         if (nextLayoutKey !== layoutKey) {
@@ -484,12 +548,11 @@ export default function AnatomyScene({ atlas, state, onSelect, onProgress, onErr
             dy = T.MathUtils.lerp((c.y - 0.85) * 0.28, destination.y - c.y, t);
             dz = T.MathUtils.lerp(Math.cos(angle) * 0.48, -c.z, t);
           }
-          const selected = selection.has(p.id);
-          data.set(
-            [dx, dy, dz, (s.isolate ? selected : visible.has(p.system) || selected) ? 1 : 0],
-            i * 4,
-          );
-          selectedData[i * 4] = selected ? 255 : 0;
+          const selected = selection.has(p.id),
+            level = rule.level(p);
+          // Drop ghosts once pieces leave the body so they do not cover the exploded grid.
+          data.set([dx, dy, dz, level < 1 && amount > 0.45 ? 0 : level], i * 4);
+          selectedData[i * 4] = selected ? 255 : pinned.has(p.id) ? 110 : 0;
           markerPositions.set(
             data[i * 4 + 3] > 0.5 ? [c.x + dx, c.y + dy, c.z + dz] : [10000, 10000, 10000],
             i * 3,
@@ -516,13 +579,21 @@ export default function AnatomyScene({ atlas, state, onSelect, onProgress, onErr
       if (moving && !s.isolate)
         fit(amount > 0.5 ? "front" : s.view, Math.max(0, (amount - 0.3) / 0.7));
       const isolateKey = s.isolate
-        ? s.selected.join(",") + ":" + s.reset + ":" + s.inspectorOpen + ":" + camera.aspect
+        ? s.selected.join(",") +
+          ":" +
+          s.pinned.join(",") +
+          ":" +
+          s.reset +
+          ":" +
+          s.inspectorOpen +
+          ":" +
+          camera.aspect
         : "";
       if (isolateKey !== lastIsolate || (s.isolate && moving)) {
         if (s.isolate) {
           const box = new T.Box3();
           atlas.parts.forEach((p, i) => {
-            if (s.selected.includes(p.id))
+            if (data[i * 4 + 3] >= 1)
               box.union(
                 bounds[i]
                   .clone()

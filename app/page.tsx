@@ -13,9 +13,13 @@ import {
   RotateCw,
   Search,
   X,
+  EyeOff,
+  Ghost,
+  Link2,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import { Input } from "@/components/ui/input";
 import { Slider } from "@/components/ui/slider";
 import { Switch } from "@/components/ui/switch";
 import { Sheet, SheetContent, SheetTitle, SheetDescription } from "@/components/ui/sheet";
@@ -27,13 +31,24 @@ import {
   ComboboxItem,
   ComboboxEmpty,
 } from "@/components/ui/combobox";
-import AnatomyScene from "./scene";
+import AnatomyScene, { type PickModifiers } from "./scene";
 import {
   DEFAULT_VISIBLE,
   SYSTEMS,
   EXPLANATIONS,
+  applySystemOverrides,
   explanation,
+  nearbyBones,
+  partVisibility,
+  withHidden,
+  withPinned,
+  withPinToggled,
+  withSelected,
+  withSystems,
+  withSystemToggled,
+  systemInView,
   type Atlas,
+  type Attachment,
   type Concept,
   type SceneState,
   type SystemId,
@@ -44,6 +59,9 @@ const initial: SceneState = {
   visible: DEFAULT_VISIBLE,
   selected: [],
   isolate: false,
+  hidden: [],
+  pinned: [],
+  ghost: false,
   view: "three-quarter",
   rotate: false,
   reset: 0,
@@ -58,7 +76,10 @@ export default function Home() {
     [details, setDetails] = useState(false),
     [about, setAbout] = useState(false),
     [query, setQuery] = useState(""),
-    [chosen, setChosen] = useState<Concept | null>(null);
+    [chosen, setChosen] = useState<Concept | null>(null),
+    [attachments, setAttachments] = useState<Record<string, Attachment>>({}),
+    [boneQuery, setBoneQuery] = useState(""),
+    [menu, setMenu] = useState<{ id: string; x: number; y: number } | null>(null);
   useEffect(() => {
     const abort = new AbortController();
     setProgress(0);
@@ -67,12 +88,18 @@ export default function Home() {
     setChosen(null);
     setDetails(false);
     setState({ ...initial, visible: DEFAULT_VISIBLE });
-    fetch("/models/atlas.json", { signal: abort.signal })
-      .then((r) => {
+    const load = (name: string) =>
+      fetch(`/models/${name}`, { signal: abort.signal }).then((r) => {
         if (!r.ok) throw new Error("The anatomy catalogue could not be loaded.");
         return r.json();
+      });
+    Promise.all(["atlas.json", "overrides.json", "groups.json", "attachments.json"].map(load))
+      .then(([data, overrides, groups, attachmentData]) => {
+        // Prepend whole-muscle groups so search returns them before single heads.
+        const fixed = applySystemOverrides(data as Atlas, overrides as Record<string, SystemId>);
+        setAtlas({ ...fixed, concepts: [...(groups as Concept[]), ...fixed.concepts] });
+        setAttachments(attachmentData as Record<string, Attachment>);
       })
-      .then((data) => setAtlas(data as Atlas))
       .catch((e) => {
         if (e.name !== "AbortError") setError(e.message);
       });
@@ -80,15 +107,14 @@ export default function Home() {
   }, []);
   useEffect(() => {
     const key = (e: KeyboardEvent) => {
-      if (
-        e.key === "/" &&
-        !(e.target instanceof HTMLInputElement) &&
-        !(e.target instanceof HTMLTextAreaElement)
-      ) {
+      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return;
+      if (e.key === "/") {
         e.preventDefault();
         setPanel("search");
         setDetails(false);
-      }
+      } else if (e.key === "Escape") showAll();
+      else if (e.key.toLowerCase() === "g" && !e.ctrlKey && !e.metaKey && !e.altKey)
+        setState((s) => ({ ...s, ghost: !s.ghost }));
     };
     window.addEventListener("keydown", key);
     return () => window.removeEventListener("keydown", key);
@@ -105,12 +131,24 @@ export default function Home() {
   const selectedParts = state.selected.map((id) => parts.get(id)).filter((p) => !!p),
     selected = selectedParts[0],
     system = SYSTEMS.find((s) => s.id === selected?.system);
-  const visibleCount =
-    atlas?.parts.filter((p) =>
-      state.isolate
-        ? state.selected.includes(p.id)
-        : state.visible.includes(p.system) || state.selected.includes(p.id),
-    ).length ?? 0;
+  const visibleCount = atlas?.parts.filter(partVisibility(state).isPartShown).length ?? 0;
+  const selectedAttachments = state.selected.flatMap((id) =>
+    attachments[id] ? [attachments[id]] : [],
+  );
+  const attachedBones = [
+    ...new Set(selectedAttachments.flatMap((a) => [...a.origin, ...a.insertion])),
+  ];
+  const unmappedMuscles = selectedParts.filter(
+    (p) => p.system === "muscular" && !attachments[p.id],
+  );
+  const pinnedParts = state.pinned.map((id) => parts.get(id)).filter((p) => !!p);
+  const boneResults = useMemo(() => {
+    const term = boneQuery.toLowerCase().trim();
+    if (!atlas || !term) return [];
+    return atlas.parts
+      .filter((p) => p.system === "skeletal" && p.name.toLowerCase().includes(term))
+      .slice(0, 8);
+  }, [atlas, boneQuery]);
   const results = useMemo(() => {
     if (!atlas) return [];
     const term = query.toLowerCase().trim();
@@ -133,32 +171,52 @@ export default function Home() {
       .slice(0, 80);
   }, [atlas, query]);
   const choose = (c: Concept) => {
+    setPanel(null);
+    // Add search picks to the isolated view instead of replacing it.
+    if (state.isolate) {
+      setState((s) => withPinned(s, c.elements));
+      return;
+    }
     setChosen(c);
     setState((s) => ({ ...s, selected: c.elements, isolate: false, rotate: false }));
     setDetails(true);
-    setPanel(null);
   };
   useEffect(() => {
     if (!atlas) return;
     return registerAtlasTools(atlas, (c) => flushSync(() => choose(c)));
   }, [atlas]);
-  const choosePart = (id: string) => {
+  const choosePart = (id: string, modifiers?: PickModifiers) => {
     const p = parts.get(id);
     if (!p) return;
+    setMenu(null);
+    if (modifiers?.alt) return setState((s) => withHidden(s, [id]));
+    if (modifiers?.add) return setState((s) => withPinToggled(s, id));
     setChosen({ id: p.conceptId, name: p.name, elements: [id] });
-    setState((s) => ({ ...s, selected: [id], isolate: false, rotate: false }));
+    setState((s) => withSelected(s, [id]));
     setDetails(true);
     setPanel(null);
   };
-  const toggle = (id: SystemId) => {
+  const setSystems = (next: (visible: SystemId[]) => SystemId[]) =>
+    setState((s) => withSystems(s, next(s.visible), atlas?.parts ?? []));
+  const toggle = (id: SystemId) => setState((s) => withSystemToggled(s, id, atlas?.parts ?? []));
+  const systemOn = (id: SystemId) =>
+    state.isolate ? systemInView(state, id, atlas?.parts ?? []) : state.visible.includes(id);
+  const isolateWith = (bones: string[]) =>
+    setState((s) => ({ ...s, pinned: bones, hidden: [], isolate: true, explode: 0 }));
+  const hideSelection = () => {
+    setState((s) => withHidden(s, s.selected));
     setDetails(false);
+  };
+  function showAll() {
+    setMenu(null);
     setState((s) => ({
       ...s,
-      selected: [],
+      visible: DEFAULT_VISIBLE,
+      hidden: [],
+      pinned: [],
       isolate: false,
-      visible: s.visible.includes(id) ? s.visible.filter((x) => x !== id) : [...s.visible, id],
     }));
-  };
+  }
   const reset = () => {
     setState((s) => ({ ...initial, visible: DEFAULT_VISIBLE, reset: s.reset + 1 }));
     setChosen(null);
@@ -176,6 +234,7 @@ export default function Home() {
           atlas={atlas}
           state={{ ...state, inspectorOpen: details && selectedParts.length > 0 }}
           onSelect={choosePart}
+          onLongPress={(id, x, y) => setMenu({ id, x, y })}
           onProgress={(n) => {
             setProgress(n);
             if (n === 100) setError("");
@@ -245,23 +304,14 @@ export default function Home() {
           <Button
             variant="ghost"
             aria-pressed={activeSystems.every((x) => state.visible.includes(x.id))}
-            onClick={() =>
-              setState((s) => ({
-                ...s,
-                selected: [],
-                isolate: false,
-                visible: activeSystems.map((x) => x.id),
-              }))
-            }
+            onClick={() => setSystems(() => activeSystems.map((x) => x.id))}
           >
             All
           </Button>
           <Button
             variant="ghost"
             aria-pressed={state.visible.length === 1 && state.visible[0] === "skeletal"}
-            onClick={() =>
-              setState((s) => ({ ...s, selected: [], isolate: false, visible: ["skeletal"] }))
-            }
+            onClick={() => setSystems(() => ["skeletal"])}
           >
             Skeleton
           </Button>
@@ -274,19 +324,14 @@ export default function Home() {
               )
             }
             onClick={() =>
-              setState((s) => ({
-                ...s,
-                selected: [],
-                isolate: false,
-                visible: [
-                  "cardiac",
-                  "respiratory",
-                  "digestive",
-                  "urinary",
-                  "endocrine",
-                  "reproductive",
-                ],
-              }))
+              setSystems(() => [
+                "cardiac",
+                "respiratory",
+                "digestive",
+                "urinary",
+                "endocrine",
+                "reproductive",
+              ])
             }
           >
             Organs
@@ -294,24 +339,19 @@ export default function Home() {
         </div>
         <div className="system-list">
           {activeSystems.map((s) => (
-            <div
-              className={`system-row ${state.visible.includes(s.id) ? "enabled" : ""}`}
-              key={s.id}
-            >
+            <div className={`system-row ${systemOn(s.id) ? "enabled" : ""}`} key={s.id}>
               <Button
                 variant="ghost"
                 className="system-name"
                 title={`Show only ${s.name.toLowerCase()}`}
-                onClick={() =>
-                  setState((v) => ({ ...v, visible: [s.id], isolate: false, selected: [] }))
-                }
+                onClick={() => setSystems(() => [s.id])}
               >
                 <span className="system-dot" style={{ background: s.color }} />
                 {s.name}
                 <span className="system-count">{counts[s.id]}</span>
               </Button>
               <Switch
-                checked={state.visible.includes(s.id)}
+                checked={systemOn(s.id)}
                 onCheckedChange={() => toggle(s.id)}
                 aria-label={`Show ${s.name.toLowerCase()}`}
               />
@@ -320,6 +360,14 @@ export default function Home() {
         </div>
         <div className="panel-foot">
           <span>{visibleCount.toLocaleString()} pieces visible</span>
+          {state.hidden.length > 0 && (
+            <Button variant="ghost" onClick={() => setState((s) => ({ ...s, hidden: [] }))}>
+              Show hidden ({state.hidden.length})
+            </Button>
+          )}
+          <Button variant="ghost" onClick={showAll} title="Show all (Esc)">
+            Show all
+          </Button>
           <Button
             variant="ghost"
             onClick={() => setState((s) => ({ ...s, visible: [], selected: [], isolate: false }))}
@@ -547,6 +595,66 @@ export default function Home() {
                 Selected pieces<strong>{state.selected.length.toLocaleString()}</strong>
               </span>
             </div>
+            {selectedAttachments.map((a) => (
+              <div className="attachment-info" key={a.name}>
+                <h3>{a.name}</h3>
+                <p>
+                  <strong>Origin</strong> {a.originText}
+                </p>
+                <p>
+                  <strong>Insertion</strong> {a.insertionText}
+                </p>
+                <p className="attachment-sources">
+                  {a.sources.map((url) => (
+                    <a key={url} href={url} target="_blank" rel="noreferrer">
+                      {new URL(url).hostname}
+                    </a>
+                  ))}
+                </p>
+              </div>
+            ))}
+            {state.isolate && (
+              <div className="member-list">
+                <h3>Add bone…</h3>
+                <Input
+                  className="bone-search"
+                  value={boneQuery}
+                  onChange={(e) => setBoneQuery(e.target.value)}
+                  placeholder="Humerus, scapula, rib…"
+                  aria-label="Add a bone to the view"
+                />
+                {boneResults.map((p) => (
+                  <Button
+                    variant="ghost"
+                    key={p.id}
+                    onClick={() => {
+                      setState((s) => withPinned(s, [p.id]));
+                      setBoneQuery("");
+                    }}
+                  >
+                    <span>{p.name}</span>
+                    <ChevronRight size={14} />
+                  </Button>
+                ))}
+              </div>
+            )}
+            {pinnedParts.length > 0 && (
+              <div className="member-list">
+                <h3>Added to view ({pinnedParts.length})</h3>
+                {pinnedParts.slice(0, 50).map((p) => (
+                  <Button
+                    variant="ghost"
+                    key={p.id}
+                    onClick={() => setState((s) => withPinToggled(s, p.id))}
+                    aria-label={`Remove ${p.name} from view`}
+                  >
+                    <span>{p.name}</span>
+                    <X size={14} />
+                  </Button>
+                ))}
+                {pinnedParts.length > 50 && <p>And {pinnedParts.length - 50} more.</p>}
+              </div>
+            )}
             {selectedParts.length > 1 && (
               <div className="member-list">
                 <h3>Included structures</h3>
@@ -571,6 +679,35 @@ export default function Home() {
             </a>
           </div>
           <div className="detail-actions">
+            {attachedBones.length > 0 &&
+              !(state.isolate && attachedBones.every((id) => state.pinned.includes(id))) && (
+                <Button className="primary-action" onClick={() => isolateWith(attachedBones)}>
+                  <Link2 size={18} />
+                  Show attachments
+                  <ChevronRight size={16} />
+                </Button>
+              )}
+            {unmappedMuscles.length > 0 && (
+              <Button
+                variant="ghost"
+                className="secondary-action"
+                title="Estimate from bounding boxes, not true attachments"
+                onClick={() =>
+                  isolateWith(nearbyBones(atlas?.parts ?? [], unmappedMuscles).map((p) => p.id))
+                }
+              >
+                Nearby bones (estimate)
+              </Button>
+            )}
+            <label className="ghost-toggle">
+              <Ghost size={16} />
+              Ghost others <kbd>G</kbd>
+              <Switch
+                checked={state.ghost}
+                onCheckedChange={(ghost) => setState((s) => ({ ...s, ghost }))}
+                aria-label="Ghost other structures"
+              />
+            </label>
             <Button
               className={`primary-action ${state.isolate ? "active" : ""}`}
               onClick={() => setState((s) => ({ ...s, isolate: !s.isolate, explode: 0 }))}
@@ -578,6 +715,10 @@ export default function Home() {
               <Focus size={18} />
               {state.isolate ? "Show surrounding anatomy" : "Isolate structure"}
               <ChevronRight size={16} />
+            </Button>
+            <Button variant="ghost" className="secondary-action" onClick={hideSelection}>
+              <EyeOff size={14} />
+              Hide
             </Button>
             <Button
               variant="ghost"
@@ -592,6 +733,41 @@ export default function Home() {
           </div>
         </SheetContent>
       </Sheet>
+      {menu && (
+        <div
+          className="part-menu glass"
+          role="menu"
+          style={{
+            left: Math.min(menu.x, innerWidth - 190),
+            top: Math.min(menu.y, innerHeight - 150),
+          }}
+        >
+          <strong>{parts.get(menu.id)?.name}</strong>
+          <Button
+            variant="ghost"
+            role="menuitem"
+            onClick={() => {
+              setState((s) => withHidden(s, [menu.id]));
+              setMenu(null);
+            }}
+          >
+            Hide
+          </Button>
+          <Button
+            variant="ghost"
+            role="menuitem"
+            onClick={() => {
+              setState((s) => withPinned(s, [menu.id]));
+              setMenu(null);
+            }}
+          >
+            Add to view
+          </Button>
+          <Button variant="ghost" role="menuitem" onClick={() => setMenu(null)}>
+            Cancel
+          </Button>
+        </div>
+      )}
       <Sheet open={about} onOpenChange={setAbout}>
         <SheetContent className="about-sheet glass">
           <div className="eyebrow">SOURCE & SCOPE</div>

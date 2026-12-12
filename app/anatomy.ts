@@ -156,9 +156,117 @@ export interface SceneState {
   visible: SystemId[];
   selected: string[];
   isolate: boolean;
+  hidden: string[];
+  pinned: string[];
+  ghost: boolean;
   view: View;
   rotate: boolean;
   reset: number;
+}
+export interface Attachment {
+  name: string;
+  fma: string | null;
+  origin: string[];
+  insertion: string[];
+  originText: string;
+  insertionText: string;
+  sources: string[];
+}
+export const GHOST_LEVEL = 0.12;
+/** Build the shared visibility rule for page counts, rendering and layout. */
+export function partVisibility(state: SceneState) {
+  const visible = new Set(state.visible),
+    selected = new Set(state.selected),
+    pinned = new Set(state.pinned),
+    hidden = new Set(state.hidden);
+  const isPartShown = (p: Part) =>
+    state.isolate
+      ? selected.has(p.id) || pinned.has(p.id)
+      : (visible.has(p.system) || selected.has(p.id)) && !hidden.has(p.id);
+  // Skip ghosting the body surface so it does not veil the whole scene.
+  const level = (p: Part) =>
+    isPartShown(p) ? 1 : state.ghost && p.system !== "integumentary" ? GHOST_LEVEL : 0;
+  return { isPartShown, level };
+}
+/** Check whether every part of a system is in the isolated view. */
+export function systemInView(state: SceneState, id: SystemId, parts: Part[]) {
+  const shown = new Set([...state.selected, ...state.pinned]);
+  return parts.every((p) => p.system !== id || shown.has(p.id));
+}
+/** Set visible systems; while isolated, pin listed systems and unpin all others. */
+export function withSystems(state: SceneState, next: SystemId[], parts: Part[]): SceneState {
+  if (!state.isolate) return { ...state, visible: next };
+  const keep = new Set(next),
+    pinned = new Set(state.pinned);
+  for (const p of parts) {
+    if (keep.has(p.system)) pinned.add(p.id);
+    else pinned.delete(p.id);
+  }
+  return { ...state, visible: next, pinned: [...pinned] };
+}
+/** Toggle one system; while isolated, pin or unpin only that system's parts. */
+export function withSystemToggled(state: SceneState, id: SystemId, parts: Part[]): SceneState {
+  const on = state.isolate ? !systemInView(state, id, parts) : !state.visible.includes(id);
+  const visible = on ? [...new Set([...state.visible, id])] : state.visible.filter((x) => x !== id);
+  if (!state.isolate) return { ...state, visible };
+  const ids = parts.filter((p) => p.system === id).map((p) => p.id),
+    drop = new Set(ids);
+  const pinned = on
+    ? [...new Set([...state.pinned, ...ids])]
+    : state.pinned.filter((x) => !drop.has(x));
+  return { ...state, visible, pinned };
+}
+/** Hide parts outside isolation and drop them from the isolated view. */
+export function withHidden(state: SceneState, ids: string[]): SceneState {
+  const drop = new Set(ids);
+  return {
+    ...state,
+    hidden: [...new Set([...state.hidden, ...ids])],
+    selected: state.selected.filter((id) => !drop.has(id)),
+    pinned: state.pinned.filter((id) => !drop.has(id)),
+  };
+}
+/** Toggle a part in the pinned set and unhide it when pinned. */
+export function withPinToggled(state: SceneState, id: string): SceneState {
+  if (state.pinned.includes(id)) return { ...state, pinned: state.pinned.filter((x) => x !== id) };
+  return { ...state, pinned: [...state.pinned, id], hidden: state.hidden.filter((x) => x !== id) };
+}
+/** Pin parts while keeping the current selection. */
+export function withPinned(state: SceneState, ids: string[]): SceneState {
+  const add = new Set(ids);
+  return {
+    ...state,
+    pinned: [...new Set([...state.pinned, ...ids])],
+    hidden: state.hidden.filter((x) => !add.has(x)),
+  };
+}
+/** Select parts; while isolated, move the previous selection into pinned to keep the view. */
+export function withSelected(state: SceneState, ids: string[]): SceneState {
+  if (!state.isolate) return { ...state, selected: ids, rotate: false };
+  const keep = new Set(ids);
+  const pinned = [...new Set([...state.pinned, ...state.selected])].filter((x) => !keep.has(x));
+  return { ...state, selected: ids, pinned, rotate: false };
+}
+/** Pick skeletal parts whose bounds overlap the given parts' bounds within a margin in meters. */
+export function nearbyBones(parts: Part[], targets: Part[], margin = 0.01) {
+  return parts.filter(
+    (bone) =>
+      bone.system === "skeletal" &&
+      targets.some((t) =>
+        [0, 1, 2].every(
+          (axis) =>
+            bone.bounds[0][axis] <= t.bounds[1][axis] + margin &&
+            bone.bounds[1][axis] >= t.bounds[0][axis] - margin,
+        ),
+      ),
+  );
+}
+/** Reassign misfiled parts to their correct system at load time. */
+export function applySystemOverrides(atlas: Atlas, overrides: Record<string, SystemId>): Atlas {
+  return {
+    ...atlas,
+    parts: atlas.parts.map((p) => ({ ...p, system: overrides[p.id] ?? p.system })),
+  };
 }
 export const DEFAULT_VISIBLE: SystemId[] = [
   "cardiac",

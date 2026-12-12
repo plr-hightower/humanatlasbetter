@@ -3,6 +3,17 @@ import { readFile } from "node:fs/promises";
 import { createExplosionLayout } from "../app/explosion-layout.ts";
 import { PointerTap } from "../app/pointer-tap.ts";
 import { atlasTools } from "../app/agent-tools.ts";
+import {
+  GHOST_LEVEL,
+  nearbyBones,
+  partVisibility,
+  withHidden,
+  withPinToggled,
+  withSelected,
+  withSystems,
+  withSystemToggled,
+  systemInView,
+} from "../app/anatomy.ts";
 
 for (const file of ["atlas.json"]) {
   const atlas = JSON.parse(await readFile(new URL(`../public/models/${file}`, import.meta.url)));
@@ -63,3 +74,93 @@ tap.down(1, 10, 10, 5);
 assert.equal(tap.up(1, 10, 10), true);
 assert.equal(createExplosionLayout([]).cells.size, 0);
 console.log("Tap, drag, multitouch, cancellation, and empty-view checks passed.");
+const base = {
+  explode: 0,
+  visible: ["muscular"],
+  selected: [],
+  isolate: false,
+  hidden: [],
+  pinned: [],
+  ghost: false,
+  view: "front",
+  rotate: false,
+  reset: 0,
+};
+const muscle = {
+    id: "M1",
+    system: "muscular",
+    bounds: [
+      [0, 0, 0],
+      [0.1, 0.1, 0.1],
+    ],
+  },
+  muscle2 = {
+    id: "M2",
+    system: "muscular",
+    bounds: [
+      [1, 1, 1],
+      [1.1, 1.1, 1.1],
+    ],
+  },
+  bone = {
+    id: "B1",
+    system: "skeletal",
+    bounds: [
+      [0.105, 0, 0],
+      [0.2, 0.1, 0.1],
+    ],
+  },
+  farBone = {
+    id: "B2",
+    system: "skeletal",
+    bounds: [
+      [0.5, 0.5, 0.5],
+      [0.6, 0.6, 0.6],
+    ],
+  },
+  skin = {
+    id: "S1",
+    system: "integumentary",
+    bounds: [
+      [0, 0, 0],
+      [1, 1, 1],
+    ],
+  },
+  sample = [muscle, muscle2, bone, farBone, skin];
+const shownIds = (state) => sample.filter(partVisibility(state).isPartShown).map((p) => p.id);
+assert.deepEqual(shownIds(base), ["M1", "M2"]);
+assert.deepEqual(shownIds(withHidden(base, ["M2"])), ["M1"]);
+let isolated = { ...base, selected: ["M1"], isolate: true };
+assert.deepEqual(shownIds(isolated), ["M1"]);
+assert.deepEqual(shownIds(withPinToggled(isolated, "B1")), ["M1", "B1"]);
+assert.deepEqual(shownIds(withPinToggled(withPinToggled(isolated, "B1"), "B1")), ["M1"]);
+assert.deepEqual(withPinToggled(withHidden(base, ["B1"]), "B1").hidden, []);
+isolated = withSystemToggled(
+  { ...isolated, visible: ["muscular", "skeletal"] },
+  "skeletal",
+  sample,
+);
+assert.deepEqual(shownIds(isolated), ["M1", "B1", "B2"]);
+assert.equal(isolated.isolate, true);
+assert.equal(systemInView(isolated, "skeletal", sample), true);
+assert.deepEqual(shownIds(withSystemToggled(isolated, "skeletal", sample)), ["M1"]);
+assert.deepEqual(shownIds(withSystemToggled({ ...isolated, pinned: ["B1"] }, "muscular", sample)), [
+  "M1",
+  "M2",
+  "B1",
+]);
+assert.deepEqual(shownIds(withSystems(isolated, ["muscular"], sample)), ["M1", "M2"]);
+assert.deepEqual(withSystems(base, ["skeletal"], sample).pinned, []);
+assert.deepEqual(withSystemToggled(base, "skeletal", sample).visible, ["muscular", "skeletal"]);
+const reselected = withSelected({ ...isolated, pinned: ["B1"] }, ["B1"]);
+assert.deepEqual(reselected.selected, ["B1"]);
+assert.deepEqual(reselected.pinned.sort(), ["M1"]);
+assert.deepEqual(withHidden(isolated, ["M1"]).selected, []);
+const ghostLevels = partVisibility({ ...base, selected: ["M1"], isolate: true, ghost: true });
+assert.deepEqual(sample.map(ghostLevels.level), [1, GHOST_LEVEL, GHOST_LEVEL, GHOST_LEVEL, 0]);
+assert.deepEqual(sample.map(partVisibility({ ...base, isolate: true }).level), [0, 0, 0, 0, 0]);
+assert.deepEqual(
+  nearbyBones(sample, [muscle]).map((p) => p.id),
+  ["B1"],
+);
+console.log("Hide, pin, system toggle, ghost level and nearby bone checks passed.");

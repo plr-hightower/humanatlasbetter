@@ -1889,14 +1889,34 @@ h1 .edition {
   height: 40px;
   background: #f7f9fa;
 }
+.secondary-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+}
 .ghost-toggle {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
   min-height: 40px;
-  padding: 0 10px;
+  padding: 0 7px;
   font-size: 12px;
-  color: #51606e;
+  color: #788694;
+}
+.panel-foot {
+  flex-wrap: wrap;
+  flex-shrink: 0;
+  column-gap: 10px;
+}
+@media (max-width: 767px) {
+  .ghost-toggle kbd {
+    display: none;
+  }
+}
+.panel-foot span {
+  white-space: nowrap;
 }
 .ghost-toggle kbd {
   font-size: 11px;
@@ -1904,9 +1924,6 @@ h1 .edition {
   padding: 0 5px;
   border: 1px solid #18253620;
   border-radius: 3px;
-}
-.ghost-toggle [data-slot="switch"] {
-  margin-left: auto;
 }
 .part-menu {
   position: fixed;

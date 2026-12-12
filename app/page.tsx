@@ -699,15 +699,6 @@ export default function Home() {
                 Nearby bones (estimate)
               </Button>
             )}
-            <label className="ghost-toggle">
-              <Ghost size={16} />
-              Ghost others <kbd>G</kbd>
-              <Switch
-                checked={state.ghost}
-                onCheckedChange={(ghost) => setState((s) => ({ ...s, ghost }))}
-                aria-label="Ghost other structures"
-              />
-            </label>
             <Button
               className={`primary-action ${state.isolate ? "active" : ""}`}
               onClick={() => setState((s) => ({ ...s, isolate: !s.isolate, explode: 0 }))}
@@ -716,20 +707,31 @@ export default function Home() {
               {state.isolate ? "Show surrounding anatomy" : "Isolate structure"}
               <ChevronRight size={16} />
             </Button>
-            <Button variant="ghost" className="secondary-action" onClick={hideSelection}>
-              <EyeOff size={14} />
-              Hide
-            </Button>
-            <Button
-              variant="ghost"
-              className="secondary-action"
-              onClick={() => {
-                setState((s) => ({ ...s, selected: [], isolate: false }));
-                setDetails(false);
-              }}
-            >
-              Clear selection
-            </Button>
+            <div className="secondary-actions">
+              <label className="ghost-toggle">
+                <Ghost size={14} />
+                Ghost others <kbd>G</kbd>
+                <Switch
+                  checked={state.ghost}
+                  onCheckedChange={(ghost) => setState((s) => ({ ...s, ghost }))}
+                  aria-label="Ghost other structures"
+                />
+              </label>
+              <Button variant="ghost" className="secondary-action" onClick={hideSelection}>
+                <EyeOff size={14} />
+                Hide
+              </Button>
+              <Button
+                variant="ghost"
+                className="secondary-action"
+                onClick={() => {
+                  setState((s) => ({ ...s, selected: [], isolate: false }));
+                  setDetails(false);
+                }}
+              >
+                Clear selection
+              </Button>
+            </div>
           </div>
         </SheetContent>
       </Sheet>

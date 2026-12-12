@@ -5,7 +5,12 @@ const write = (path, value) =>
   fs.writeFileSync(new URL(path, import.meta.url), JSON.stringify(value, null, 1) + "\n");
 const atlas = read("../public/models/atlas.json"),
   byId = new Map(atlas.parts.map((p) => [p.id, p]));
-const FMA_SOURCE = "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl";
+// Link each FMA term to its BioPortal page instead of the full OWL download.
+const fmaPage = (fma) =>
+  `https://bioportal.bioontology.org/ontologies/FMA?p=classes&conceptid=${encodeURIComponent(
+    `http://purl.org/sig/ont/fma/${fma.toLowerCase()}`,
+  )}`;
+const sentence = (text) => text.charAt(0).toUpperCase() + text.slice(1);
 const center = (p) => [0, 1, 2].map((axis) => (p.bounds[0][axis] + p.bounds[1][axis]) / 2);
 const swapSide = (name) =>
   name.replace(/\b(right|left)\b/gi, (word) => {
@@ -50,8 +55,7 @@ for (const [id, entry] of Object.entries(ttuhsc)) {
     merged[id] = entry;
     continue;
   }
-  // Union FMA bones into the TTUHSC entry and keep both texts.
-  const withFma = (text, fmaText) => (fmaText ? `${text} (FMA: ${fmaText})` : text);
+  // Union FMA bones into the TTUHSC entry; the TTUHSC text already describes them.
   for (const side of ["origin", "insertion"]) {
     const added = extra[side].filter((bone) => !entry[side].includes(bone));
     if (added.length) console.log(`FMA adds ${side} ${added.join(",")} to ${id} ${entry.name}`);
@@ -60,9 +64,7 @@ for (const [id, entry] of Object.entries(ttuhsc)) {
     ...entry,
     origin: [...new Set([...entry.origin, ...extra.origin])],
     insertion: [...new Set([...entry.insertion, ...extra.insertion])],
-    originText: withFma(entry.originText, extra.originText),
-    insertionText: withFma(entry.insertionText, extra.insertionText),
-    sources: [...entry.sources, FMA_SOURCE],
+    sources: [...entry.sources, fmaPage(extra.fma)],
   };
 }
 const attachments = { ...merged };
@@ -89,7 +91,16 @@ for (const part of atlas.parts) {
   };
 }
 const sorted = Object.fromEntries(
-  Object.entries(attachments).sort(([a], [b]) => a.localeCompare(b)),
+  Object.entries(attachments)
+    .sort(([a], [b]) => a.localeCompare(b))
+    .map(([id, entry]) => [
+      id,
+      {
+        ...entry,
+        originText: sentence(entry.originText),
+        insertionText: sentence(entry.insertionText),
+      },
+    ]),
 );
 write("../public/models/attachments.json", sorted);
 const groups = read("../data/groups.json").flatMap((group) => {

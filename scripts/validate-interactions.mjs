@@ -156,6 +156,8 @@ const reselected = withSelected({ ...isolated, pinned: ["B1"] }, ["B1"]);
 assert.deepEqual(reselected.selected, ["B1"]);
 assert.deepEqual(reselected.pinned.sort(), ["M1"]);
 assert.deepEqual(withHidden(isolated, ["M1"]).selected, []);
+assert.equal(withHidden(isolated, ["M1"]).isolate, false);
+assert.equal(withHidden(isolated, ["B1"]).isolate, true);
 const ghostLevels = partVisibility({ ...base, selected: ["M1"], isolate: true, ghost: true });
 assert.deepEqual(sample.map(ghostLevels.level), [1, GHOST_LEVEL, GHOST_LEVEL, GHOST_LEVEL, 0]);
 assert.deepEqual(sample.map(partVisibility({ ...base, isolate: true }).level), [0, 0, 0, 0, 0]);

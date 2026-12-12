@@ -42,7 +42,7 @@ export default function AnatomyScene({
       ready = false,
       lastView = "",
       lastReset = -1,
-      lastIsolate = "",
+      lastIsolate: unknown[] = [],
       layoutKey = "",
       amount = 0;
     let lastState: SceneState | null = null;
@@ -222,6 +222,8 @@ export default function AnatomyScene({
         transparent: ghost || system === "integumentary",
         opacity: ghost ? GHOST_LEVEL : system === "integumentary" ? 0.1 : 1,
         depthWrite: !ghost && system !== "integumentary",
+        // Draw ghosts in one pass; back-then-front ordering gains nothing without depth writes.
+        forceSinglePass: ghost,
       });
       // Separate solid and ghost programs because both share the same compile hook source.
       m.customProgramCacheKey = () => (ghost ? "ghost" : "solid");
@@ -578,18 +580,15 @@ export default function AnatomyScene({
       }
       if (moving && !s.isolate)
         fit(amount > 0.5 ? "front" : s.view, Math.max(0, (amount - 0.3) / 0.7));
+      // Compare array references instead of joining large pin sets every frame.
       const isolateKey = s.isolate
-        ? s.selected.join(",") +
-          ":" +
-          s.pinned.join(",") +
-          ":" +
-          s.reset +
-          ":" +
-          s.inspectorOpen +
-          ":" +
-          camera.aspect
-        : "";
-      if (isolateKey !== lastIsolate || (s.isolate && moving)) {
+        ? [s.selected, s.pinned, s.reset, s.inspectorOpen, camera.aspect]
+        : [];
+      if (
+        isolateKey.length !== lastIsolate.length ||
+        isolateKey.some((v, i) => v !== lastIsolate[i]) ||
+        (s.isolate && moving)
+      ) {
         if (s.isolate) {
           const box = new T.Box3();
           atlas.parts.forEach((p, i) => {
@@ -654,7 +653,7 @@ export default function AnatomyScene({
             controls.update();
             dirty = true;
           }
-        } else if (lastIsolate) {
+        } else if (lastIsolate.length) {
           camera.clearViewOffset();
           fit(s.view, amount);
         }
@@ -728,6 +727,7 @@ export default function AnatomyScene({
     renderer.domElement.addEventListener("webglcontextlost", contextLost);
     return () => {
       disposed = true;
+      clearPress();
       abort.abort();
       cancelAnimationFrame(frame);
       observer.disconnect();

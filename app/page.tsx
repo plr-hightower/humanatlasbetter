@@ -13,6 +13,7 @@ import {
   RotateCw,
   Search,
   X,
+  Plus,
   EyeOff,
   Ghost,
   Link2,
@@ -54,6 +55,18 @@ import {
   type SystemId,
   type View,
 } from "./anatomy";
+const SOURCE_LABELS: Record<string, string> = {
+  "anatomy.ttuhscep.edu": "TTUHSC",
+  "bioportal.bioontology.org": "FMA",
+  "en.wikipedia.org": "Wikipedia",
+  "kenhub.com": "Kenhub",
+  "www.kenhub.com": "Kenhub",
+};
+/** Name a citation by its site for compact source links. */
+function sourceLabel(url: string) {
+  const host = new URL(url).hostname;
+  return SOURCE_LABELS[host] ?? host;
+}
 const initial: SceneState = {
   explode: 0,
   visible: DEFAULT_VISIBLE,
@@ -93,7 +106,18 @@ export default function Home() {
         if (!r.ok) throw new Error("The anatomy catalogue could not be loaded.");
         return r.json();
       });
-    Promise.all(["atlas.json", "overrides.json", "groups.json", "attachments.json"].map(load))
+    // Load the add-on data non-fatally so only a missing atlas stops the viewer.
+    const optional = (name: string, fallback: unknown) =>
+      load(name).catch((e) => {
+        if (e.name === "AbortError") throw e;
+        return fallback;
+      });
+    Promise.all([
+      load("atlas.json"),
+      optional("overrides.json", {}),
+      optional("groups.json", []),
+      optional("attachments.json", {}),
+    ])
       .then(([data, overrides, groups, attachmentData]) => {
         // Prepend whole-muscle groups so search returns them before single heads.
         const fixed = applySystemOverrides(data as Atlas, overrides as Record<string, SystemId>);
@@ -112,13 +136,25 @@ export default function Home() {
         e.preventDefault();
         setPanel("search");
         setDetails(false);
-      } else if (e.key === "Escape") showAll();
-      else if (e.key.toLowerCase() === "g" && !e.ctrlKey && !e.metaKey && !e.altKey)
+      } else if (e.key === "Escape") {
+        // Let Esc close an open sheet, search or menu first; only reset the view when none is open.
+        if (document.querySelector(".part-menu")) setMenu(null);
+        else if (!document.querySelector('[role="dialog"], .search-panel')) showAll();
+      } else if (e.key.toLowerCase() === "g" && !e.ctrlKey && !e.metaKey && !e.altKey)
         setState((s) => ({ ...s, ghost: !s.ghost }));
     };
     window.addEventListener("keydown", key);
     return () => window.removeEventListener("keydown", key);
   }, []);
+  useEffect(() => {
+    if (!menu) return;
+    // Close the long-press menu on any tap outside it.
+    const close = (e: PointerEvent) => {
+      if (!(e.target instanceof Element && e.target.closest(".part-menu"))) setMenu(null);
+    };
+    window.addEventListener("pointerdown", close);
+    return () => window.removeEventListener("pointerdown", close);
+  }, [menu]);
   const parts = useMemo(() => new Map(atlas?.parts.map((p) => [p.id, p])), [atlas]);
   const counts = useMemo(
     () =>
@@ -132,9 +168,13 @@ export default function Home() {
     selected = selectedParts[0],
     system = SYSTEMS.find((s) => s.id === selected?.system);
   const visibleCount = atlas?.parts.filter(partVisibility(state).isPartShown).length ?? 0;
-  const selectedAttachments = state.selected.flatMap((id) =>
-    attachments[id] ? [attachments[id]] : [],
-  );
+  const selectedAttachments = [
+    ...new Map(
+      state.selected.flatMap((id) =>
+        attachments[id] ? [[attachments[id].name, attachments[id]]] : [],
+      ),
+    ).values(),
+  ];
   const attachedBones = [
     ...new Set(selectedAttachments.flatMap((a) => [...a.origin, ...a.insertion])),
   ];
@@ -165,10 +205,17 @@ export default function Home() {
       ]
         .map((name) => atlas.concepts.find((c) => c.name.toLowerCase() === name))
         .filter((x): x is Concept => !!x);
-    return atlas.concepts
-      .filter((c) => c.name.toLowerCase().includes(term) || c.id.toLowerCase().includes(term))
-      .sort((a, b) => a.name.length - b.name.length)
-      .slice(0, 80);
+    return (
+      atlas.concepts
+        .filter((c) => c.name.toLowerCase().includes(term) || c.id.toLowerCase().includes(term))
+        // Rank whole-muscle groups (ids joined with " + ") before single concepts.
+        .sort(
+          (a, b) =>
+            Number(b.id.includes(" + ")) - Number(a.id.includes(" + ")) ||
+            a.name.length - b.name.length,
+        )
+        .slice(0, 80)
+    );
   }, [atlas, query]);
   const choose = (c: Concept) => {
     setPanel(null);
@@ -178,13 +225,19 @@ export default function Home() {
       return;
     }
     setChosen(c);
-    setState((s) => ({ ...s, selected: c.elements, isolate: false, rotate: false }));
+    setState((s) => ({
+      ...s,
+      selected: c.elements,
+      hidden: s.hidden.filter((id) => !c.elements.includes(id)),
+      isolate: false,
+      rotate: false,
+    }));
     setDetails(true);
   };
   useEffect(() => {
     if (!atlas) return;
     return registerAtlasTools(atlas, (c) => flushSync(() => choose(c)));
-  }, [atlas]);
+  }, [atlas, state.isolate]);
   const choosePart = (id: string, modifiers?: PickModifiers) => {
     const p = parts.get(id);
     if (!p) return;
@@ -595,7 +648,7 @@ export default function Home() {
                 Selected pieces<strong>{state.selected.length.toLocaleString()}</strong>
               </span>
             </div>
-            {selectedAttachments.map((a) => (
+            {selectedAttachments.slice(0, 6).map((a) => (
               <div className="attachment-info" key={a.name}>
                 <h3>{a.name}</h3>
                 <p>
@@ -604,18 +657,29 @@ export default function Home() {
                 <p>
                   <strong>Insertion</strong> {a.insertionText}
                 </p>
-                <p className="attachment-sources">
+                <div className="attachment-sources">
                   {a.sources.map((url) => (
-                    <a key={url} href={url} target="_blank" rel="noreferrer">
-                      {new URL(url).hostname}
+                    <a
+                      key={url}
+                      className="source-link"
+                      href={url}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      {sourceLabel(url)} <ArrowUpRight size={12} />
                     </a>
                   ))}
-                </p>
+                </div>
               </div>
             ))}
+            {selectedAttachments.length > 6 && (
+              <p className="context-note">
+                And {selectedAttachments.length - 6} more muscles with attachments.
+              </p>
+            )}
             {state.isolate && (
               <div className="member-list">
-                <h3>Add bone…</h3>
+                <h3>Add a bone</h3>
                 <Input
                   className="bone-search"
                   value={boneQuery}
@@ -633,12 +697,13 @@ export default function Home() {
                     }}
                   >
                     <span>{p.name}</span>
-                    <ChevronRight size={14} />
+                    <Plus size={14} />
                   </Button>
                 ))}
+                {boneQuery.trim() && boneResults.length === 0 && <p>No bones match.</p>}
               </div>
             )}
-            {pinnedParts.length > 0 && (
+            {state.isolate && pinnedParts.length > 0 && (
               <div className="member-list">
                 <h3>Added to view ({pinnedParts.length})</h3>
                 {pinnedParts.slice(0, 50).map((p) => (
@@ -717,7 +782,12 @@ export default function Home() {
                   aria-label="Ghost other structures"
                 />
               </label>
-              <Button variant="ghost" className="secondary-action" onClick={hideSelection}>
+              <Button
+                variant="ghost"
+                className="secondary-action"
+                onClick={hideSelection}
+                title="Hide the selection. Alt-click hides a structure; Ctrl/Cmd-click adds it to the view."
+              >
                 <EyeOff size={14} />
                 Hide
               </Button>
@@ -725,7 +795,7 @@ export default function Home() {
                 variant="ghost"
                 className="secondary-action"
                 onClick={() => {
-                  setState((s) => ({ ...s, selected: [], isolate: false }));
+                  setState((s) => ({ ...s, selected: [], pinned: [], isolate: false }));
                   setDetails(false);
                 }}
               >
@@ -739,9 +809,10 @@ export default function Home() {
         <div
           className="part-menu glass"
           role="menu"
+          aria-label={parts.get(menu.id)?.name}
           style={{
             left: Math.min(menu.x, innerWidth - 190),
-            top: Math.min(menu.y, innerHeight - 150),
+            top: Math.min(menu.y, innerHeight - (state.isolate ? 230 : 185)),
           }}
         >
           <strong>{parts.get(menu.id)?.name}</strong>
@@ -755,16 +826,18 @@ export default function Home() {
           >
             Hide
           </Button>
-          <Button
-            variant="ghost"
-            role="menuitem"
-            onClick={() => {
-              setState((s) => withPinned(s, [menu.id]));
-              setMenu(null);
-            }}
-          >
-            Add to view
-          </Button>
+          {state.isolate && (
+            <Button
+              variant="ghost"
+              role="menuitem"
+              onClick={() => {
+                setState((s) => withPinned(s, [menu.id]));
+                setMenu(null);
+              }}
+            >
+              Add to view
+            </Button>
+          )}
           <Button variant="ghost" role="menuitem" onClick={() => setMenu(null)}>
             Cancel
           </Button>
@@ -817,6 +890,15 @@ export default function Home() {
               rel="noreferrer"
             >
               Read the source publication <ArrowUpRight size={14} />
+            </a>
+            <h3>Muscle attachments</h3>
+            <p>
+              Origins and insertions are compiled from the TTUHSC gross anatomy muscle tables and
+              the Foundational Model of Anatomy (CC BY 3.0), with Wikipedia for muscle parts. Bony
+              attachments map to whole bone meshes; left sides mirror the right.
+            </p>
+            <a href="/ATTRIBUTION.md" target="_blank" rel="noreferrer">
+              Attachment sources and license <ArrowUpRight size={14} />
             </a>
           </div>
         </SheetContent>

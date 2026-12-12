@@ -190,8 +190,8 @@ export function partVisibility(state: SceneState) {
 }
 /** Check whether every part of a system is in the isolated view. */
 export function systemInView(state: SceneState, id: SystemId, parts: Part[]) {
-  const shown = new Set([...state.selected, ...state.pinned]);
-  return parts.every((p) => p.system !== id || shown.has(p.id));
+  const pinned = new Set(state.pinned);
+  return parts.every((p) => p.system !== id || pinned.has(p.id));
 }
 /** Set visible systems; while isolated, pin listed systems and unpin all others. */
 export function withSystems(state: SceneState, next: SystemId[], parts: Part[]): SceneState {
@@ -218,12 +218,16 @@ export function withSystemToggled(state: SceneState, id: SystemId, parts: Part[]
 }
 /** Hide parts outside isolation and drop them from the isolated view. */
 export function withHidden(state: SceneState, ids: string[]): SceneState {
-  const drop = new Set(ids);
+  const drop = new Set(ids),
+    selected = state.selected.filter((id) => !drop.has(id));
+  // End isolation when its focus structure is hidden so the view never strands without controls.
+  const ended = state.isolate && selected.length === 0;
   return {
     ...state,
     hidden: [...new Set([...state.hidden, ...ids])],
-    selected: state.selected.filter((id) => !drop.has(id)),
-    pinned: state.pinned.filter((id) => !drop.has(id)),
+    selected,
+    pinned: ended ? [] : state.pinned.filter((id) => !drop.has(id)),
+    isolate: state.isolate && !ended,
   };
 }
 /** Toggle a part in the pinned set and unhide it when pinned. */

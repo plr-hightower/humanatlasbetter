@@ -1866,7 +1866,6 @@ h1 .edition {
   font-size: 12px;
   font-weight: 400;
   color: #687786;
-  text-transform: capitalize;
 }
 .attachment-info strong {
   display: block;
@@ -1880,9 +1879,6 @@ h1 .edition {
   gap: 10px;
   font-size: 11px;
   color: #74818e;
-}
-.attachment-sources a {
-  text-decoration: underline;
 }
 .bone-search {
   margin: 6px 0;
@@ -1943,5 +1939,10 @@ h1 .edition {
 }
 .part-menu button {
   justify-content: flex-start;
-  min-height: 40px;
+  min-height: 44px;
+}
+@media (max-width: 767px) {
+  .detail-sheet.is-isolated {
+    max-height: 52dvh;
+  }
 }

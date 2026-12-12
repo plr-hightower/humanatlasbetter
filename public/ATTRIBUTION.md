@@ -17,11 +17,11 @@ BodyParts3D represents an adult male reference anatomy based on TARO MRI and ana
 
 ## Muscle attachment data
 
-`models/attachments.json` and `models/groups.json` are new content for this fork, released under CC BY 4.0. Each attachment entry lists its own sources. They combine:
+`models/attachments.json` and `models/groups.json` are new content for this fork. Attachment texts are paraphrased factual summaries; because some draw on Wikipedia, `attachments.json` is released under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) and `groups.json` under CC BY 4.0. Each attachment entry lists its own sources. They combine:
 
 - Texas Tech University Health Sciences Center El Paso, Medical Gross Anatomy muscle tables: https://anatomy.ttuhscep.edu/anatomytables/
 - Foundational Model of Anatomy (FMA) 5.0 OWL `has_origin` and `has_insertion` relations, University of Washington Structural Informatics Group, CC BY 3.0: http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl
-- Wikipedia and Kenhub muscle articles (based on Gray's Anatomy) where the tables lack a muscle or a muscle part.
+- Wikipedia muscle articles (CC BY-SA 4.0, based on Gray's Anatomy) where the tables lack a muscle or a muscle part, with Kenhub cited as a reference for one foot muscle.
 
 Bony attachments are mapped to whole BodyParts3D bone meshes; soft-tissue attachments appear only in the text. Left-side entries are mirrored from right-side entries. `models/overrides.json` moves muscles that the source files under Skeleton or Connective tissue to Muscles.
 

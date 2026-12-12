@@ -53,6 +53,18 @@ The optional WebMCP tools expose anatomy search and inspection in compatible bro
 
 The repository includes browser-ready geometry. Rebuilding it is optional: obtain the official BodyParts3D OBJ archive and English metadata tables, prepare the joined concepts and display-system mappings, run `scripts/convert-anatomy.py`, then `node scripts/optimize-anatomy.mjs` and `node scripts/compress-models.mjs`. Simplification uses a 0.2% relative error limit per structure.
 
+## Run with Docker
+
+```sh
+docker compose up -d --build
+```
+
+Open http://localhost:5535 (or the server's address on port 5535). The anatomy data in `public/models/` is built into the image; rebuild after changing it.
+
+## Muscle attachments
+
+`public/models/attachments.json` maps each muscle mesh to the bones it attaches to, combining the TTUHSC gross anatomy muscle tables with FMA `has_origin`/`has_insertion` relations. Edit the sources in `data/attachments/` or `data/groups.json`, then run `node scripts/build-attachments.mjs` to mirror right-side entries to the left and regenerate the public files.
+
 ## Deploy
 
 Import this repository into Vercel as a Vite project. The included `vercel.json` configures `npm ci`, `npm run build`, and the `dist` output directory. It can also be served by a static host.

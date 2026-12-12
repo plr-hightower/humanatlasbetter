@@ -845,12 +845,17 @@
    "FJ3377",
    "FJ3353",
    "FJ3355",
-   "FJ3357"
+   "FJ3357",
+   "FJ3370",
+   "FJ3373",
+   "FJ3364",
+   "FJ3360"
   ],
   "originText": "Interosseous membrane; posteromedial fibula; posterolateral tibia",
-  "insertionText": "Navicular tuberosity, medial cuneiform, metatarsals 2-4",
+  "insertionText": "Navicular tuberosity, all cuneiforms, cuboid, sustentaculum tali, bases of metatarsals 2-4",
   "sources": [
-   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Tibialis_posterior_muscle"
   ]
  },
  "FJ1441": {

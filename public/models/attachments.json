@@ -1883,12 +1883,17 @@
    "FJ3377",
    "FJ3353",
    "FJ3355",
-   "FJ3357"
+   "FJ3357",
+   "FJ3370",
+   "FJ3373",
+   "FJ3364",
+   "FJ3360"
   ],
   "originText": "Interosseous membrane; posteromedial fibula; posterolateral tibia",
-  "insertionText": "Navicular tuberosity, medial cuneiform, metatarsals 2-4",
+  "insertionText": "Navicular tuberosity, all cuneiforms, cuboid, sustentaculum tali, bases of metatarsals 2-4",
   "sources": [
-   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Tibialis_posterior_muscle"
   ]
  },
  "FJ1440M": {
@@ -1903,12 +1908,17 @@
    "FJ3271",
    "FJ3244",
    "FJ3247",
-   "FJ3250"
+   "FJ3250",
+   "FJ3264",
+   "FJ3267",
+   "FJ3258",
+   "FJ3256"
   ],
   "originText": "Interosseous membrane; posteromedial fibula; posterolateral tibia",
-  "insertionText": "Navicular tuberosity, medial cuneiform, metatarsals 2-4",
+  "insertionText": "Navicular tuberosity, all cuneiforms, cuboid, sustentaculum tali, bases of metatarsals 2-4",
   "sources": [
-   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html"
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_lowerlimb.html",
+   "https://en.wikipedia.org/wiki/Tibialis_posterior_muscle"
   ]
  },
  "FJ1441": {
@@ -5543,17 +5553,17 @@
    "FJ3163"
   ],
   "insertion": [
-   "FJ3334",
    "FJ3336",
    "FJ3338",
    "FJ3340",
    "FJ3342"
   ],
   "originText": "Ligamentum nuchae, spines of C7-T3 (FMA: Spinous process of second thoracic vertebra; Spinous process of seventh cervical vertebra; Ligamentum nuchae; Spinous process of first thoracic vertebra; Spinous process of third thoracic vertebra)",
-  "insertionText": "Ribs 1-4, lateral to the angles (FMA: Second rib; Fifth rib; Fourth rib; Third rib)",
+  "insertionText": "Superior borders of ribs 2-5, lateral to the angles (FMA: Second rib; Fifth rib; Fourth rib; Third rib)",
   "sources": [
    "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
    "https://anatomy.ttuhscep.edu/schemes/back_tables.html",
+   "https://en.wikipedia.org/wiki/Serratus_posterior_superior_muscle",
    "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
   ]
  },
@@ -5567,17 +5577,17 @@
    "FJ3163"
   ],
   "insertion": [
-   "FJ3228",
    "FJ3229",
    "FJ3230",
    "FJ3231",
    "FJ3232"
   ],
   "originText": "Ligamentum nuchae, spines of C7-T3 (FMA: Spinous process of second thoracic vertebra; Spinous process of seventh cervical vertebra; Ligamentum nuchae; Spinous process of first thoracic vertebra; Spinous process of third thoracic vertebra)",
-  "insertionText": "Ribs 1-4, lateral to the angles (FMA: Second rib; Fifth rib; Fourth rib; Third rib)",
+  "insertionText": "Superior borders of ribs 2-5, lateral to the angles (FMA: Second rib; Fifth rib; Fourth rib; Third rib)",
   "sources": [
    "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
    "https://anatomy.ttuhscep.edu/schemes/back_tables.html",
+   "https://en.wikipedia.org/wiki/Serratus_posterior_superior_muscle",
    "http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl"
   ]
  },
@@ -5707,18 +5717,17 @@
    "FJ3158",
    "FJ3160",
    "FJ3163",
-   "FJ3166",
-   "FJ3169",
-   "FJ3171"
+   "FJ3166"
   ],
   "insertion": [
    "FJ3386",
    "FJ3309"
   ],
-  "originText": "Ligamentum nuchae and spines of C7-T6 (Wikipedia: C7-T3)",
+  "originText": "Lower ligamentum nuchae, spinous processes of C7-T3/T4",
   "insertionText": "Mastoid process and lateral end of the superior nuchal line",
   "sources": [
    "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Splenius_capitis_muscle",
    "https://en.wikipedia.org/wiki/Splenius_capitis_muscle"
   ]
  },
@@ -5730,18 +5739,17 @@
    "FJ3158",
    "FJ3160",
    "FJ3163",
-   "FJ3166",
-   "FJ3169",
-   "FJ3171"
+   "FJ3166"
   ],
   "insertion": [
    "FJ3281",
    "FJ3309"
   ],
-  "originText": "Ligamentum nuchae and spines of C7-T6 (Wikipedia: C7-T3)",
+  "originText": "Lower ligamentum nuchae, spinous processes of C7-T3/T4",
   "insertionText": "Mastoid process and lateral end of the superior nuchal line",
   "sources": [
    "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Splenius_capitis_muscle",
    "https://en.wikipedia.org/wiki/Splenius_capitis_muscle"
   ]
  },
@@ -5749,9 +5757,6 @@
   "name": "Right splenius cervicis",
   "fma": "FMA22726",
   "origin": [
-   "FJ3172",
-   "FJ3158",
-   "FJ3160",
    "FJ3163",
    "FJ3166",
    "FJ3169",
@@ -5762,10 +5767,11 @@
    "FJ3177",
    "FJ3161"
   ],
-  "originText": "Ligamentum nuchae and spines of C7-T6 (Wikipedia: T3-T6)",
+  "originText": "Spinous processes of T3-T6",
   "insertionText": "Posterior tubercles of transverse processes of C1-C3",
   "sources": [
    "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Splenius_cervicis_muscle",
    "https://en.wikipedia.org/wiki/Splenius_cervicis_muscle"
   ]
  },
@@ -5773,9 +5779,6 @@
   "name": "Left splenius cervicis",
   "fma": "FMA22727",
   "origin": [
-   "FJ3172",
-   "FJ3158",
-   "FJ3160",
    "FJ3163",
    "FJ3166",
    "FJ3169",
@@ -5786,10 +5789,11 @@
    "FJ3177",
    "FJ3161"
   ],
-  "originText": "Ligamentum nuchae and spines of C7-T6 (Wikipedia: T3-T6)",
+  "originText": "Spinous processes of T3-T6",
   "insertionText": "Posterior tubercles of transverse processes of C1-C3",
   "sources": [
    "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Splenius_cervicis_muscle",
    "https://en.wikipedia.org/wiki/Splenius_cervicis_muscle"
   ]
  },
@@ -7050,11 +7054,15 @@
   "origin": [
    "FJ3289"
   ],
-  "insertion": [],
+  "insertion": [
+   "FJ2772",
+   "FJ3201"
+  ],
   "originText": "mental spine on the inner aspect of the mental symphysis",
-  "insertionText": "fans out to insert into the tongue from the tip to the base",
+  "insertionText": "fans out to insert into the tongue from the tip to the base; inferior fibers to body of hyoid",
   "sources": [
-   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html",
+   "https://en.wikipedia.org/wiki/Genioglossus"
   ]
  },
  "FJ2739": {
@@ -7104,11 +7112,15 @@
   "origin": [
    "FJ3289"
   ],
-  "insertion": [],
+  "insertion": [
+   "FJ2772",
+   "FJ3201"
+  ],
   "originText": "mental spine on the inner aspect of the mental symphysis",
-  "insertionText": "fans out to insert into the tongue from the tip to the base",
+  "insertionText": "fans out to insert into the tongue from the tip to the base; inferior fibers to body of hyoid",
   "sources": [
-   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html",
+   "https://en.wikipedia.org/wiki/Genioglossus"
   ]
  },
  "FJ2751": {
@@ -7156,7 +7168,8 @@
   "name": "Uvular muscle",
   "fma": "FMA46733",
   "origin": [
-   "FJ3379"
+   "FJ3379",
+   "FJ3273"
   ],
   "insertion": [],
   "originText": "posterior nasal spine (palatine bone)",

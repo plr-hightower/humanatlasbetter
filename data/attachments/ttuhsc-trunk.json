@@ -868,16 +868,17 @@
    "FJ3163"
   ],
   "insertion": [
-   "FJ3334",
    "FJ3336",
    "FJ3338",
-   "FJ3340"
+   "FJ3340",
+   "FJ3342"
   ],
   "originText": "Ligamentum nuchae, spines of C7-T3",
-  "insertionText": "Ribs 1-4, lateral to the angles",
+  "insertionText": "Superior borders of ribs 2-5, lateral to the angles",
   "sources": [
    "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
-   "https://anatomy.ttuhscep.edu/schemes/back_tables.html"
+   "https://anatomy.ttuhscep.edu/schemes/back_tables.html",
+   "https://en.wikipedia.org/wiki/Serratus_posterior_superior_muscle"
   ]
  },
  "FJ1543": {
@@ -980,18 +981,17 @@
    "FJ3158",
    "FJ3160",
    "FJ3163",
-   "FJ3166",
-   "FJ3169",
-   "FJ3171"
+   "FJ3166"
   ],
   "insertion": [
    "FJ3386",
    "FJ3309"
   ],
-  "originText": "Ligamentum nuchae and spines of C7-T6 (Wikipedia: C7-T3)",
+  "originText": "Lower ligamentum nuchae, spinous processes of C7-T3/T4",
   "insertionText": "Mastoid process and lateral end of the superior nuchal line",
   "sources": [
    "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Splenius_capitis_muscle",
    "https://en.wikipedia.org/wiki/Splenius_capitis_muscle"
   ]
  },
@@ -999,9 +999,6 @@
   "name": "Right splenius cervicis",
   "fma": "FMA22726",
   "origin": [
-   "FJ3172",
-   "FJ3158",
-   "FJ3160",
    "FJ3163",
    "FJ3166",
    "FJ3169",
@@ -1012,10 +1009,11 @@
    "FJ3177",
    "FJ3161"
   ],
-  "originText": "Ligamentum nuchae and spines of C7-T6 (Wikipedia: T3-T6)",
+  "originText": "Spinous processes of T3-T6",
   "insertionText": "Posterior tubercles of transverse processes of C1-C3",
   "sources": [
    "https://anatomy.ttuhscep.edu/anatomytables/muscles_back.html",
+   "https://en.wikipedia.org/wiki/Splenius_cervicis_muscle",
    "https://en.wikipedia.org/wiki/Splenius_cervicis_muscle"
   ]
  },

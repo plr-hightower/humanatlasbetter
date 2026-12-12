@@ -15,6 +15,16 @@ Source OBJ comments mention an older CC BY-SA 2.1 Japan license. The official cu
 
 BodyParts3D represents an adult male reference anatomy based on TARO MRI and anatomical illustration refinements. It is not a complete model of every possible human anatomical structure or variation. This interface is educational and is not a clinical tool.
 
+## Muscle attachment data
+
+`models/attachments.json` and `models/groups.json` are new content for this fork, released under CC BY 4.0. Each attachment entry lists its own sources. They combine:
+
+- Texas Tech University Health Sciences Center El Paso, Medical Gross Anatomy muscle tables: https://anatomy.ttuhscep.edu/anatomytables/
+- Foundational Model of Anatomy (FMA) 5.0 OWL `has_origin` and `has_insertion` relations, University of Washington Structural Informatics Group, CC BY 3.0: http://sig.biostr.washington.edu/share/downloads/fma/release/latest/fma.owl
+- Wikipedia and Kenhub muscle articles (based on Gray's Anatomy) where the tables lack a muscle or a muscle part.
+
+Bony attachments are mapped to whole BodyParts3D bone meshes; soft-tissue attachments appear only in the text. Left-side entries are mirrored from right-side entries. `models/overrides.json` moves muscles that the source files under Skeleton or Connective tissue to Muscles.
+
 ## Historical assets (not included in the current release)
 
 Earlier repository revisions included female reference anatomy: Kristen Browne and Heidi Schlehlein, Human Reference Atlas / HuBMAP, *3D Reference Organ Set for Female v1.5* (2023). CC BY 4.0. Geometry adapted for this viewer.

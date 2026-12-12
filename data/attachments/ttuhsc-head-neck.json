@@ -433,11 +433,15 @@
   "origin": [
    "FJ3289"
   ],
-  "insertion": [],
+  "insertion": [
+   "FJ2772",
+   "FJ3201"
+  ],
   "originText": "mental spine on the inner aspect of the mental symphysis",
-  "insertionText": "fans out to insert into the tongue from the tip to the base",
+  "insertionText": "fans out to insert into the tongue from the tip to the base; inferior fibers to body of hyoid",
   "sources": [
-   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html"
+   "https://anatomy.ttuhscep.edu/anatomytables/muscles_head_neck.html",
+   "https://en.wikipedia.org/wiki/Genioglossus"
   ]
  },
  "FJ2751": {
@@ -484,7 +488,8 @@
   "name": "Uvular muscle",
   "fma": "FMA46733",
   "origin": [
-   "FJ3379"
+   "FJ3379",
+   "FJ3273"
   ],
   "insertion": [],
   "originText": "posterior nasal spine (palatine bone)",

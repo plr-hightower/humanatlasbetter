@@ -1,0 +1,7 @@
+services:
+  human-atlas:
+    build: .
+    image: human-atlas:local
+    ports:
+      - "5535:80"
+    restart: unless-stopped
